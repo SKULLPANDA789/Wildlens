@@ -1,0 +1,1026 @@
+STEP 0 t=0.2000 tag=species player=(-1152.0000,27.8705,768.0000) yaw=1.5132 pitch=-0.0194 speed=0.0000 hash=111349808026885095 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=694.9087 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=701.6873 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1506.7244,194.4274) y=92.4360 speed=0.0000 dist=674.3997 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1536.0496,176.8795) y=93.0892 speed=0.0000 dist=704.9238 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1542.7057,213.9072) y=100.6017 speed=0.0000 dist=677.9895 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1519.3591,187.9443) y=93.3397 speed=0.0000 dist=686.5984 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=700.8964 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1041.8741,-576.4521) y=129.4061 speed=0.0000 dist=1348.9550 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-890.9203,450.0483) y=33.4217 speed=0.0000 dist=411.4072 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          grazing                pos=(-369.1713,554.8533) y=4.1724 speed=0.0000 dist=811.3275 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1297.1704,380.0832) y=75.6478 speed=0.0000 dist=414.1907 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1243.7568,612.3638) y=59.7340 speed=0.0000 dist=180.6708 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare grazing                pos=(-1477.9678,296.8559) y=91.4545 speed=0.0000 dist=572.9152 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1320.9624,572.1613) y=53.6314 speed=0.0000 dist=258.6524 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=552.8818 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(45.1439,697.9754) y=-0.2911 speed=0.0000 dist=1199.1902 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      floating               pos=(-397.9609,652.1191) y=0.0000 speed=0.0000 dist=762.8915 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-393.3898,652.0819) y=0.0000 speed=0.0000 dist=767.4154 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-395.9744,659.7658) y=0.0000 speed=0.0000 dist=763.7338 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-409.1853,657.8904) y=0.0000 speed=0.0000 dist=750.9313 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-389.6475,646.4687) y=0.0000 speed=0.0000 dist=771.9788 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      floating               pos=(-407.4861,642.5901) y=0.0000 speed=0.0000 dist=755.0024 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    grazing                pos=(-1564.4711,-772.7859) y=242.1159 speed=0.0000 dist=1595.0404 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    grazing                pos=(-1554.1691,-774.4521) y=240.1558 speed=0.0000 dist=1594.0197 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    grazing                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1607.4126 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    grazing                pos=(-1572.7224,-772.0900) y=244.0080 speed=0.0000 dist=1596.5227 level=0.0000 aw=0 brain=calm vis=0
+STEP 1 t=0.3000 tag=species player=(-1592.1462,113.4323,48.0361) yaw=1.5725 pitch=-0.0757 speed=0.0000 hash=111349808026885095 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=150.0000 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=153.6354 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1506.7244,194.4274) y=92.4360 speed=0.0000 dist=169.4913 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1536.0496,176.8795) y=93.0892 speed=0.0000 dist=140.5257 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1542.7057,213.9072) y=100.6017 speed=0.0000 dist=173.0827 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1519.3591,187.9443) y=93.3397 speed=0.0000 dist=157.7095 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=143.4758 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1041.8741,-576.4521) y=129.4061 speed=0.0000 dist=832.3370 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-890.9203,450.0483) y=33.4217 speed=0.0000 dist=808.2893 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          grazing                pos=(-369.1713,554.8533) y=4.1724 speed=0.0000 dist=1323.8320 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1297.1704,380.0832) y=75.6478 speed=0.0000 dist=444.1464 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1243.7568,612.3638) y=59.7340 speed=0.0000 dist=663.2051 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare grazing                pos=(-1477.9678,296.8559) y=91.4545 speed=0.0000 dist=273.7664 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1320.9624,572.1613) y=53.6314 speed=0.0000 dist=590.1254 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=1161.2478 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(45.1439,697.9754) y=-0.2911 speed=0.0000 dist=1761.5731 level=0.0000 aw=0 brain=calm vis=1
+  A17 Mallard      floating               pos=(-397.9609,652.1191) y=0.0000 speed=0.0000 dist=1338.2805 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-393.3898,652.0819) y=0.0000 speed=0.0000 dist=1342.3442 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-395.9744,659.7658) y=0.0000 speed=0.0000 dist=1343.5179 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-409.1853,657.8904) y=0.0000 speed=0.0000 dist=1330.9091 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-389.6475,646.4687) y=0.0000 speed=0.0000 dist=1343.1772 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      floating               pos=(-407.4861,642.5901) y=0.0000 speed=0.0000 dist=1325.4863 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    grazing                pos=(-1564.4711,-772.7859) y=242.1159 speed=0.0000 dist=821.2885 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    grazing                pos=(-1554.1691,-774.4521) y=240.1558 speed=0.0000 dist=823.3644 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    grazing                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=835.0558 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    grazing                pos=(-1572.7224,-772.0900) y=244.0080 speed=0.0000 dist=820.3561 level=0.0000 aw=0 brain=calm vis=0
+STEP 2 t=43.7333 tag=species player=(-1559.7532,101.2054,116.5996) yaw=0.4354 pitch=-0.0714 speed=1.7506 hash=16812130177015703217 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  running away           pos=(-1519.8163,202.4468) y=95.5069 speed=8.0000 dist=94.6821 level=0.9981 aw=2 brain=fleeing vis=1
+  A02 RedDeerStag  running away           pos=(-1547.3850,207.8457) y=99.2312 speed=8.5000 dist=92.0806 level=0.9289 aw=2 brain=fleeing vis=1
+  A03 RedDeerHind  running away           pos=(-1530.6060,199.1158) y=96.5599 speed=7.1818 dist=87.5128 level=1.0000 aw=2 brain=fleeing vis=1
+  A04 RedDeerHind  running away           pos=(-1513.4644,201.0700) y=94.4950 speed=8.0000 dist=96.3219 level=1.0000 aw=2 brain=fleeing vis=1
+  A05 RedDeerHind  running away           pos=(-1527.0128,201.2164) y=96.3453 speed=8.0000 dist=90.7301 level=1.0000 aw=2 brain=fleeing vis=1
+  A06 RedDeerCalf  running away           pos=(-1534.6831,192.8059) y=96.0478 speed=7.0000 dist=80.2242 level=1.0000 aw=2 brain=fleeing vis=1
+  A07 RedDeerCalf  running away           pos=(-1516.8732,194.2328) y=93.6216 speed=7.0000 dist=88.6883 level=0.9640 aw=2 brain=fleeing vis=1
+  A08 RedDeerStag  walking                pos=(-1026.4351,-585.7772) y=128.5302 speed=1.4500 dist=881.9078 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          walking                pos=(-872.4171,466.8728) y=32.0216 speed=1.0500 dist=771.4416 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          walking                pos=(-411.6252,501.5809) y=10.1397 speed=1.0500 dist=1210.9535 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare walking                pos=(-1288.9446,371.9596) y=74.1532 speed=0.7500 dist=372.2177 level=0.0000 aw=0 brain=calm vis=1
+  A12 MountainHare walking                pos=(-1251.0623,610.4631) y=59.0135 speed=0.7500 dist=582.4013 level=0.0000 aw=0 brain=calm vis=1
+  A13 MountainHare grazing                pos=(-1471.5883,282.2836) y=90.3183 speed=0.0000 dist=187.6812 level=0.0000 aw=0 brain=calm vis=1
+  A14 MountainHare standing               pos=(-1330.4856,575.3007) y=54.3338 speed=0.0000 dist=512.8063 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        striking at prey       pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=1098.1144 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=1706.1467 level=0.0000 aw=0 brain=calm vis=1
+  A17 Mallard      swimming               pos=(-399.4481,660.4326) y=0.0000 speed=0.5500 dist=1281.4298 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      swimming               pos=(-402.6352,656.0198) y=0.0000 speed=0.5500 dist=1276.6738 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      swimming               pos=(-403.2349,664.0922) y=0.0000 speed=0.5500 dist=1279.5636 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      swimming               pos=(-393.6900,663.1560) y=0.0000 speed=0.5500 dist=1287.7994 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-399.3860,658.6226) y=0.0000 speed=0.5500 dist=1280.7189 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-403.4062,656.9451) y=0.0000 speed=0.5280 dist=1276.3666 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    pecking                pos=(-1567.7726,-773.6255) y=242.7911 speed=0.0000 dist=890.2612 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1556.7511,-777.5655) y=240.8885 speed=0.0000 dist=894.1701 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    pecking                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=903.0480 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    walking                pos=(-1567.6423,-772.0718) y=242.8156 speed=0.4000 dist=888.7064 level=0.0000 aw=0 brain=calm vis=0
+STEP 3 t=46.7333 tag=species player=(-1559.6857,101.1725,116.7450) yaw=0.4354 pitch=-0.0714 speed=0.0000 hash=3904181028890575867 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  running away           pos=(-1509.6979,224.2080) y=94.9416 speed=8.0000 dist=118.5203 level=0.8542 aw=2 brain=fleeing vis=1
+  A02 RedDeerStag  running away           pos=(-1530.3071,226.5775) y=99.2636 speed=8.5000 dist=113.6938 level=0.7851 aw=2 brain=fleeing vis=1
+  A03 RedDeerHind  running away           pos=(-1522.3646,221.4750) y=97.4258 speed=8.0000 dist=111.1811 level=0.8583 aw=2 brain=fleeing vis=1
+  A04 RedDeerHind  running away           pos=(-1503.8976,223.0594) y=93.9144 speed=8.0000 dist=120.0627 level=0.8550 aw=2 brain=fleeing vis=1
+  A05 RedDeerHind  running away           pos=(-1518.3319,223.5235) y=96.6526 speed=8.0000 dist=114.5067 level=0.8567 aw=2 brain=fleeing vis=1
+  A06 RedDeerCalf  running away           pos=(-1526.6293,212.1737) y=97.4606 speed=7.0000 dist=100.9918 level=0.8200 aw=2 brain=fleeing vis=1
+  A07 RedDeerCalf  running away           pos=(-1507.2941,212.9190) y=94.8924 speed=7.0000 dist=109.5185 level=0.7840 aw=2 brain=fleeing vis=1
+  A08 RedDeerStag  walking                pos=(-1022.7107,-588.0294) y=127.8997 speed=1.4500 dist=886.0300 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          walking                pos=(-870.0854,468.9904) y=31.8304 speed=1.0500 dist=774.3547 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          walking                pos=(-409.2614,499.5243) y=10.2079 speed=1.0500 dist=1212.4338 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare walking                pos=(-1286.7803,372.5583) y=74.1460 speed=0.7500 dist=374.0559 level=0.0000 aw=0 brain=calm vis=1
+  A12 MountainHare standing               pos=(-1253.2136,609.8367) y=58.8404 speed=0.5500 dist=580.5726 level=0.0000 aw=0 brain=calm vis=1
+  A13 MountainHare grazing                pos=(-1471.5883,282.2836) y=90.3183 speed=0.0000 dist=187.5211 level=0.0000 aw=0 brain=calm vis=1
+  A14 MountainHare walking                pos=(-1330.5001,575.3100) y=54.3343 speed=0.1125 dist=512.6479 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=1097.9833 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=1706.0333 level=0.0000 aw=0 brain=calm vis=1
+  A17 Mallard      swimming               pos=(-398.3055,661.6246) y=0.0000 speed=0.5500 dist=1282.8474 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      swimming               pos=(-403.3036,657.4911) y=0.0000 speed=0.5500 dist=1276.5680 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      swimming               pos=(-404.3420,665.3018) y=0.0000 speed=0.5500 dist=1278.9579 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      swimming               pos=(-392.5699,664.3674) y=0.0000 speed=0.5500 dist=1289.2048 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-400.3220,659.9720) y=0.0000 speed=0.5500 dist=1280.3202 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-403.6517,658.5748) y=0.0000 speed=0.5500 dist=1276.7122 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    pecking                pos=(-1567.7726,-773.6255) y=242.7911 speed=0.0000 dist=890.4073 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1556.7511,-777.5655) y=240.8885 speed=0.0000 dist=894.3154 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    standing               pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=903.1935 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    standing               pos=(-1567.1371,-772.4294) y=242.6724 speed=0.0000 dist=889.2056 level=0.0000 aw=0 brain=calm vis=0
+STEP 4 t=63.3000 tag=species player=(-1571.8715,103.0216,90.6043) yaw=-2.7061 pitch=0.0000 speed=1.7506 hash=8534274574284214613 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1494.6327,256.6079) y=91.4968 speed=0.0000 dist=183.0930 level=0.0259 aw=0 brain=calm vis=0
+  A02 RedDeerStag  walking                pos=(-1512.2245,259.9315) y=94.9561 speed=0.0580 dist=179.5257 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1507.4541,253.9484) y=93.7598 speed=0.0000 dist=175.5872 level=0.0708 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1488.8324,255.4616) y=90.7224 speed=0.0000 dist=184.5898 level=0.0833 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1503.2812,255.9337) y=92.8471 speed=0.0000 dist=178.9928 level=0.0317 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  standing               pos=(-1513.7543,240.6658) y=94.9202 speed=0.0000 dist=160.9226 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  walking                pos=(-1493.8540,241.1489) y=90.7405 speed=0.0460 dist=169.5594 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  standing               pos=(-1002.2742,-600.3906) y=125.9147 speed=0.7167 dist=895.4971 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          walking                pos=(-871.6803,463.8664) y=32.1024 speed=1.0500 dist=793.4685 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          grazing                pos=(-399.0599,490.3432) y=10.9165 speed=0.0000 dist=1239.0634 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1284.7809,373.1090) y=74.0366 speed=0.0000 dist=402.7778 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare walking                pos=(-1249.5143,612.4106) y=59.5132 speed=0.7500 dist=613.3481 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare grazing                pos=(-1471.5883,282.2836) y=90.3183 speed=0.0000 dist=216.3277 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare standing               pos=(-1323.5900,582.7244) y=54.4419 speed=0.0000 dist=551.2040 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        striking at prey       pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=1121.7256 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=1726.5594 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      dabbling               pos=(-394.6366,665.4414) y=0.0000 speed=0.0000 dist=1310.0837 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-403.2218,658.3267) y=0.0000 speed=0.0000 dist=1299.2501 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-404.5433,668.6942) y=0.0000 speed=0.0000 dist=1302.6293 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-389.8700,667.2388) y=0.0000 speed=0.0000 dist=1315.1559 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-399.9736,664.7532) y=0.0000 speed=0.0000 dist=1304.9872 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      floating               pos=(-402.7043,664.0579) y=0.0000 speed=0.0000 dist=1302.2291 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    walking                pos=(-1571.2887,-774.7498) y=243.8237 speed=0.4000 dist=865.3543 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    walking                pos=(-1554.9403,-779.0089) y=240.3024 speed=0.4000 dist=869.7780 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    pecking                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=877.1161 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1570.3486,-770.8950) y=243.3702 speed=0.0000 dist=861.5007 level=0.0000 aw=0 brain=calm vis=0
+STEP 5 t=63.4000 tag=species player=(-1592.1873,113.4652,47.9480) yaw=1.5725 pitch=-0.0757 speed=0.6909 hash=111349808026885095 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=150.0972 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=153.7298 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1506.7244,194.4274) y=92.4360 speed=0.0000 dist=169.5881 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1536.0496,176.8795) y=93.0892 speed=0.0000 dist=140.6229 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1542.7057,213.9072) y=100.6017 speed=0.0000 dist=173.1788 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1519.3591,187.9443) y=93.3397 speed=0.0000 dist=157.8066 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=143.5729 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1041.8741,-576.4521) y=129.4061 speed=0.0000 dist=832.2980 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-890.9203,450.0483) y=33.4217 speed=0.0000 dist=808.3687 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          grazing                pos=(-369.1713,554.8533) y=4.1724 speed=0.0000 dist=1323.9037 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1297.1704,380.0832) y=75.6478 speed=0.0000 dist=444.2395 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1243.7568,612.3638) y=59.7340 speed=0.0000 dist=663.3016 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare grazing                pos=(-1477.9678,296.8559) y=91.4545 speed=0.0000 dist=273.8636 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1320.9624,572.1613) y=53.6314 speed=0.0000 dist=590.2224 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=1161.3293 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(45.1439,697.9754) y=-0.2911 speed=0.0000 dist=1761.6438 level=0.0000 aw=0 brain=calm vis=1
+  A17 Mallard      floating               pos=(-397.9609,652.1191) y=0.0000 speed=0.0000 dist=1338.3569 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-393.3898,652.0819) y=0.0000 speed=0.0000 dist=1342.4205 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-395.9744,659.7658) y=0.0000 speed=0.0000 dist=1343.5945 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-409.1853,657.8904) y=0.0000 speed=0.0000 dist=1330.9858 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-389.6475,646.4687) y=0.0000 speed=0.0000 dist=1343.2532 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      floating               pos=(-407.4861,642.5901) y=0.0000 speed=0.0000 dist=1325.5626 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    grazing                pos=(-1564.4711,-772.7859) y=242.1159 speed=0.0000 dist=821.2018 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    grazing                pos=(-1554.1691,-774.4521) y=240.1558 speed=0.0000 dist=823.2784 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    grazing                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=834.9693 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    grazing                pos=(-1572.7224,-772.0900) y=244.0080 speed=0.0000 dist=820.2690 level=0.0000 aw=0 brain=calm vis=0
+STEP 6 t=173.9667 tag=species player=(-1543.4164,97.9782,126.6345) yaw=0.8494 pitch=-0.1973 speed=0.8493 hash=2549003721823341301 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  running away           pos=(-1500.6428,164.2546) y=86.9980 speed=8.0000 dist=56.9636 level=1.0000 aw=2 brain=fleeing vis=1
+  A02 RedDeerStag  running away           pos=(-1534.4253,179.2891) y=93.3055 speed=7.6667 dist=53.4167 level=0.9042 aw=2 brain=fleeing vis=1
+  A03 RedDeerHind  running away           pos=(-1508.5854,166.1804) y=88.5146 speed=4.8714 dist=52.6979 level=1.0000 aw=2 brain=fleeing vis=1
+  A04 RedDeerHind  running away           pos=(-1496.1296,159.6057) y=85.8283 speed=8.0000 dist=57.6466 level=1.0000 aw=2 brain=fleeing vis=1
+  A05 RedDeerHind  running away           pos=(-1523.4108,158.3538) y=90.4220 speed=8.0000 dist=37.5011 level=1.0000 aw=2 brain=fleeing vis=1
+  A06 RedDeerCalf  running away           pos=(-1515.2732,164.1403) y=89.1791 speed=7.0000 dist=46.8905 level=0.9780 aw=2 brain=fleeing vis=1
+  A07 RedDeerCalf  running away           pos=(-1502.5533,158.2343) y=86.6619 speed=7.0000 dist=51.6559 level=0.8376 aw=2 brain=fleeing vis=1
+  A08 RedDeerStag  walking                pos=(-1023.3909,-575.0931) y=127.0665 speed=1.4500 dist=873.4117 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          trotting               pos=(-835.9738,413.4784) y=33.9787 speed=2.5000 dist=763.3835 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          trotting               pos=(-358.3101,447.6797) y=15.4716 speed=2.5000 dist=1227.8219 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare walking                pos=(-1284.7781,373.1102) y=74.0365 speed=0.0600 dist=357.2730 level=0.0000 aw=0 brain=calm vis=1
+  A12 MountainHare grazing                pos=(-1247.5129,621.0446) y=61.6249 speed=0.0000 dist=576.1945 level=0.0000 aw=0 brain=calm vis=1
+  A13 MountainHare walking                pos=(-1473.8246,279.5636) y=90.6037 speed=0.7500 dist=168.0188 level=0.0000 aw=0 brain=calm vis=1
+  A14 MountainHare walking                pos=(-1311.9502,584.4575) y=53.6201 speed=0.7500 dist=513.0092 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5463) y=-0.2684 speed=0.0000 dist=1078.9493 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=1687.3644 level=0.0000 aw=0 brain=calm vis=1
+  A17 Mallard      floating               pos=(-401.4274,667.8876) y=0.0000 speed=0.0000 dist=1263.7617 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-404.5140,665.6304) y=0.0000 speed=0.0000 dist=1260.0060 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      dabbling               pos=(-407.5039,675.5083) y=0.0000 speed=0.0000 dist=1261.5703 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      dabbling               pos=(-390.4806,674.4589) y=0.0000 speed=0.0000 dist=1276.4688 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-403.5197,671.2468) y=0.0000 speed=0.0000 dist=1263.3159 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      floating               pos=(-406.3141,672.5658) y=0.0000 speed=0.0000 dist=1261.3654 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    walking                pos=(-1569.8542,-773.4803) y=243.2786 speed=0.4000 dist=900.5030 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1553.7231,-777.2593) y=239.9786 speed=0.0000 dist=903.9526 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    pecking                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=913.2555 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1574.9585,-768.8894) y=244.4732 speed=0.0000 dist=896.0792 level=0.0000 aw=0 brain=calm vis=0
+STEP 7 t=176.9667 tag=species player=(-1543.3579,97.9644,126.6860) yaw=0.8494 pitch=-0.1973 speed=0.0000 hash=12161629570055617295 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  running away           pos=(-1482.6252,180.1051) y=86.7368 speed=8.0000 dist=80.8830 level=1.0000 aw=2 brain=fleeing vis=1
+  A02 RedDeerStag  running away           pos=(-1510.0275,185.6796) y=90.8703 speed=8.5000 dist=67.7582 level=1.0000 aw=2 brain=fleeing vis=1
+  A03 RedDeerHind  running away           pos=(-1491.2086,181.3564) y=87.7395 speed=8.0000 dist=75.5540 level=1.0000 aw=2 brain=fleeing vis=1
+  A04 RedDeerHind  running away           pos=(-1477.9952,175.3253) y=85.6977 speed=8.0000 dist=81.4743 level=1.0000 aw=2 brain=fleeing vis=1
+  A05 RedDeerHind  running away           pos=(-1502.7678,170.5020) y=88.0405 speed=8.0000 dist=59.7277 level=1.0000 aw=2 brain=fleeing vis=1
+  A06 RedDeerCalf  running away           pos=(-1497.6929,175.5084) y=87.6422 speed=7.0000 dist=66.8501 level=0.9480 aw=2 brain=fleeing vis=1
+  A07 RedDeerCalf  running away           pos=(-1484.4202,168.6523) y=85.0857 speed=7.0000 dist=72.3521 level=0.7587 aw=2 brain=fleeing vis=1
+  A08 RedDeerStag  walking                pos=(-1026.2645,-571.8416) y=127.0984 speed=1.4500 dist=869.0952 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          trotting               pos=(-829.5932,409.6272) y=34.5815 speed=2.5000 dist=767.7993 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          trotting               pos=(-353.1301,442.2573) y=15.9641 speed=2.5000 dist=1231.3518 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare walking                pos=(-1286.1515,374.0717) y=74.0781 speed=0.7500 dist=356.8681 level=0.0000 aw=0 brain=calm vis=1
+  A12 MountainHare grazing                pos=(-1247.5129,621.0446) y=61.6249 speed=0.0000 dist=576.1204 level=0.0000 aw=0 brain=calm vis=1
+  A13 MountainHare walking                pos=(-1475.2551,277.8305) y=90.7728 speed=0.7500 dist=165.7789 level=0.0000 aw=0 brain=calm vis=1
+  A14 MountainHare grazing                pos=(-1311.2428,584.6366) y=53.6005 speed=0.0000 dist=513.4162 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5463) y=-0.2684 speed=0.0000 dist=1078.8730 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        striking at prey       pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=1687.2919 level=0.0000 aw=0 brain=calm vis=1
+  A17 Mallard      swimming               pos=(-402.1085,667.6819) y=0.0000 speed=0.5500 dist=1262.9833 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-404.5140,665.6304) y=0.0000 speed=0.0000 dist=1259.9313 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-407.5039,675.5083) y=0.0000 speed=0.0000 dist=1261.4952 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-390.4806,674.4589) y=0.0000 speed=0.0000 dist=1276.3938 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-403.5197,671.2468) y=0.0000 speed=0.0000 dist=1263.2410 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      dabbling               pos=(-406.3141,672.5658) y=0.0000 speed=0.0000 dist=1261.2903 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    walking                pos=(-1568.9844,-774.3043) y=243.1367 speed=0.4000 dist=901.3546 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    standing               pos=(-1553.7231,-777.2593) y=239.9786 speed=0.0000 dist=904.0046 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    pecking                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=913.3080 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1574.9585,-768.8894) y=244.4732 speed=0.0000 dist=896.1328 level=0.0000 aw=0 brain=calm vis=0
+STEP 8 t=202.5667 tag=species player=(-1576.8932,103.8023,97.2021) yaw=-2.2922 pitch=0.0000 speed=1.7506 hash=9385414895833028493 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  walking                pos=(-1401.7478,251.2572) y=75.0798 speed=0.0520 dist=233.2571 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  walking                pos=(-1420.8121,256.8117) y=77.5548 speed=0.0580 dist=223.2410 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  walking                pos=(-1410.3290,252.5060) y=75.7659 speed=0.0520 dist=227.7344 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1397.2961,246.3128) y=74.4190 speed=0.0000 dist=233.4290 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1420.7909,240.0607) y=77.0736 speed=0.0000 dist=211.6046 level=0.0567 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  walking                pos=(-1423.1987,239.6330) y=77.5751 speed=1.1500 dist=209.5436 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  walking                pos=(-1409.7958,232.5136) y=75.1463 speed=1.1500 dist=215.0134 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  walking                pos=(-1027.1506,-585.5901) y=128.6164 speed=1.4500 dist=876.5969 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          walking                pos=(-844.8123,411.6085) y=34.2972 speed=1.0500 dist=796.7394 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          walking                pos=(-358.6834,455.5301) y=14.7196 speed=1.0500 dist=1269.8164 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1293.4713,378.0638) y=74.6944 speed=0.0000 dist=399.0128 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1247.5129,621.0446) y=61.6249 speed=0.0000 dist=618.7910 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare walking                pos=(-1478.1281,279.1102) y=91.4731 speed=0.7500 dist=206.9906 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare walking                pos=(-1317.7661,584.7131) y=53.9572 speed=0.7500 dist=552.0995 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5463) y=-0.2684 speed=0.0000 dist=1122.6864 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=1728.9409 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      dabbling               pos=(-407.8335,666.0999) y=0.0000 speed=0.0000 dist=1300.1328 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-411.7724,663.9795) y=0.0000 speed=0.0000 dist=1295.6631 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      swimming               pos=(-413.1863,673.6616) y=0.0000 speed=0.5500 dist=1298.6605 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-397.6811,672.5491) y=0.0000 speed=0.0000 dist=1312.0842 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-410.5440,668.6743) y=0.0000 speed=0.0000 dist=1298.8268 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-412.6706,670.9260) y=0.0000 speed=0.5500 dist=1297.9110 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    pecking                pos=(-1563.9644,-774.0812) y=242.0846 speed=0.0000 dist=871.3793 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    walking                pos=(-1556.4929,-777.9555) y=240.8383 speed=0.4000 dist=875.3954 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    standing               pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=883.7881 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1578.7443,-768.3877) y=245.2539 speed=0.4000 dist=865.5918 level=0.0000 aw=0 brain=calm vis=0
+STEP 9 t=202.6667 tag=species player=(-1592.2192,113.4750,47.9719) yaw=1.5725 pitch=-0.0757 speed=0.6915 hash=111349808026885095 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=150.0892 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=153.7125 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1506.7244,194.4274) y=92.4360 speed=0.0000 dist=169.5835 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1536.0496,176.8795) y=93.0892 speed=0.0000 dist=140.6137 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1542.7057,213.9072) y=100.6017 speed=0.0000 dist=173.1650 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1519.3591,187.9443) y=93.3397 speed=0.0000 dist=157.8001 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=143.5661 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1041.8741,-576.4521) y=129.4061 speed=0.0000 dist=832.3371 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-890.9203,450.0483) y=33.4217 speed=0.0000 dist=808.3846 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          grazing                pos=(-369.1713,554.8533) y=4.1724 speed=0.0000 dist=1323.9242 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1297.1704,380.0832) y=75.6478 speed=0.0000 dist=444.2429 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1243.7568,612.3638) y=59.7340 speed=0.0000 dist=663.2980 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare grazing                pos=(-1477.9678,296.8559) y=91.4545 speed=0.0000 dist=273.8551 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1320.9624,572.1613) y=53.6314 speed=0.0000 dist=590.2159 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=1161.3436 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(45.1439,697.9754) y=-0.2911 speed=0.0000 dist=1761.6647 level=0.0000 aw=0 brain=calm vis=1
+  A17 Mallard      floating               pos=(-397.9609,652.1191) y=0.0000 speed=0.0000 dist=1338.3746 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-393.3898,652.0819) y=0.0000 speed=0.0000 dist=1342.4384 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-395.9744,659.7658) y=0.0000 speed=0.0000 dist=1343.6122 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-409.1853,657.8904) y=0.0000 speed=0.0000 dist=1331.0033 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-389.6475,646.4687) y=0.0000 speed=0.0000 dist=1343.2711 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      floating               pos=(-407.4861,642.5901) y=0.0000 speed=0.0000 dist=1325.5804 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    grazing                pos=(-1564.4711,-772.7859) y=242.1159 speed=0.0000 dist=821.2267 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    grazing                pos=(-1554.1691,-774.4521) y=240.1558 speed=0.0000 dist=823.3036 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    grazing                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=834.9943 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    grazing                pos=(-1572.7224,-772.0900) y=244.0080 speed=0.0000 dist=820.2936 level=0.0000 aw=0 brain=calm vis=0
+STEP 10 t=216.2000 tag=species player=(-1567.0619,102.2679,101.4377) yaw=0.4379 pitch=-0.0810 speed=4.3993 hash=4078916225158296035 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  running away           pos=(-1523.2732,194.9559) y=94.9380 speed=8.0000 dist=103.2623 level=1.0000 aw=2 brain=fleeing vis=1
+  A02 RedDeerStag  running away           pos=(-1549.9176,203.0648) y=98.4299 speed=8.5000 dist=103.0631 level=1.0000 aw=2 brain=fleeing vis=1
+  A03 RedDeerHind  running away           pos=(-1530.7487,195.6229) y=96.1449 speed=7.9817 dist=100.9431 level=1.0000 aw=2 brain=fleeing vis=1
+  A04 RedDeerHind  running away           pos=(-1515.5743,191.6125) y=92.9916 speed=2.5333 dist=103.8387 level=1.0000 aw=2 brain=fleeing vis=1
+  A05 RedDeerHind  running away           pos=(-1534.1869,194.9200) y=96.4400 speed=7.9670 dist=99.0944 level=1.0000 aw=2 brain=fleeing vis=1
+  A06 RedDeerCalf  running away           pos=(-1523.6835,191.9803) y=94.6811 speed=7.0000 dist=100.3975 level=0.9662 aw=2 brain=fleeing vis=1
+  A07 RedDeerCalf  running away           pos=(-1508.5040,189.8391) y=91.5641 speed=4.9385 dist=106.0370 level=1.0000 aw=2 brain=fleeing vis=1
+  A08 RedDeerStag  grazing                pos=(-1041.8741,-576.4521) y=129.4061 speed=0.0000 dist=857.5294 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-890.9203,450.0483) y=33.4217 speed=0.0000 dist=760.7213 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          trotting               pos=(-387.1830,539.4775) y=6.8817 speed=2.5000 dist=1258.5679 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare walking                pos=(-1295.3542,373.2597) y=74.9226 speed=0.7500 dist=384.3335 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1243.7568,612.3638) y=59.7340 speed=0.0000 dist=604.6252 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare walking                pos=(-1474.9227,295.3185) y=90.7145 speed=0.7500 dist=214.6612 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1320.9624,572.1613) y=53.6314 speed=0.0000 dist=531.1739 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=1112.0642 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=1718.2493 level=0.0000 aw=0 brain=calm vis=1
+  A17 Mallard      swimming               pos=(-393.8235,656.3846) y=0.0000 speed=0.5500 dist=1297.8654 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-398.7583,652.8849) y=0.0000 speed=0.0000 dist=1291.9083 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      swimming               pos=(-401.4803,661.7366) y=0.0000 speed=0.5500 dist=1293.2577 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      swimming               pos=(-402.5558,658.6329) y=0.0000 speed=0.5500 dist=1290.9458 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-393.7312,650.8076) y=0.0000 speed=0.5500 dist=1295.5741 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-405.6633,647.5599) y=0.0000 speed=0.5500 dist=1283.3925 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    pecking                pos=(-1565.5607,-770.5826) y=242.4352 speed=0.0000 dist=872.0215 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1552.9662,-777.3933) y=239.6875 speed=0.0000 dist=878.9440 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    pecking                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=887.9041 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1572.7224,-772.0900) y=244.0080 speed=0.0000 dist=873.5461 level=0.0000 aw=0 brain=calm vis=0
+STEP 11 t=219.2000 tag=species player=(-1566.8909,102.3144,101.8029) yaw=0.4379 pitch=-0.0810 speed=0.0000 hash=12971481172894288523 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  running away           pos=(-1513.0999,216.6909) y=96.0261 speed=8.0000 dist=126.8571 level=0.8567 aw=2 brain=fleeing vis=1
+  A02 RedDeerStag  running away           pos=(-1532.2808,221.1504) y=99.4035 speed=8.5000 dist=124.2646 level=0.8567 aw=2 brain=fleeing vis=1
+  A03 RedDeerHind  running away           pos=(-1524.0460,218.0262) y=98.0377 speed=8.0000 dist=123.8690 level=0.8600 aw=2 brain=fleeing vis=1
+  A04 RedDeerHind  running away           pos=(-1508.9243,211.4884) y=94.9118 speed=8.0000 dist=124.0606 level=0.8583 aw=2 brain=fleeing vis=1
+  A05 RedDeerHind  running away           pos=(-1522.0425,215.4716) y=97.3167 speed=8.0000 dist=122.1963 level=0.8583 aw=2 brain=fleeing vis=1
+  A06 RedDeerCalf  running away           pos=(-1525.3809,211.6598) y=97.1632 speed=7.0000 dist=117.4377 level=0.7947 aw=2 brain=fleeing vis=1
+  A07 RedDeerCalf  running away           pos=(-1507.6544,208.8215) y=94.2198 speed=7.0000 dist=122.3190 level=0.8220 aw=2 brain=fleeing vis=1
+  A08 RedDeerStag  grazing                pos=(-1041.8741,-576.4521) y=129.4061 speed=0.0000 dist=857.7134 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-890.9203,450.0483) y=33.4217 speed=0.0000 dist=760.4019 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          trotting               pos=(-391.8319,533.7588) y=7.2895 speed=2.4335 dist=1251.9382 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare walking                pos=(-1294.8323,371.0706) y=74.8782 speed=0.7500 dist=382.7806 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare standing               pos=(-1243.7568,612.3638) y=59.7340 speed=0.0000 dist=604.2252 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare walking                pos=(-1472.9012,294.3316) y=90.0755 speed=0.7500 dist=214.2460 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare standing               pos=(-1320.9624,572.1613) y=53.6314 speed=0.0000 dist=530.7709 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=1111.7316 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=1717.9615 level=0.0000 aw=0 brain=calm vis=1
+  A17 Mallard      floating               pos=(-392.7519,657.4920) y=0.0000 speed=0.0000 dist=1298.9968 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-398.7583,652.8849) y=0.0000 speed=0.0000 dist=1291.5979 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-401.3463,662.7982) y=0.0000 speed=0.0000 dist=1293.5261 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-401.7878,658.8105) y=0.0000 speed=0.0000 dist=1291.4033 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-394.2733,652.1489) y=0.0000 speed=0.0000 dist=1295.3427 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-404.9631,649.0538) y=0.0000 speed=0.5500 dist=1284.3518 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    pecking                pos=(-1565.5607,-770.5826) y=242.4352 speed=0.0000 dist=872.3865 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1552.9662,-777.3933) y=239.6875 speed=0.0000 dist=879.3065 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    pecking                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=888.2681 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    walking                pos=(-1572.3467,-771.8224) y=243.8806 speed=0.4000 dist=873.6423 level=0.0000 aw=0 brain=calm vis=0
+STEP 12 t=235.7667 tag=species player=(-1579.1378,106.0601,75.6936) yaw=-2.7036 pitch=0.0000 speed=1.7505 hash=7919517505430714203 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  standing               pos=(-1497.9529,249.0520) y=91.5024 speed=0.0000 dist=191.4266 level=0.0283 aw=0 brain=calm vis=0
+  A02 RedDeerStag  walking                pos=(-1514.3925,254.6093) y=95.3414 speed=0.0580 dist=190.2703 level=0.0283 aw=0 brain=calm vis=0
+  A03 RedDeerHind  alert, head up         pos=(-1508.9054,250.3939) y=93.9776 speed=0.0000 dist=188.2891 level=0.2283 aw=1 brain=watching vis=0
+  A04 RedDeerHind  grazing                pos=(-1493.9884,243.9495) y=90.7411 speed=0.0000 dist=188.5748 level=0.0883 aw=0 brain=calm vis=0
+  A05 RedDeerHind  alert, head up         pos=(-1506.8583,247.8170) y=93.3614 speed=0.0000 dist=186.6837 level=0.2367 aw=1 brain=watching vis=0
+  A06 RedDeerCalf  standing               pos=(-1513.5020,240.5617) y=94.8036 speed=0.0000 dist=177.4530 level=0.1020 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  standing               pos=(-1495.2394,237.5034) y=90.6779 speed=0.0000 dist=182.2673 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  walking                pos=(-1039.2634,-578.0197) y=129.3803 speed=1.4500 dist=847.8239 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          walking                pos=(-880.4399,459.5788) y=32.6637 speed=1.0500 dist=797.2118 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          walking                pos=(-419.8539,508.5574) y=10.1038 speed=1.0500 dist=1237.4613 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare standing               pos=(-1294.6981,370.5080) y=74.8484 speed=0.0000 dist=409.6602 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare walking                pos=(-1243.7577,612.4448) y=59.7488 speed=0.2209 dist=632.9152 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare walking                pos=(-1470.8088,284.8980) y=89.8142 speed=0.7500 dist=235.5879 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare walking                pos=(-1324.8121,573.5494) y=53.3450 speed=0.7500 dist=559.0546 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=1135.6437 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        striking at prey       pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=1738.6678 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      swimming               pos=(-397.9744,659.4709) y=0.0000 speed=0.5500 dist=1317.5520 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-398.7583,652.8849) y=0.0000 speed=0.0000 dist=1313.9427 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      dabbling               pos=(-401.3463,662.7982) y=0.0000 speed=0.0000 dist=1316.0109 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      swimming               pos=(-395.8309,661.1674) y=0.0000 speed=0.5500 dist=1320.2252 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-396.7958,656.1603) y=0.0000 speed=0.5500 dist=1317.1462 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-403.2198,655.7328) y=0.0000 speed=0.5500 dist=1311.1936 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    walking                pos=(-1566.1793,-771.3176) y=242.5604 speed=0.4000 dist=847.1104 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1556.7511,-777.5655) y=240.8885 speed=0.0000 dist=853.5527 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    standing               pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=862.3268 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1570.3047,-770.2317) y=243.4166 speed=0.0000 dist=845.9714 level=0.0000 aw=0 brain=calm vis=0
+STEP 13 t=235.8667 tag=species player=(-1225.5658,78.8721,248.2118) yaw=1.7393 pitch=-0.0673 speed=0.6901 hash=111349808026885095 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=309.3930 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=340.2951 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1506.7244,194.4274) y=92.4360 speed=0.0000 dist=286.2567 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1536.0496,176.8795) y=93.0892 speed=0.0000 dist=318.5725 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1542.7057,213.9072) y=100.6017 speed=0.0000 dist=318.9898 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1519.3591,187.9443) y=93.3397 speed=0.0000 dist=299.9111 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=310.0615 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1041.8741,-576.4521) y=129.4061 speed=0.0000 dist=844.8747 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-890.9203,450.0483) y=33.4217 speed=0.0000 dist=390.8012 level=0.0000 aw=0 brain=calm vis=1
+  A10 Fox          grazing                pos=(-369.1713,554.8533) y=4.1724 speed=0.0000 dist=909.6376 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1297.1704,380.0832) y=75.6478 speed=0.0000 dist=150.0576 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1243.7568,612.3638) y=59.7340 speed=0.0000 dist=364.6061 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare grazing                pos=(-1477.9678,296.8559) y=91.4545 speed=0.0000 dist=257.0467 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1320.9624,572.1613) y=53.6314 speed=0.0000 dist=337.7037 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=744.7807 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(45.1439,697.9754) y=-0.2911 speed=0.0000 dist=1347.9579 level=0.0000 aw=0 brain=calm vis=1
+  A17 Mallard      floating               pos=(-397.9609,652.1191) y=0.0000 speed=0.0000 dist=920.9077 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-393.3898,652.0819) y=0.0000 speed=0.0000 dist=925.0015 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-395.9744,659.7658) y=0.0000 speed=0.0000 dist=926.0662 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-409.1853,657.8904) y=0.0000 speed=0.0000 dist=913.4077 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-389.6475,646.4687) y=0.0000 speed=0.0000 dist=925.9417 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      floating               pos=(-407.4861,642.5901) y=0.0000 speed=0.0000 dist=908.1787 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    grazing                pos=(-1564.4711,-772.7859) y=242.1159 speed=0.0000 dist=1075.7756 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    grazing                pos=(-1554.1691,-774.4521) y=240.1558 speed=0.0000 dist=1074.1609 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    grazing                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1087.7452 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    grazing                pos=(-1572.7224,-772.0900) y=244.0080 speed=0.0000 dist=1077.7448 level=0.0000 aw=0 brain=calm vis=0
+STEP 14 t=308.0667 tag=species player=(-1280.2983,74.2154,361.5333) yaw=-0.2778 pitch=-0.0636 speed=1.7500 hash=17244407493083409377 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  walking                pos=(-1522.7596,176.4408) y=91.7093 speed=1.3000 dist=305.0356 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=325.5726 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1549.0201,179.8790) y=95.1814 speed=0.0000 dist=324.3605 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1523.9965,174.5813) y=91.3537 speed=0.0000 dist=307.1479 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1544.5167,178.6565) y=94.6520 speed=0.0000 dist=321.3336 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1549.1812,177.1789) y=94.9060 speed=0.0000 dist=326.0131 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=308.7995 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1002.1743,-600.4510) y=125.8909 speed=0.0000 dist=1001.3824 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          walking                pos=(-875.7570,455.1067) y=32.7046 speed=1.0500 dist=415.2225 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          grazing                pos=(-399.0599,490.3432) y=10.9165 speed=0.0000 dist=890.6027 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare running away           pos=(-1286.3868,383.0675) y=73.9256 speed=9.0000 dist=22.3783 level=0.8499 aw=2 brain=fleeing vis=1
+  A12 MountainHare standing               pos=(-1245.0725,615.1805) y=59.9618 speed=0.0000 dist=256.0816 level=0.0000 aw=0 brain=calm vis=1
+  A13 MountainHare standing               pos=(-1471.5883,282.2836) y=90.3183 speed=0.0000 dist=207.0564 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare standing               pos=(-1323.5900,582.7244) y=54.4419 speed=0.0000 dist=225.3878 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=737.2082 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=1366.2880 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      floating               pos=(-394.6366,665.4414) y=0.0000 speed=0.0000 dist=936.3530 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-403.2218,658.3267) y=0.0000 speed=0.0000 dist=925.9317 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-404.5433,668.6942) y=0.0000 speed=0.0000 dist=928.0596 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-389.8700,667.2388) y=0.0000 speed=0.0000 dist=941.4449 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-399.9736,664.7532) y=0.0000 speed=0.0000 dist=931.0821 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-401.2279,668.0508) y=0.0000 speed=0.5500 dist=930.9767 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    pecking                pos=(-1568.2374,-776.1832) y=243.1756 speed=0.0000 dist=1173.5876 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1553.8499,-779.8019) y=239.7974 speed=0.0000 dist=1173.6594 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    standing               pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1181.8551 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1570.3486,-770.8950) y=243.3702 speed=0.0000 dist=1168.9838 level=0.0000 aw=0 brain=calm vis=0
+STEP 15 t=311.0667 tag=species player=(-1280.3444,74.2059,361.6868) yaw=-0.2778 pitch=-0.0636 speed=0.0000 hash=4992216150200295171 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  walking                pos=(-1520.5624,173.2186) y=90.7839 speed=1.3000 dist=305.3277 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=325.6095 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  standing               pos=(-1549.0201,179.8790) y=95.1814 speed=0.0000 dist=324.4083 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1523.9965,174.5813) y=91.3537 speed=0.0000 dist=307.2048 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1544.5167,178.6565) y=94.6520 speed=0.0000 dist=321.3832 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1549.1812,177.1789) y=94.9060 speed=0.0000 dist=326.0620 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  standing               pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=308.8550 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1002.1743,-600.4510) y=125.8909 speed=0.0000 dist=1001.5427 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          walking                pos=(-877.0863,452.2502) y=32.8696 speed=1.0500 dist=413.3023 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          standing               pos=(-399.0599,490.3432) y=10.9165 speed=0.0000 dist=890.6260 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare running away           pos=(-1294.8854,406.7177) y=75.3397 speed=9.0000 dist=47.3204 level=0.6188 aw=2 brain=fleeing vis=1
+  A12 MountainHare walking                pos=(-1243.8884,616.3323) y=60.4175 speed=0.7500 dist=257.2419 level=0.0000 aw=0 brain=calm vis=1
+  A13 MountainHare standing               pos=(-1471.5883,282.2836) y=90.3183 speed=0.0000 dist=207.0727 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare walking                pos=(-1322.5798,582.4832) y=54.4678 speed=0.7500 dist=224.7996 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=737.1868 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=1366.2944 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      floating               pos=(-394.6366,665.4414) y=0.0000 speed=0.0000 dist=936.3467 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-403.2218,658.3267) y=0.0000 speed=0.0000 dist=925.9261 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-404.5433,668.6942) y=0.0000 speed=0.0000 dist=928.0522 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-389.8700,667.2388) y=0.0000 speed=0.0000 dist=941.4386 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-399.9736,664.7532) y=0.0000 speed=0.0000 dist=931.0757 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      floating               pos=(-400.8521,669.0663) y=0.0000 speed=0.0000 dist=931.6592 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    standing               pos=(-1568.2374,-776.1832) y=243.1756 speed=0.0000 dist=1173.7251 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    walking                pos=(-1553.8431,-779.8046) y=239.7963 speed=0.0600 dist=1173.7991 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    standing               pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1181.9934 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1570.3486,-770.8950) y=243.3702 speed=0.0000 dist=1169.1211 level=0.0000 aw=0 brain=calm vis=0
+STEP 16 t=328.1334 tag=species player=(-1270.7690,74.4673,333.5600) yaw=2.8143 pitch=0.0000 speed=1.7504 hash=7339139261900408016 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1509.4723,156.9507) y=87.7512 speed=0.0000 dist=296.9344 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  walking                pos=(-1543.7225,183.5105) y=95.0788 speed=1.4500 dist=311.4779 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  walking                pos=(-1537.0405,162.3049) y=92.6095 speed=1.3000 dist=316.5894 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  walking                pos=(-1512.5845,160.1412) y=88.6072 speed=1.3000 dist=297.5714 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  walking                pos=(-1532.7565,161.6648) y=92.0644 speed=1.3000 dist=313.3455 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1549.1812,177.1789) y=94.9060 speed=0.0000 dist=319.3248 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  walking                pos=(-1521.6254,169.1785) y=90.5639 speed=1.1500 dist=299.9169 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  walking                pos=(-1006.1006,-595.2316) y=126.0054 speed=1.4500 dist=965.7655 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          trotting               pos=(-874.1732,438.6740) y=33.9713 speed=2.5000 dist=410.2892 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          trotting               pos=(-389.9084,480.7599) y=11.7765 speed=2.5000 dist=893.0751 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1303.6058,430.2648) y=72.2433 speed=0.0000 dist=102.1278 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare walking                pos=(-1241.2222,622.0721) y=61.4612 speed=0.7500 dist=290.0212 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare standing               pos=(-1471.5883,282.2836) y=90.3183 speed=0.0000 dist=207.2622 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1321.2783,582.1133) y=54.4964 speed=0.0000 dist=253.6335 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=740.6469 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        striking at prey       pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=1364.3340 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      swimming               pos=(-399.4587,669.9485) y=0.0000 speed=0.5500 dist=933.9908 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      swimming               pos=(-403.3487,661.3535) y=0.0000 speed=0.5500 dist=927.2899 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      swimming               pos=(-404.9391,670.0092) y=0.0000 speed=0.5500 dist=928.9023 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      swimming               pos=(-389.5254,671.6484) y=0.0000 speed=0.5500 dist=943.8719 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-400.4581,665.9772) y=0.0000 speed=0.5500 dist=931.6343 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      floating               pos=(-400.8521,669.0663) y=0.0000 speed=0.0000 dist=932.3734 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    standing               pos=(-1570.3199,-773.1901) y=243.3619 speed=0.0000 dist=1146.5715 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    standing               pos=(-1553.7231,-777.2593) y=239.9786 speed=0.0000 dist=1146.2906 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    pecking                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1157.0581 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1573.8281,-772.5480) y=244.4201 speed=0.0000 dist=1146.8739 level=0.0000 aw=0 brain=calm vis=0
+STEP 17 t=328.2334 tag=species player=(-1225.4932,78.8694,248.2078) yaw=1.7393 pitch=-0.0673 speed=0.6908 hash=111349808026885095 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=309.4632 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=340.3663 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1506.7244,194.4274) y=92.4360 speed=0.0000 dist=286.3273 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1536.0496,176.8795) y=93.0892 speed=0.0000 dist=318.6424 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1542.7057,213.9072) y=100.6017 speed=0.0000 dist=319.0616 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1519.3591,187.9443) y=93.3397 speed=0.0000 dist=299.9815 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=310.1312 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1041.8741,-576.4521) y=129.4061 speed=0.0000 dist=844.8550 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-890.9203,450.0483) y=33.4217 speed=0.0000 dist=390.7411 level=0.0000 aw=0 brain=calm vis=1
+  A10 Fox          grazing                pos=(-369.1713,554.8533) y=4.1724 speed=0.0000 dist=909.5706 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1297.1704,380.0832) y=75.6478 speed=0.0000 dist=150.0958 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1243.7568,612.3638) y=59.7340 speed=0.0000 dist=364.6137 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare grazing                pos=(-1477.9678,296.8559) y=91.4545 speed=0.0000 dist=257.1188 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1320.9624,572.1613) y=53.6314 speed=0.0000 dist=337.7281 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=744.7228 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(45.1439,697.9754) y=-0.2911 speed=0.0000 dist=1347.8907 level=0.0000 aw=0 brain=calm vis=1
+  A17 Mallard      floating               pos=(-397.9609,652.1191) y=0.0000 speed=0.0000 dist=920.8442 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-393.3898,652.0819) y=0.0000 speed=0.0000 dist=924.9380 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-395.9744,659.7658) y=0.0000 speed=0.0000 dist=926.0029 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-409.1853,657.8904) y=0.0000 speed=0.0000 dist=913.3446 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-389.6475,646.4687) y=0.0000 speed=0.0000 dist=925.8779 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      floating               pos=(-407.4861,642.5901) y=0.0000 speed=0.0000 dist=908.1151 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    grazing                pos=(-1564.4711,-772.7859) y=242.1159 speed=0.0000 dist=1075.7948 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    grazing                pos=(-1554.1691,-774.4521) y=240.1558 speed=0.0000 dist=1074.1793 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    grazing                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1087.7638 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    grazing                pos=(-1572.7224,-772.0900) y=244.0080 speed=0.0000 dist=1077.7643 level=0.0000 aw=0 brain=calm vis=0
+STEP 18 t=490.1000 tag=species player=(-1286.8977,74.1540,370.8119) yaw=-0.1097 pitch=0.0026 speed=0.8503 hash=4775405911866526372 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  walking                pos=(-1556.0621,134.9766) y=99.5209 speed=1.3000 dist=357.8656 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  walking                pos=(-1570.3967,160.9737) y=97.7411 speed=1.4500 dist=352.7092 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  walking                pos=(-1574.7795,135.9564) y=101.5143 speed=1.3000 dist=371.5280 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  walking                pos=(-1547.9802,130.0160) y=98.9765 speed=1.3000 dist=355.1714 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  walking                pos=(-1563.3232,138.8503) y=98.9962 speed=1.3000 dist=360.8563 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  walking                pos=(-1561.3779,142.5468) y=98.1067 speed=1.1500 dist=356.9935 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  walking                pos=(-1530.3417,140.4660) y=92.9162 speed=1.1500 dist=335.1480 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1024.5946,-596.2293) y=128.3568 speed=0.0000 dist=1001.9838 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          trotting               pos=(-864.7638,438.0501) y=33.6872 speed=2.5000 dist=427.4553 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          walking                pos=(-366.5843,481.6880) y=12.9123 speed=0.9723 dist=926.9683 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare running away           pos=(-1288.9413,389.7134) y=74.5470 speed=8.5629 dist=19.0117 level=0.8147 aw=2 brain=fleeing vis=1
+  A12 MountainHare standing               pos=(-1247.5129,621.0446) y=61.6249 speed=0.0000 dist=253.3131 level=0.0000 aw=0 brain=calm vis=1
+  A13 MountainHare standing               pos=(-1485.1595,291.8431) y=92.8479 speed=0.0000 dist=213.4100 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1321.0226,584.6456) y=54.4698 speed=0.0000 dist=216.5395 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-615.9355,663.3002) y=-0.1495 speed=0.0000 dist=731.9424 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        walking                pos=(43.1526,701.4349) y=-0.1460 speed=0.3525 dist=1370.5275 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      swimming               pos=(-404.6909,672.5280) y=0.0000 speed=0.5500 dist=932.3741 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      swimming               pos=(-411.7954,663.9838) y=0.0000 speed=0.0825 dist=922.9051 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      swimming               pos=(-414.6331,673.1924) y=0.0000 speed=0.0825 dist=923.1898 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      swimming               pos=(-397.7330,672.5775) y=0.0000 speed=0.2305 dist=938.9763 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      dabbling               pos=(-410.5440,668.6743) y=0.0000 speed=0.0000 dist=925.5906 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      floating               pos=(-412.7415,670.9075) y=0.0000 speed=0.0000 dist=924.2328 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    pecking                pos=(-1562.6569,-775.9907) y=241.6377 speed=0.0000 dist=1179.4911 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    walking                pos=(-1557.9878,-774.2600) y=240.9701 speed=0.3680 dist=1176.7240 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    pecking                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1189.3303 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    walking                pos=(-1578.7925,-768.3846) y=245.2714 speed=0.1120 dist=1175.9979 level=0.0000 aw=0 brain=calm vis=0
+STEP 19 t=493.1000 tag=species player=(-1286.9069,74.1557,370.8892) yaw=-0.1097 pitch=0.0026 speed=0.0000 hash=7001729198529524174 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  walking                pos=(-1552.4476,133.5113) y=98.4213 speed=1.3000 dist=356.1743 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  walking                pos=(-1572.8761,157.4259) y=98.2226 speed=1.4500 dist=356.8543 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  walking                pos=(-1574.8506,132.1971) y=101.4777 speed=1.3000 dist=374.0127 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  walking                pos=(-1547.6090,126.4840) y=99.2411 speed=1.3000 dist=357.3506 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  walking                pos=(-1565.5472,135.6735) y=99.6930 speed=1.3000 dist=364.6462 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  walking                pos=(-1564.0970,140.4293) y=98.5961 speed=1.1500 dist=360.4804 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  walking                pos=(-1532.8204,138.0700) y=93.8410 speed=1.1500 dist=338.6418 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  walking                pos=(-1024.4912,-596.3029) y=128.3561 speed=0.2175 dist=1002.1589 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          trotting               pos=(-868.6035,444.4908) y=33.2418 speed=2.5000 dist=424.7292 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          walking                pos=(-363.4481,481.4325) y=13.1328 speed=1.0251 dist=930.0516 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare running away           pos=(-1292.5769,414.4315) y=74.3133 speed=9.0000 dist=43.9100 level=0.6060 aw=2 brain=fleeing vis=0
+  A12 MountainHare standing               pos=(-1247.5129,621.0446) y=61.6249 speed=0.0000 dist=253.2382 level=0.0000 aw=0 brain=calm vis=1
+  A13 MountainHare standing               pos=(-1485.1595,291.8431) y=92.8479 speed=0.0000 dist=213.4301 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1321.0226,584.6456) y=54.4698 speed=0.0000 dist=216.4617 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-615.9355,663.3002) y=-0.1495 speed=0.0000 dist=731.9199 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        walking                pos=(44.4398,700.7000) y=-0.1402 speed=0.5000 dist=1371.5900 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      floating               pos=(-404.6493,672.6095) y=0.0000 speed=0.0000 dist=932.4235 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      swimming               pos=(-411.4284,665.3870) y=0.0000 speed=0.5500 dist=923.6836 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      swimming               pos=(-414.2713,674.5294) y=0.0000 speed=0.5500 dist=923.9536 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      swimming               pos=(-397.3204,674.0764) y=0.0000 speed=0.5500 dist=939.8333 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-410.5440,668.6743) y=0.0000 speed=0.0000 dist=925.5744 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      floating               pos=(-412.7415,670.9075) y=0.0000 speed=0.0000 dist=924.2164 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    walking                pos=(-1562.2651,-775.4339) y=241.6887 speed=0.4000 dist=1178.9310 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    walking                pos=(-1557.6254,-773.1179) y=240.8350 speed=0.4000 dist=1175.6023 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    walking                pos=(-1560.8234,-786.5477) y=242.3325 speed=0.4000 dist=1189.4076 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    walking                pos=(-1579.9083,-768.4768) y=245.5165 speed=0.4000 dist=1176.4373 level=0.0000 aw=0 brain=calm vis=0
+STEP 20 t=510.1667 tag=species player=(-1283.7886,74.8359,341.3468) yaw=3.0410 pitch=0.0000 speed=1.7502 hash=3859386406576278674 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  walking                pos=(-1532.0968,125.0396) y=94.7236 speed=1.3000 dist=329.3111 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1564.2650,144.2744) y=98.1979 speed=0.0000 dist=342.7894 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  walking                pos=(-1572.9697,130.6003) y=101.4937 speed=1.3000 dist=357.8265 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1546.7866,125.4655) y=98.5925 speed=0.0000 dist=340.2538 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  walking                pos=(-1560.8625,126.0430) y=100.4733 speed=1.3000 dist=350.8927 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1574.0381,129.6767) y=101.8953 speed=0.0000 dist=359.2339 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1543.8167,124.2335) y=97.2139 speed=0.0000 dist=338.7518 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  walking                pos=(-1022.0829,-572.2847) y=126.6858 speed=1.4500 dist=950.3748 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          trotting               pos=(-894.6650,472.9927) y=33.1712 speed=2.5000 dist=410.7892 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          walking                pos=(-345.6028,480.0369) y=13.4370 speed=1.0500 dist=948.3815 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1293.6833,439.3820) y=66.9024 speed=0.0000 dist=98.5333 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1247.5129,621.0446) y=61.6249 speed=0.0000 dist=282.0404 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare walking                pos=(-1476.5225,294.3463) y=90.9258 speed=0.7500 dist=198.3820 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1321.0226,584.6456) y=54.4698 speed=0.0000 dist=246.1314 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-616.0803,663.7921) y=-0.1963 speed=0.0000 dist=741.4885 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(51.3519,696.6235) y=-0.1972 speed=0.0000 dist=1381.6011 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      floating               pos=(-404.6493,672.6095) y=0.0000 speed=0.0000 dist=939.4791 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-410.0474,669.2527) y=0.0000 speed=0.0000 dist=933.2449 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      dabbling               pos=(-412.8566,678.4193) y=0.0000 speed=0.0000 dist=933.8846 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-396.1162,677.7467) y=0.0000 speed=0.0000 dist=949.2772 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-408.8014,673.8611) y=0.0000 speed=0.0000 dist=936.0386 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      dabbling               pos=(-410.8727,676.2325) y=0.0000 speed=0.0000 dist=934.9495 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    pecking                pos=(-1559.1145,-769.4196) y=240.6749 speed=0.0667 dist=1144.3802 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    walking                pos=(-1555.6957,-772.2723) y=240.3333 speed=0.4000 dist=1146.3337 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    walking                pos=(-1557.2675,-789.1495) y=241.3045 speed=0.4000 dist=1163.1047 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    standing               pos=(-1581.8099,-772.4797) y=246.1625 speed=0.0000 dist=1153.0073 level=0.0000 aw=0 brain=calm vis=0
+STEP 21 t=510.2667 tag=species player=(-1225.5148,78.8704,248.2032) yaw=1.7393 pitch=-0.0673 speed=0.6902 hash=111349808026885095 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=309.4411 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=340.3443 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1506.7244,194.4274) y=92.4360 speed=0.0000 dist=286.3052 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1536.0496,176.8795) y=93.0892 speed=0.0000 dist=318.6203 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1542.7057,213.9072) y=100.6017 speed=0.0000 dist=319.0396 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1519.3591,187.9443) y=93.3397 speed=0.0000 dist=299.9594 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=310.1091 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1041.8741,-576.4521) y=129.4061 speed=0.0000 dist=844.8551 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-890.9203,450.0483) y=33.4217 speed=0.0000 dist=390.7620 level=0.0000 aw=0 brain=calm vis=1
+  A10 Fox          grazing                pos=(-369.1713,554.8533) y=4.1724 speed=0.0000 dist=909.5925 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1297.1704,380.0832) y=75.6478 speed=0.0000 dist=150.0896 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1243.7568,612.3638) y=59.7340 speed=0.0000 dist=364.6173 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare grazing                pos=(-1477.9678,296.8559) y=91.4545 speed=0.0000 dist=257.0984 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1320.9624,572.1613) y=53.6314 speed=0.0000 dist=337.7264 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=744.7433 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(45.1439,697.9754) y=-0.2911 speed=0.0000 dist=1347.9127 level=0.0000 aw=0 brain=calm vis=1
+  A17 Mallard      floating               pos=(-397.9609,652.1191) y=0.0000 speed=0.0000 dist=920.8657 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-393.3898,652.0819) y=0.0000 speed=0.0000 dist=924.9595 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-395.9744,659.7658) y=0.0000 speed=0.0000 dist=926.0244 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-409.1853,657.8904) y=0.0000 speed=0.0000 dist=913.3660 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-389.6475,646.4687) y=0.0000 speed=0.0000 dist=925.8994 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      floating               pos=(-407.4861,642.5901) y=0.0000 speed=0.0000 dist=908.1365 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    grazing                pos=(-1564.4711,-772.7859) y=242.1159 speed=0.0000 dist=1075.7836 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    grazing                pos=(-1554.1691,-774.4521) y=240.1558 speed=0.0000 dist=1074.1683 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    grazing                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1087.7527 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    grazing                pos=(-1572.7224,-772.0900) y=244.0080 speed=0.0000 dist=1077.7529 level=0.0000 aw=0 brain=calm vis=0
+STEP 22 t=540.6667 tag=species player=(-1291.4543,74.8788,364.0044) yaw=-0.5889 pitch=0.0253 speed=4.3988 hash=14224915033773681275 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=297.5526 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=317.2410 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1549.0201,179.8790) y=95.1814 speed=0.0000 dist=316.6107 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1523.9965,174.5813) y=91.3537 speed=0.0000 dist=299.9282 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1544.5167,178.6565) y=94.6520 speed=0.0000 dist=313.6789 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  walking                pos=(-1538.8855,180.8663) y=93.8781 speed=1.1500 dist=307.8340 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=301.4944 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1041.8741,-576.4521) y=129.4061 speed=0.0000 dist=973.0101 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          walking                pos=(-882.5361,457.6729) y=32.7823 speed=1.0500 dist=419.5092 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          trotting               pos=(-418.7426,511.9351) y=9.6978 speed=2.5000 dist=885.1606 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare running away           pos=(-1300.6416,377.8542) y=76.4214 speed=9.0000 dist=16.6199 level=1.0000 aw=2 brain=fleeing vis=1
+  A12 MountainHare standing               pos=(-1243.7568,612.3638) y=59.7340 speed=0.0000 dist=252.8981 level=0.0000 aw=0 brain=calm vis=1
+  A13 MountainHare walking                pos=(-1470.2305,286.8385) y=89.3974 speed=0.7500 dist=194.7190 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare walking                pos=(-1322.8741,572.9512) y=53.4478 speed=0.7500 dist=211.2959 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        striking at prey       pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=746.3838 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=1376.4885 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      swimming               pos=(-396.5750,658.9766) y=0.0000 speed=0.5500 dist=942.2407 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-398.7583,652.8849) y=0.0000 speed=0.0000 dist=938.2740 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-401.3463,662.7982) y=0.0000 speed=0.0000 dist=938.9196 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      swimming               pos=(-397.1220,660.4355) y=0.0000 speed=0.5500 dist=942.1792 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-395.8538,655.0132) y=0.0000 speed=0.5500 dist=941.6934 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-403.2259,654.2498) y=0.0000 speed=0.5500 dist=934.4474 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    walking                pos=(-1565.5769,-770.5705) y=242.4374 speed=0.0894 dist=1167.2205 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1556.7511,-777.5655) y=240.8885 speed=0.0000 dist=1171.9916 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    standing               pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1181.6589 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1570.3047,-770.2317) y=243.4166 speed=0.0000 dist=1168.0107 level=0.0000 aw=0 brain=calm vis=0
+STEP 23 t=543.6667 tag=species player=(-1291.6848,74.8600,364.3353) yaw=-0.5889 pitch=0.0253 speed=0.0000 hash=6036117125844048596 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=297.5701 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=317.2169 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1549.0201,179.8790) y=95.1814 speed=0.0000 dist=316.6159 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1523.9965,174.5813) y=91.3537 speed=0.0000 dist=299.9588 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  standing               pos=(-1544.5167,178.6565) y=94.6520 speed=0.0000 dist=313.6887 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  walking                pos=(-1542.1045,179.6183) y=94.2263 speed=1.1500 dist=311.1758 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=301.5211 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  walking                pos=(-1038.8910,-578.2449) y=129.4306 speed=1.4500 dist=975.8904 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          walking                pos=(-880.2070,459.7905) y=32.6492 speed=1.0500 dist=422.4047 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          walking                pos=(-419.6216,508.3448) y=10.1323 speed=1.0500 dist=883.8739 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare running away           pos=(-1316.2474,397.0538) y=80.9039 speed=9.0000 dist=40.9124 level=0.7840 aw=2 brain=fleeing vis=1
+  A12 MountainHare walking                pos=(-1243.8512,612.5024) y=59.7502 speed=0.4909 dist=252.7349 level=0.0000 aw=0 brain=calm vis=1
+  A13 MountainHare walking                pos=(-1470.8732,284.6824) y=89.8811 speed=0.7500 dist=196.0945 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare walking                pos=(-1325.0275,573.6159) y=53.3631 speed=0.7500 dist=211.9200 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=746.4610 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        striking at prey       pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=1376.6309 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      swimming               pos=(-398.1300,659.5259) y=0.0000 speed=0.5500 dist=941.0513 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-398.7583,652.8849) y=0.0000 speed=0.0000 dist=938.3915 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      dabbling               pos=(-401.3463,662.7982) y=0.0000 speed=0.0000 dist=939.0328 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      swimming               pos=(-395.6938,661.2590) y=0.0000 speed=0.5500 dist=943.9088 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-396.9074,656.2819) y=0.0000 speed=0.5500 dist=941.2011 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-403.2339,655.8970) y=0.0000 speed=0.5500 dist=935.0686 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    walking                pos=(-1566.2474,-771.4165) y=242.5686 speed=0.4000 dist=1168.4678 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1556.7511,-777.5655) y=240.8885 speed=0.0000 dist=1172.2618 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    standing               pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1181.9283 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1570.3047,-770.2317) y=243.4166 speed=0.0000 dist=1168.2771 level=0.0000 aw=0 brain=calm vis=0
+STEP 24 t=560.8000 tag=species player=(-1273.5199,74.4760,340.6726) yaw=2.4876 pitch=0.0000 speed=1.7506 hash=16909448676119705223 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=299.1328 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=321.7277 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1549.0201,179.8790) y=95.1814 speed=0.0000 dist=318.9906 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1523.9965,174.5813) y=91.3537 speed=0.0000 dist=300.5409 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  standing               pos=(-1544.5167,178.6565) y=94.6520 speed=0.0000 dist=315.7349 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1549.1812,177.1789) y=94.9060 speed=0.0000 dist=320.4985 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=302.3894 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  walking                pos=(-1017.6207,-591.1074) y=127.0863 speed=1.4500 dist=966.2807 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-869.2723,469.7287) y=31.7515 speed=0.0000 dist=424.3484 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          walking                pos=(-405.9746,496.8040) y=10.3646 speed=1.0500 dist=881.4827 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare standing               pos=(-1332.3335,417.4066) y=79.8584 speed=0.0000 dist=96.6806 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare standing               pos=(-1253.2776,609.8181) y=58.8370 speed=0.0000 dist=269.9056 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare standing               pos=(-1471.5883,282.2836) y=90.3183 speed=0.0000 dist=206.4954 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare walking                pos=(-1328.7230,577.3818) y=54.2574 speed=0.7500 dist=243.0609 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=739.9567 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=1365.0867 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      swimming               pos=(-396.7440,663.2501) y=0.0000 speed=0.5500 dist=934.2335 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-403.2218,658.3267) y=0.0000 speed=0.0000 dist=926.4572 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      swimming               pos=(-404.8280,667.4653) y=0.0000 speed=0.5500 dist=928.1266 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      swimming               pos=(-391.0285,666.0137) y=0.0000 speed=0.5500 dist=940.5519 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-400.7285,662.1663) y=0.0000 speed=0.5500 dist=930.1199 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-403.5685,660.8237) y=0.0000 speed=0.5500 dist=926.9909 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    walking                pos=(-1568.5725,-773.8231) y=242.9723 speed=0.4000 dist=1152.8906 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1556.7511,-777.5655) y=240.8885 speed=0.0000 dist=1153.5493 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    pecking                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1163.2610 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    standing               pos=(-1567.1371,-772.4294) y=242.6724 speed=0.0000 dist=1151.1764 level=0.0000 aw=0 brain=calm vis=0
+STEP 25 t=560.9000 tag=species player=(-997.1979,45.4656,555.7660) yaw=2.0907 pitch=-0.0434 speed=0.6896 hash=111349808026885095 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=648.3443 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=668.3936 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1506.7244,194.4274) y=92.4360 speed=0.0000 dist=624.6462 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1536.0496,176.8795) y=93.0892 speed=0.0000 dist=658.7231 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1542.7057,213.9072) y=100.6017 speed=0.0000 dist=643.7750 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1519.3591,187.9443) y=93.3397 speed=0.0000 dist=638.7058 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=651.9705 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1041.8741,-576.4521) y=129.4061 speed=0.0000 dist=1133.0991 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-890.9203,450.0483) y=33.4217 speed=0.0000 dist=149.9037 level=0.0000 aw=0 brain=calm vis=1
+  A10 Fox          grazing                pos=(-369.1713,554.8533) y=4.1724 speed=0.0000 dist=628.0273 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1297.1704,380.0832) y=75.6478 speed=0.0000 dist=347.6320 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1243.7568,612.3638) y=59.7340 speed=0.0000 dist=252.9716 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare grazing                pos=(-1477.9678,296.8559) y=91.4545 speed=0.0000 dist=546.0532 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1320.9624,572.1613) y=53.6314 speed=0.0000 dist=324.1794 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=403.7162 level=0.0000 aw=0 brain=calm vis=1
+  A16 Heron        standing               pos=(45.1439,697.9754) y=-0.2911 speed=0.0000 dist=1051.9980 level=0.0000 aw=0 brain=calm vis=1
+  A17 Mallard      floating               pos=(-397.9609,652.1191) y=0.0000 speed=0.0000 dist=606.9340 level=0.0000 aw=0 brain=calm vis=1
+  A18 Mallard      floating               pos=(-393.3898,652.0819) y=0.0000 speed=0.0000 dist=611.4417 level=0.0000 aw=0 brain=calm vis=1
+  A19 Mallard      floating               pos=(-395.9744,659.7658) y=0.0000 speed=0.0000 dist=610.1522 level=0.0000 aw=0 brain=calm vis=1
+  A20 Mallard      floating               pos=(-409.1853,657.8904) y=0.0000 speed=0.0000 dist=596.8151 level=0.0000 aw=0 brain=calm vis=1
+  A21 Mallard      floating               pos=(-389.6475,646.4687) y=0.0000 speed=0.0000 dist=614.2837 level=0.0000 aw=0 brain=calm vis=1
+  A22 Mallard      floating               pos=(-407.4861,642.5901) y=0.0000 speed=0.0000 dist=596.0692 level=0.0000 aw=0 brain=calm vis=1
+  A23 Ptarmigan    grazing                pos=(-1564.4711,-772.7859) y=242.1159 speed=0.0000 dist=1444.5931 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    grazing                pos=(-1554.1691,-774.4521) y=240.1558 speed=0.0000 dist=1442.1154 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    grazing                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1455.9080 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    grazing                pos=(-1572.7224,-772.0900) y=244.0080 speed=0.0000 dist=1447.2146 level=0.0000 aw=0 brain=calm vis=0
+STEP 26 t=960.9001 tag=species player=(-428.3443,29.5939,156.8751) yaw=2.1161 pitch=-0.0803 speed=1.7498 hash=4137125355822739819 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  walking                pos=(-1504.3605,135.9655) y=87.6065 speed=1.3000 dist=1076.2195 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1531.0591,147.1923) y=92.3609 speed=0.0000 dist=1102.7573 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1528.1605,127.4342) y=94.0790 speed=0.0000 dist=1100.2102 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1500.8549,121.9997) y=88.0378 speed=0.0000 dist=1073.0775 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1523.4672,125.9493) y=92.3625 speed=0.0000 dist=1095.5594 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  walking                pos=(-1539.4845,132.0769) y=96.7014 speed=1.1500 dist=1111.4170 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  walking                pos=(-1506.9581,125.0668) y=89.0008 speed=1.1500 dist=1079.0828 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  walking                pos=(-1042.7659,-592.3201) y=131.0209 speed=1.4500 dist=968.9207 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          trotting               pos=(-382.5923,129.1216) y=26.3682 speed=2.4000 dist=53.5116 level=0.4629 aw=1 brain=withdrawing vis=1
+  A10 Fox          walking                pos=(-378.1451,443.4465) y=16.4306 speed=1.0500 dist=290.9349 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1288.7638,368.7383) y=74.3351 speed=0.0000 dist=886.1195 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare standing               pos=(-1256.7251,623.3907) y=61.1848 speed=0.0000 dist=950.7111 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare grazing                pos=(-1484.0623,295.7912) y=92.7989 speed=0.0000 dist=1064.8184 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1338.9680,578.5659) y=54.7551 speed=0.6167 dist=1003.5232 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-613.1837,665.9002) y=-0.3695 speed=0.0000 dist=541.5461 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(48.5227,698.9014) y=-0.1251 speed=0.0000 dist=721.9382 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      swimming               pos=(-404.7363,702.9517) y=0.0000 speed=0.5500 dist=546.5867 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      swimming               pos=(-408.7811,697.9139) y=0.0000 speed=0.5500 dist=541.3925 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      swimming               pos=(-411.4123,707.2261) y=0.0000 speed=0.5500 dist=550.6115 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      swimming               pos=(-394.9758,708.0635) y=0.0000 speed=0.5500 dist=552.1976 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-408.2974,699.7551) y=0.0000 speed=0.5500 dist=543.2500 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-409.5612,705.4177) y=0.0000 speed=0.5500 dist=548.8641 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    pecking                pos=(-1571.8330,-773.4911) y=243.8621 speed=0.0000 dist=1474.1600 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1560.2557,-771.4102) y=241.0990 speed=0.0000 dist=1463.8774 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    standing               pos=(-1554.9333,-789.9913) y=240.8881 speed=0.0000 dist=1471.6517 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1567.7681,-771.9998) y=242.8442 speed=0.0000 dist=1470.0664 level=0.0000 aw=0 brain=calm vis=0
+STEP 27 t=963.9001 tag=species player=(-428.2071,29.5879,156.7919) yaw=2.1161 pitch=-0.0803 speed=0.0000 hash=6373860236128540085 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  walking                pos=(-1503.7562,139.8189) y=86.7919 speed=1.3000 dist=1075.6830 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1531.0591,147.1923) y=92.3609 speed=0.0000 dist=1102.8937 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1528.1605,127.4342) y=94.0790 speed=0.0000 dist=1100.3451 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1500.8549,121.9997) y=88.0378 speed=0.0000 dist=1073.2118 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1523.4672,125.9493) y=92.3625 speed=0.0000 dist=1095.6942 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  walking                pos=(-1536.9297,129.7574) y=96.2030 speed=1.1500 dist=1109.0521 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  walking                pos=(-1504.4474,122.7000) y=88.6345 speed=1.1500 dist=1076.7800 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1040.6396,-595.6691) y=130.9608 speed=0.2500 dist=970.1913 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          alert, head up         pos=(-381.3613,128.3748) y=26.2887 speed=0.0000 dist=54.7910 level=0.2529 aw=1 brain=watching vis=1
+  A10 Fox          walking                pos=(-380.4907,445.5504) y=15.9675 speed=1.0500 dist=292.6744 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1288.7638,368.7383) y=74.3351 speed=0.0000 dist=886.2725 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare walking                pos=(-1256.8057,622.7347) y=61.0169 speed=0.7500 dist=950.6199 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare grazing                pos=(-1484.0623,295.7912) y=92.7989 speed=0.0000 dist=1064.9651 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1339.0142,578.4946) y=54.7502 speed=0.0000 dist=1003.6944 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-613.1837,665.9002) y=-0.3695 speed=0.0000 dist=541.6711 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(48.5227,698.9014) y=-0.1251 speed=0.0000 dist=721.9100 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      swimming               pos=(-406.3788,702.7897) y=0.0000 speed=0.5500 dist=546.4339 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      swimming               pos=(-409.8016,699.1822) y=0.0000 speed=0.5500 dist=542.7025 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      swimming               pos=(-412.5098,708.4290) y=0.0000 speed=0.5500 dist=551.8603 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-396.2193,708.6823) y=0.0000 speed=0.0000 dist=552.8167 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-408.6496,701.3582) y=0.0000 speed=0.5500 dist=544.9174 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-410.7181,706.5550) y=0.0000 speed=0.5500 dist=550.0412 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    pecking                pos=(-1571.8330,-773.4911) y=243.8621 speed=0.0000 dist=1474.2139 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1560.2557,-771.4102) y=241.0990 speed=0.0000 dist=1463.9307 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    standing               pos=(-1554.9333,-789.9913) y=240.8881 speed=0.0000 dist=1471.7031 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1567.7681,-771.9998) y=242.8442 speed=0.0000 dist=1470.1201 level=0.0000 aw=0 brain=calm vis=0
+STEP 28 t=972.6001 tag=species player=(-441.0853,29.8668,164.6060) yaw=-1.0255 pitch=0.0000 speed=1.7498 hash=11468788674137984022 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  walking                pos=(-1503.3788,150.9021) y=86.1917 speed=1.3000 dist=1062.3818 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1531.0591,147.1923) y=92.3609 speed=0.0000 dist=1090.1129 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  walking                pos=(-1526.5643,134.6239) y=92.1946 speed=1.3000 dist=1085.8929 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  walking                pos=(-1499.3867,128.3520) y=87.7225 speed=1.3000 dist=1058.9224 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1523.4672,125.9493) y=92.3625 speed=0.0000 dist=1083.0720 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1533.1125,126.6355) y=94.9673 speed=0.0000 dist=1092.6873 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1503.5510,121.8550) y=88.3678 speed=0.0000 dist=1063.3256 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1040.6334,-595.6789) y=130.9522 speed=0.0000 dist=968.2413 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-381.3613,128.3748) y=26.2887 speed=0.0000 dist=69.8545 level=0.1180 aw=0 brain=calm vis=0
+  A10 Fox          walking                pos=(-387.0023,451.9549) y=15.0530 speed=1.0500 dist=292.3942 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare standing               pos=(-1289.3624,369.6615) y=74.3026 speed=0.0000 dist=872.7095 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare walking                pos=(-1255.4738,616.3467) y=60.0624 speed=0.7500 dist=931.2885 level=0.0000 aw=0 brain=calm vis=1
+  A13 MountainHare grazing                pos=(-1484.0623,295.7912) y=92.7989 speed=0.0000 dist=1051.1949 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1339.0142,578.4946) y=54.7502 speed=0.0000 dist=988.7265 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-613.1837,665.9002) y=-0.3695 speed=0.0000 dist=530.0130 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(48.5227,698.9014) y=-0.1251 speed=0.0000 dist=724.6982 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      floating               pos=(-409.0250,702.5285) y=0.0000 speed=0.0000 dist=538.8770 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-411.6560,699.8806) y=0.0000 speed=0.0000 dist=536.0829 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      dabbling               pos=(-414.2462,709.0363) y=0.0000 speed=0.0000 dist=545.0914 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      dabbling               pos=(-396.2193,708.6823) y=0.0000 speed=0.0000 dist=545.9230 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-411.9689,704.2090) y=0.0000 speed=0.0000 dist=540.3879 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      floating               pos=(-411.9909,706.9512) y=0.0000 speed=0.0000 dist=543.1250 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    walking                pos=(-1570.4431,-773.4261) y=243.4136 speed=0.4000 dist=1468.1122 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    walking                pos=(-1558.3076,-772.1803) y=240.8173 speed=0.4000 dist=1457.9967 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    pecking                pos=(-1554.9333,-789.9913) y=240.8881 speed=0.0000 dist=1466.9403 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1567.7681,-771.9998) y=242.8442 speed=0.0000 dist=1465.1433 level=0.0000 aw=0 brain=calm vis=0
+STEP 29 t=972.7001 tag=species player=(-997.3400,45.4411,555.8935) yaw=2.0907 pitch=-0.0434 speed=0.6893 hash=111349808026885095 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=648.3011 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=668.3416 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1506.7244,194.4274) y=92.4360 speed=0.0000 dist=624.6041 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1536.0496,176.8795) y=93.0892 speed=0.0000 dist=658.6802 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1542.7057,213.9072) y=100.6017 speed=0.0000 dist=643.7223 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1519.3591,187.9443) y=93.3397 speed=0.0000 dist=638.6631 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=651.9293 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1041.8741,-576.4521) y=129.4061 speed=0.0000 dist=1133.2209 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-890.9203,450.0483) y=33.4217 speed=0.0000 dist=150.0944 level=0.0000 aw=0 brain=calm vis=1
+  A10 Fox          grazing                pos=(-369.1713,554.8533) y=4.1724 speed=0.0000 dist=628.1696 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1297.1704,380.0832) y=75.6478 speed=0.0000 dist=347.5738 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1243.7568,612.3638) y=59.7340 speed=0.0000 dist=252.8046 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare grazing                pos=(-1477.9678,296.8559) y=91.4545 speed=0.0000 dist=545.9886 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1320.9624,572.1613) y=53.6314 speed=0.0000 dist=324.0311 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=403.8183 level=0.0000 aw=0 brain=calm vis=1
+  A16 Heron        standing               pos=(45.1439,697.9754) y=-0.2911 speed=0.0000 dist=1052.1216 level=0.0000 aw=0 brain=calm vis=1
+  A17 Mallard      floating               pos=(-397.9609,652.1191) y=0.0000 speed=0.0000 dist=607.0541 level=0.0000 aw=0 brain=calm vis=1
+  A18 Mallard      floating               pos=(-393.3898,652.0819) y=0.0000 speed=0.0000 dist=611.5619 level=0.0000 aw=0 brain=calm vis=1
+  A19 Mallard      floating               pos=(-395.9744,659.7658) y=0.0000 speed=0.0000 dist=610.2705 level=0.0000 aw=0 brain=calm vis=1
+  A20 Mallard      floating               pos=(-409.1853,657.8904) y=0.0000 speed=0.0000 dist=596.9332 level=0.0000 aw=0 brain=calm vis=1
+  A21 Mallard      floating               pos=(-389.6475,646.4687) y=0.0000 speed=0.0000 dist=614.4055 level=0.0000 aw=0 brain=calm vis=1
+  A22 Mallard      floating               pos=(-407.4861,642.5901) y=0.0000 speed=0.0000 dist=596.1912 level=0.0000 aw=0 brain=calm vis=1
+  A23 Ptarmigan    grazing                pos=(-1564.4711,-772.7859) y=242.1159 speed=0.0000 dist=1444.6545 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    grazing                pos=(-1554.1691,-774.4521) y=240.1558 speed=0.0000 dist=1442.1782 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    grazing                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1455.9706 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    grazing                pos=(-1572.7224,-772.0900) y=244.0080 speed=0.0000 dist=1447.2751 level=0.0000 aw=0 brain=calm vis=0
+STEP 30 t=1145.0334 tag=species player=(-888.1088,32.9987,459.8067) yaw=1.9772 pitch=-0.0378 speed=0.8493 hash=12473249177392694820 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  walking                pos=(-1543.4515,129.8643) y=98.1677 speed=1.3000 dist=733.7139 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  walking                pos=(-1570.1057,147.9013) y=99.6922 speed=1.4500 dist=749.9365 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1574.2180,131.2016) y=101.4603 speed=0.0000 dist=760.7412 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1546.7866,125.4655) y=98.5925 speed=0.0000 dist=738.6749 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1563.1753,127.2683) y=101.2212 speed=0.3000 dist=752.5269 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  walking                pos=(-1569.9999,134.1853) y=100.5975 speed=1.1500 dist=755.6486 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  walking                pos=(-1538.1531,131.3334) y=96.4616 speed=1.1500 dist=728.3215 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  walking                pos=(-1023.2899,-586.1539) y=128.1438 speed=1.4500 dist=1054.6598 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          running away           pos=(-867.3110,450.8567) y=32.5014 speed=6.2000 dist=22.6418 level=1.0000 aw=2 brain=fleeing vis=1
+  A10 Fox          walking                pos=(-355.6487,480.9070) y=13.2403 speed=1.0500 dist=532.8780 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1287.2946,379.9153) y=74.0649 speed=0.0000 dist=407.1019 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1247.5129,621.0446) y=61.6249 speed=0.0000 dist=393.9150 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare walking                pos=(-1480.4287,292.8970) y=91.4051 speed=0.7500 dist=615.3875 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1321.0226,584.6456) y=54.4698 speed=0.0000 dist=450.5542 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-615.9355,663.3002) y=-0.1495 speed=0.0000 dist=339.8351 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        walking                pos=(47.6569,698.7996) y=-0.1537 speed=0.5000 dist=965.8028 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      floating               pos=(-404.6493,672.6095) y=0.0000 speed=0.0000 dist=528.2216 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-410.0474,669.2527) y=0.0000 speed=0.5500 dist=521.9294 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      swimming               pos=(-412.8691,678.3848) y=0.0000 speed=0.5500 dist=523.0958 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-396.1162,677.7467) y=0.0000 speed=0.0000 dist=538.1027 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-410.2432,670.0956) y=0.0000 speed=0.5500 dist=522.0891 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-411.6426,674.1915) y=0.0000 speed=0.5500 dist=522.4757 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    walking                pos=(-1560.8921,-772.7826) y=241.3640 speed=0.4000 dist=1404.2484 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    standing               pos=(-1556.8618,-770.7122) y=240.4029 speed=0.0000 dist=1400.5024 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    standing               pos=(-1558.3514,-786.9597) y=242.1231 speed=0.0000 dist=1415.5040 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    walking                pos=(-1582.7311,-768.8368) y=246.1298 speed=0.3756 dist=1411.4053 level=0.0000 aw=0 brain=calm vis=0
+STEP 31 t=1148.0334 tag=species player=(-888.0373,32.9963,459.7758) yaw=1.9772 pitch=-0.0378 speed=0.0000 hash=2657473638238383757 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  walking                pos=(-1540.1462,128.0011) y=97.1391 speed=1.3000 dist=731.6561 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  walking                pos=(-1566.4226,145.5952) y=98.5005 speed=1.4500 dist=747.6069 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1574.2180,131.2016) y=101.4603 speed=0.0000 dist=760.7924 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1546.7866,125.4655) y=98.5925 speed=0.0000 dist=738.7246 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1563.1621,127.2563) y=101.2091 speed=0.0000 dist=752.5707 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  walking                pos=(-1572.3571,131.6653) y=101.0787 speed=1.1500 dist=758.9138 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  walking                pos=(-1540.2949,128.6869) y=97.2737 speed=1.1482 dist=731.4778 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  walking                pos=(-1022.9108,-581.8198) y=128.2270 speed=1.4500 dist=1050.2915 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          running away           pos=(-849.9714,444.6369) y=32.3330 speed=6.2000 dist=40.9658 level=0.9673 aw=2 brain=fleeing vis=1
+  A10 Fox          walking                pos=(-352.5093,480.6351) y=13.2982 speed=1.0500 dist=535.9341 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1287.2946,379.9153) y=74.0649 speed=0.0000 dist=407.1659 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1247.5129,621.0446) y=61.6249 speed=0.0000 dist=393.9928 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare walking                pos=(-1478.2205,293.3032) y=91.0638 speed=0.7500 dist=613.2123 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1321.0226,584.6456) y=54.4698 speed=0.0000 dist=450.6315 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-615.9355,663.3002) y=-0.1495 speed=0.0000 dist=339.7963 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        walking                pos=(48.9495,698.0374) y=-0.1710 speed=0.5000 dist=966.8055 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      floating               pos=(-404.6493,672.6095) y=0.0000 speed=0.0000 dist=528.1686 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-410.0474,669.2527) y=0.0000 speed=0.0000 dist=521.8763 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-412.8566,678.4193) y=0.0000 speed=0.0000 dist=523.0695 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-396.1162,677.7467) y=0.0000 speed=0.0000 dist=538.0498 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-409.6544,671.6345) y=0.0000 speed=0.5500 dist=523.1962 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-411.0604,675.7351) y=0.0000 speed=0.5500 dist=523.5890 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    walking                pos=(-1560.3318,-771.7224) y=241.1543 speed=0.4000 dist=1403.0566 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1556.8618,-770.7122) y=240.4029 speed=0.0000 dist=1400.5095 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    pecking                pos=(-1558.3514,-786.9597) y=242.1231 speed=0.0000 dist=1415.5107 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    walking                pos=(-1582.4413,-770.0018) y=246.1124 speed=0.4000 dist=1412.2853 level=0.0000 aw=0 brain=calm vis=0
+STEP 32 t=1162.4667 tag=species player=(-910.4312,33.5576,469.1200) yaw=-1.1958 pitch=0.0000 speed=1.7494 hash=15388282236294820552 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1529.5934,124.1510) y=93.9974 speed=0.0000 dist=708.7775 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  walking                pos=(-1562.0574,143.4207) y=97.9177 speed=1.4500 dist=728.4894 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  walking                pos=(-1563.7410,126.2858) y=101.1725 speed=1.3000 dist=737.8001 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  walking                pos=(-1539.4993,123.2609) y=96.4245 speed=1.3000 dist=717.8755 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  walking                pos=(-1551.6978,121.5916) y=99.6070 speed=1.3000 dist=729.3825 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1574.0381,129.6767) y=101.8953 speed=0.0000 dist=745.3831 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  standing               pos=(-1543.8167,124.2335) y=97.2139 speed=0.0000 dist=721.1962 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  walking                pos=(-1021.1003,-560.9679) y=125.0723 speed=1.4500 dist=1036.0157 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          trotting               pos=(-824.0584,435.1283) y=33.2831 speed=0.1000 dist=92.8207 level=0.1180 aw=0 brain=calm vis=0
+  A10 Fox          walking                pos=(-337.8719,479.5516) y=13.2791 speed=0.4293 dist=572.6542 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1287.2946,379.9153) y=74.0649 speed=0.0000 dist=387.2770 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare walking                pos=(-1243.6350,622.3373) y=61.7719 speed=0.7500 dist=366.7429 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare walking                pos=(-1482.2885,295.4722) y=92.2827 speed=0.7500 dist=597.6406 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1321.0226,584.6456) y=54.4698 speed=0.0000 dist=426.5343 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-616.0803,663.7921) y=-0.1963 speed=0.0000 dist=352.9017 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(51.3519,696.6235) y=-0.1972 speed=0.0000 dist=988.3240 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      floating               pos=(-404.6493,672.6095) y=0.0000 speed=0.0000 dist=545.1819 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-410.0474,669.2527) y=0.0000 speed=0.0000 dist=538.9221 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-412.8566,678.4193) y=0.0000 speed=0.0000 dist=539.8024 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      floating               pos=(-396.1162,677.7467) y=0.0000 speed=0.0000 dist=555.0180 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      floating               pos=(-408.8014,673.8611) y=0.0000 speed=0.0000 dist=541.8038 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      floating               pos=(-410.8727,676.2325) y=0.0000 speed=0.0000 dist=540.7903 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    standing               pos=(-1559.1145,-769.4196) y=240.6738 speed=0.0000 dist=1398.1310 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    walking                pos=(-1554.6924,-773.7654) y=240.2468 speed=0.1280 dist=1399.9417 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    walking                pos=(-1556.0192,-789.1793) y=241.0962 speed=0.4000 dist=1414.2491 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    standing               pos=(-1581.8099,-772.4797) y=246.1628 speed=0.0000 dist=1411.4954 level=0.0000 aw=0 brain=calm vis=0
+STEP 33 t=1162.5667 tag=species player=(-997.3474,45.4441,555.8787) yaw=2.0907 pitch=-0.0434 speed=0.6906 hash=111349808026885095 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=648.2866 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=668.3275 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1506.7244,194.4274) y=92.4360 speed=0.0000 dist=624.5894 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1536.0496,176.8795) y=93.0892 speed=0.0000 dist=658.6656 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1542.7057,213.9072) y=100.6017 speed=0.0000 dist=643.7081 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  grazing                pos=(-1519.3591,187.9443) y=93.3397 speed=0.0000 dist=638.6486 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=651.9146 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1041.8741,-576.4521) y=129.4061 speed=0.0000 dist=1133.2059 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-890.9203,450.0483) y=33.4217 speed=0.0000 dist=150.0892 level=0.0000 aw=0 brain=calm vis=1
+  A10 Fox          grazing                pos=(-369.1713,554.8533) y=4.1724 speed=0.0000 dist=628.1769 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1297.1704,380.0832) y=75.6478 speed=0.0000 dist=347.5599 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1243.7568,612.3638) y=59.7340 speed=0.0000 dist=252.8007 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare grazing                pos=(-1477.9678,296.8559) y=91.4545 speed=0.0000 dist=545.9751 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare grazing                pos=(-1320.9624,572.1613) y=53.6314 speed=0.0000 dist=324.0244 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=403.8295 level=0.0000 aw=0 brain=calm vis=1
+  A16 Heron        standing               pos=(45.1439,697.9754) y=-0.2911 speed=0.0000 dist=1052.1309 level=0.0000 aw=0 brain=calm vis=1
+  A17 Mallard      floating               pos=(-397.9609,652.1191) y=0.0000 speed=0.0000 dist=607.0637 level=0.0000 aw=0 brain=calm vis=1
+  A18 Mallard      floating               pos=(-393.3898,652.0819) y=0.0000 speed=0.0000 dist=611.5715 level=0.0000 aw=0 brain=calm vis=1
+  A19 Mallard      floating               pos=(-395.9744,659.7658) y=0.0000 speed=0.0000 dist=610.2802 level=0.0000 aw=0 brain=calm vis=1
+  A20 Mallard      floating               pos=(-409.1853,657.8904) y=0.0000 speed=0.0000 dist=596.9430 level=0.0000 aw=0 brain=calm vis=1
+  A21 Mallard      floating               pos=(-389.6475,646.4687) y=0.0000 speed=0.0000 dist=614.4149 level=0.0000 aw=0 brain=calm vis=1
+  A22 Mallard      floating               pos=(-407.4861,642.5901) y=0.0000 speed=0.0000 dist=596.2006 level=0.0000 aw=0 brain=calm vis=1
+  A23 Ptarmigan    grazing                pos=(-1564.4711,-772.7859) y=242.1159 speed=0.0000 dist=1444.6379 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    grazing                pos=(-1554.1691,-774.4521) y=240.1558 speed=0.0000 dist=1442.1617 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    grazing                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1455.9541 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    grazing                pos=(-1572.7224,-772.0900) y=244.0080 speed=0.0000 dist=1447.2587 level=0.0000 aw=0 brain=calm vis=0
+STEP 34 t=1190.7667 tag=species player=(-909.0773,33.4463,470.1699) yaw=2.2767 pitch=-0.0334 speed=4.4005 hash=3327801881126654896 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=682.1475 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=707.3226 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1549.0201,179.8790) y=95.1814 speed=0.0000 dist=702.7059 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  standing               pos=(-1523.9965,174.5813) y=91.3537 speed=0.0000 dist=682.2742 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1544.5167,178.6565) y=94.6520 speed=0.0000 dist=699.1160 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  walking                pos=(-1536.5249,181.7807) y=93.8259 speed=1.1500 dist=690.5496 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=684.4822 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  grazing                pos=(-1041.8741,-576.4521) y=129.4061 speed=0.0000 dist=1055.0131 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          running away           pos=(-881.0667,446.2921) y=33.2930 speed=6.2000 dist=36.8069 level=1.0000 aw=2 brain=fleeing vis=1
+  A10 Fox          trotting               pos=(-414.4584,515.3861) y=9.1105 speed=2.5000 dist=496.6813 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare grazing                pos=(-1294.6981,370.5080) y=74.8484 speed=0.0000 dist=398.2912 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare grazing                pos=(-1243.7568,612.3638) y=59.7340 speed=0.0000 dist=363.6337 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare walking                pos=(-1469.7592,288.4196) y=89.1656 speed=0.7500 dist=589.4042 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare walking                pos=(-1321.2950,572.4638) y=53.6560 speed=0.7500 dist=424.7205 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        standing               pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=358.3320 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=979.7971 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      swimming               pos=(-395.4350,658.5737) y=0.0000 speed=0.5500 dist=547.1055 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-398.7583,652.8849) y=0.0000 speed=0.0000 dist=542.0427 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-401.3463,662.7982) y=0.0000 speed=0.0000 dist=543.0436 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      swimming               pos=(-398.2264,659.9418) y=0.0000 speed=0.5500 dist=544.9606 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-395.1814,654.0076) y=0.0000 speed=0.5500 dist=545.7888 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-403.3997,653.0531) y=0.0000 speed=0.5500 dist=537.7324 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    standing               pos=(-1565.5607,-770.5826) y=242.4352 speed=0.0000 dist=1403.7225 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1556.7511,-777.5655) y=240.8885 speed=0.0000 dist=1405.8182 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    standing               pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1415.7645 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1570.3047,-770.2317) y=243.4166 speed=0.0000 dist=1405.6378 level=0.0000 aw=0 brain=calm vis=0
+STEP 35 t=1193.7667 tag=species player=(-908.7706,33.4915,469.9082) yaw=2.2767 pitch=-0.0334 speed=0.0000 hash=288062413267413728 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=682.3161 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=707.5056 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1549.0201,179.8790) y=95.1814 speed=0.0000 dist=702.8773 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  grazing                pos=(-1523.9965,174.5813) y=91.3537 speed=0.0000 dist=682.4374 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  grazing                pos=(-1544.5167,178.6565) y=94.6520 speed=0.0000 dist=699.2859 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  walking                pos=(-1539.7439,180.5337) y=93.9330 speed=1.1500 dist=694.1649 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=684.6468 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  walking                pos=(-1041.5873,-576.6143) y=129.3671 speed=1.0440 dist=1054.9170 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          running away           pos=(-866.9108,434.2263) y=34.4898 speed=6.2000 dist=55.0040 level=0.8063 aw=2 brain=fleeing vis=1
+  A10 Fox          trotting               pos=(-420.3003,510.6805) y=9.8809 speed=2.5000 dist=490.1689 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare standing               pos=(-1294.6981,370.5080) y=74.8484 speed=0.0000 dist=398.5229 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare standing               pos=(-1243.7568,612.3638) y=59.7340 speed=0.0000 dist=364.0184 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare walking                pos=(-1470.4019,286.2635) y=89.4824 speed=0.7500 dist=590.8934 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare walking                pos=(-1323.4484,573.1285) y=53.3947 speed=0.7500 dist=427.3314 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        striking at prey       pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=358.2177 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=979.5608 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      swimming               pos=(-396.9896,659.1230) y=0.0000 speed=0.5500 dist=545.6391 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      floating               pos=(-398.7583,652.8849) y=0.0000 speed=0.0000 dist=541.8422 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      floating               pos=(-401.3463,662.7982) y=0.0000 speed=0.0000 dist=542.8498 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      swimming               pos=(-396.7305,660.6362) y=0.0000 speed=0.5500 dist=546.4084 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-396.1205,655.3631) y=0.0000 speed=0.5500 dist=545.1639 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-403.1996,654.6891) y=0.0000 speed=0.5500 dist=538.2806 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    walking                pos=(-1565.7479,-770.6914) y=242.4736 speed=0.4000 dist=1403.8186 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1556.7511,-777.5655) y=240.8885 speed=0.0000 dist=1405.7274 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    standing               pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1415.6737 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    pecking                pos=(-1570.3047,-770.2317) y=243.4166 speed=0.0000 dist=1405.5513 level=0.0000 aw=0 brain=calm vis=0
+STEP 36 t=1206.3334 tag=species player=(-925.3776,33.7818,484.0705) yaw=-0.8649 pitch=0.0000 speed=1.7495 hash=11055810399208730519 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=673.4730 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=697.8660 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1549.0201,179.8790) y=95.1814 speed=0.0000 dist=693.8751 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  standing               pos=(-1523.9965,174.5813) y=91.3537 speed=0.0000 dist=673.8903 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  standing               pos=(-1544.5167,178.6565) y=94.6520 speed=0.0000 dist=690.3702 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  standing               pos=(-1549.1812,177.1789) y=94.9060 speed=0.0000 dist=695.2075 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=676.0240 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  walking                pos=(-1026.0212,-586.0275) y=128.4666 speed=1.4500 dist=1074.8204 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-845.8343,416.2618) y=34.3560 speed=0.0000 dist=104.5235 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          walking                pos=(-411.3481,501.3762) y=10.1194 speed=1.0500 dist=514.3207 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare walking                pos=(-1288.7041,372.0261) y=74.1312 speed=0.7500 dist=380.2106 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare walking                pos=(-1251.3027,610.3931) y=58.9893 speed=0.7500 dist=349.5491 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare grazing                pos=(-1471.5883,282.2836) y=90.3183 speed=0.0000 dist=582.2921 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare standing               pos=(-1330.4856,575.3007) y=54.3338 speed=0.0000 dist=415.2535 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        striking at prey       pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=364.9955 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=992.5088 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      swimming               pos=(-399.3211,660.5651) y=0.0000 speed=0.5500 dist=554.8745 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      swimming               pos=(-402.7574,656.1565) y=0.0000 speed=0.5500 dist=550.2230 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      swimming               pos=(-403.3791,664.2054) y=0.0000 speed=0.5500 dist=552.2056 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      swimming               pos=(-393.5659,663.2909) y=0.0000 speed=0.5500 dist=561.1983 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-399.5111,658.7566) y=0.0000 speed=0.5500 dist=554.1216 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-403.4468,657.1238) y=0.0000 speed=0.5500 dist=549.8719 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    pecking                pos=(-1567.7726,-773.6255) y=242.7911 speed=0.0000 dist=1412.2573 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1556.7511,-777.5655) y=240.8885 speed=0.0000 dist=1410.8004 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    pecking                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1420.7474 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    walking                pos=(-1567.5337,-772.1487) y=242.7840 speed=0.4000 dist=1410.8335 level=0.0000 aw=0 brain=calm vis=0
+STEP 37 t=1206.4334 tag=species player=(-925.4515,33.8148,484.1335) yaw=-0.8649 pitch=0.0000 speed=0.6904 hash=3920448897665351494 playerInReserve=1 animalsOutsideReserve=0 animalsOffGround=0 animalsInObstacles=0
+  A01 RedDeerHind  grazing                pos=(-1528.1591,183.7035) y=93.3206 speed=0.0000 dist=673.4350 level=0.0000 aw=0 brain=calm vis=0
+  A02 RedDeerStag  grazing                pos=(-1562.2446,198.7335) y=99.0199 speed=0.0000 dist=697.8243 level=0.0000 aw=0 brain=calm vis=0
+  A03 RedDeerHind  grazing                pos=(-1549.0201,179.8790) y=95.1814 speed=0.0000 dist=693.8362 level=0.0000 aw=0 brain=calm vis=0
+  A04 RedDeerHind  standing               pos=(-1523.9965,174.5813) y=91.3537 speed=0.0000 dist=673.8536 level=0.0000 aw=0 brain=calm vis=0
+  A05 RedDeerHind  standing               pos=(-1544.5167,178.6565) y=94.6520 speed=0.0000 dist=690.3318 level=0.0000 aw=0 brain=calm vis=0
+  A06 RedDeerCalf  standing               pos=(-1549.1812,177.1789) y=94.9060 speed=0.0000 dist=695.1689 level=0.0000 aw=0 brain=calm vis=0
+  A07 RedDeerCalf  grazing                pos=(-1527.0795,175.9095) y=91.8516 speed=0.0000 dist=675.9869 level=0.0000 aw=0 brain=calm vis=0
+  A08 RedDeerStag  walking                pos=(-1025.8971,-586.1025) y=128.4476 speed=1.4500 dist=1074.9393 level=0.0000 aw=0 brain=calm vis=0
+  A09 Fox          grazing                pos=(-845.8343,416.2618) y=34.3560 speed=0.0000 dist=104.6206 level=0.0000 aw=0 brain=calm vis=0
+  A10 Fox          walking                pos=(-411.2711,501.3048) y=10.1139 speed=1.0500 dist=514.4670 level=0.0000 aw=0 brain=calm vis=0
+  A11 MountainHare walking                pos=(-1288.6320,372.0461) y=74.1245 speed=0.7500 dist=380.0838 level=0.0000 aw=0 brain=calm vis=0
+  A12 MountainHare walking                pos=(-1251.3749,610.3721) y=58.9821 speed=0.7500 dist=349.5171 level=0.0000 aw=0 brain=calm vis=0
+  A13 MountainHare grazing                pos=(-1471.5883,282.2836) y=90.3183 speed=0.0000 dist=582.2446 level=0.0000 aw=0 brain=calm vis=0
+  A14 MountainHare standing               pos=(-1330.4856,575.3007) y=54.3338 speed=0.0000 dist=415.1675 level=0.0000 aw=0 brain=calm vis=0
+  A15 Heron        striking at prey       pos=(-608.6940,665.5457) y=-0.2683 speed=0.0000 dist=365.0283 level=0.0000 aw=0 brain=calm vis=0
+  A16 Heron        standing               pos=(43.0525,701.3648) y=-0.1538 speed=0.0000 dist=992.5671 level=0.0000 aw=0 brain=calm vis=0
+  A17 Mallard      swimming               pos=(-399.2831,660.6048) y=0.0000 speed=0.5500 dist=554.9733 level=0.0000 aw=0 brain=calm vis=0
+  A18 Mallard      swimming               pos=(-402.7922,656.1991) y=0.0000 speed=0.5500 dist=550.2538 level=0.0000 aw=0 brain=calm vis=0
+  A19 Mallard      swimming               pos=(-403.4215,664.2404) y=0.0000 speed=0.5500 dist=552.2261 level=0.0000 aw=0 brain=calm vis=0
+  A20 Mallard      swimming               pos=(-393.5287,663.3314) y=0.0000 speed=0.5500 dist=561.2964 level=0.0000 aw=0 brain=calm vis=0
+  A21 Mallard      swimming               pos=(-399.5478,658.7976) y=0.0000 speed=0.5500 dist=554.1500 level=0.0000 aw=0 brain=calm vis=0
+  A22 Mallard      swimming               pos=(-403.4583,657.1776) y=0.0000 speed=0.5500 dist=549.9283 level=0.0000 aw=0 brain=calm vis=0
+  A23 Ptarmigan    pecking                pos=(-1567.7726,-773.6255) y=242.7911 speed=0.0000 dist=1412.2798 level=0.0000 aw=0 brain=calm vis=0
+  A24 Ptarmigan    pecking                pos=(-1556.7511,-777.5655) y=240.8885 speed=0.0000 dist=1410.8237 level=0.0000 aw=0 brain=calm vis=0
+  A25 Ptarmigan    pecking                pos=(-1561.2297,-786.4472) y=242.3514 speed=0.0000 dist=1420.7708 level=0.0000 aw=0 brain=calm vis=0
+  A26 Ptarmigan    walking                pos=(-1567.5011,-772.1718) y=242.7744 speed=0.4000 dist=1410.8618 level=0.0000 aw=0 brain=calm vis=0

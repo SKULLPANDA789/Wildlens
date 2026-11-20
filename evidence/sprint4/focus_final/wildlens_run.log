@@ -1,0 +1,89 @@
+[info] Data root: .
+[info] OpenGL: 4.5.0 - Build 30.0.101.3111 | Intel(R) UHD Graphics | Intel
+[info] Asset manifest: 15 entries
+[info] Scattered 60447 instances across 18 groups; 0 outside the 2000 x 2000 m reserve
+[info] RedDeerStag: head=5 neck=4 yawOff=-0.00 ground=0.008 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.82 groundSpeed=0.92
+[info]    clip Trot     dur=0.68 groundSpeed=2.29
+[info]    clip Run      dur=0.42 groundSpeed=6.79
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.53
+[info] RedDeerHind: head=5 neck=4 yawOff=-0.00 ground=0.002 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.77 groundSpeed=0.86
+[info]    clip Trot     dur=0.63 groundSpeed=2.11
+[info]    clip Run      dur=0.38 groundSpeed=4.21
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.09
+[info] RedDeerCalf: head=5 neck=4 yawOff=-0.00 ground=0.001 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.72 groundSpeed=0.64
+[info]    clip Trot     dur=0.57 groundSpeed=1.63
+[info]    clip Run      dur=0.35 groundSpeed=2.48
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.12
+[info] Fox: head=4 neck=3 yawOff=-0.00 ground=0.001 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.62 groundSpeed=0.56
+[info]    clip Trot     dur=0.37 groundSpeed=2.79
+[info]    clip Run      dur=0.23 groundSpeed=5.24
+[info]    clip Eat      dur=3.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.19
+[info] MountainHare: head=4 neck=3 yawOff=-0.00 ground=0.001 feet=2 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.62 groundSpeed=0.40
+[info]    clip Run      dur=0.20 groundSpeed=0.00
+[info]    clip Eat      dur=3.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.26
+[info] Heron: head=10 neck=9 yawOff=0.00 ground=-0.002 feet=2 speeds:
+[info]    clip Idle     dur=5.02 groundSpeed=0.00
+[info]    clip Walk     dur=1.42 groundSpeed=0.19
+[info]    clip Strike   dur=2.52 groundSpeed=0.00
+[info]    clip Fly      dur=0.82 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.52
+[info] Mallard: head=9 neck=8 yawOff=0.00 ground=0.001 feet=2 speeds:
+[info]    clip Float    dur=2.02 groundSpeed=0.06
+[info]    clip Swim     dur=0.62 groundSpeed=0.49
+[info]    clip Dabble   dur=3.02 groundSpeed=0.07
+[info]    clip Fly      dur=0.27 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.18
+[info] Ptarmigan: head=8 neck=7 yawOff=-0.00 ground=0.000 feet=2 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.52 groundSpeed=0.21
+[info]    clip Run      dur=0.27 groundSpeed=0.72
+[info]    clip Peck     dur=2.02 groundSpeed=0.00
+[info]    clip Fly      dur=1.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.18
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Spawned 26 animals
+[info] Audio: playback device started (44100 Hz, 2 channels)
+[info] Startup: 21.73 s, VRAM estimate 633 MB
+[info] Quality 0: render scale 0.67 (853x480 internal in a 1280x720 window), 2 shadow cascades
+[info] FOCUSTEST PASS raising the camera does not start autofocus                        state 0 (0 = idle), lens still at 30.00 m
+[info] FOCUSTEST PASS F focuses on the animal                                            state 2 (2 = locked), lens at 40.14 m, animal at 40.15 m, blur 0.0002 mm (limit 0.03)
+[info] FOCUSTEST PASS the lock is quick (under 0.8 s after F)                            0.03 s
+[info] FOCUSTEST PASS the lock is on the animal itself                                   subject id 2, stag id 2
+[info] FOCUSTEST PASS letting go of F keeps the lock and the lens where it is            lens at 40.14 m
+[info] Photo 950: Standard 1800 x 1200 (1800x1200), 1 tile(s) of 1800x1200 (+0 px margin), 24 samples each
+[info] Photo 950: Red deer (stag) at 40m  1/400 f/5.6 ISO400 400mm focus=40.2m -> score 81 (4 stars); 1800x1200, 1 tile(s) x 24 samples; 9359 ms of work in 9513 ms; peak ~188 MB
+[info] Photo 1: Standard 1800 x 1200 (1800x1200), 1 tile(s) of 1800x1200 (+0 px margin), 24 samples each
+[info] Photo 1: Red deer (stag) at 40m  1/400 f/5.6 ISO400 400mm focus=40.2m -> score 81 (4 stars); 1800x1200, 1 tile(s) x 24 samples; 9576 ms of work in 9633 ms; peak ~188 MB
+[info] FOCUSTEST PASS the click right after right-click gives a sharp photograph         subject sharpness 0.2178 against 0.2120 for exact focus (103 %)
+[info] FOCUSTEST PASS the evaluator agrees: blur on the subject is within the limit      0.0000 mm (limit 0.03)
+[info] FOCUSTEST PASS the photograph carries the focus it was taken with                 photo focus 40.16 m, lens 40.16 m
+[info] FOCUSTEST photo ./evidence/sprint4/focus_final/photos/WILDLENS_0001_RedDeerStag.png: 1800x1200, focus 40.16 m, focal 400 mm, f/5.6, subject distance 40.16 m
+[info] FOCUSTEST PASS before the click the lens still holds the old lock (stale, 15 m off) lens at 40.16 m, hind at 54.36 m
+[info] Photo 2: Standard 1800 x 1200 (1800x1200), 1 tile(s) of 1800x1200 (+0 px margin), 24 samples each
+[info] Photo 2: Red deer (hind) at 54m  1/400 f/5.6 ISO400 400mm focus=54.4m -> score 81 (4 stars); 1800x1200, 1 tile(s) x 24 samples; 7109 ms of work in 7154 ms; peak ~188 MB
+[info] FOCUSTEST PASS a click with no F focuses first and the photograph is sharp        subject blur 0.0002 mm (limit 0.03), photo focus 54.36 m, hind at 54.33 m
+[info] FOCUSTEST PASS aiming at a second animal focuses on it                            lens at 53.57 m, hind at 53.56 m, blur 0.0001 mm
+[info] FOCUSTEST PASS aimed at the sky the lock is released and the camera reports no focus state 3, lost-events 1
+[info] FOCUSTEST PASS aimed back at the animal it locks again                            acquired-events 1, blur 0.0002 mm
+[info] FOCUSTEST PASS zoom in 100 -> 400 mm reaches the long end                         400.0 mm
+[info] FOCUSTEST PASS the zoom glides (largest change in one frame is small)             largest step 0.053 in log focal length per frame
+[info] FOCUSTEST PASS the subject stays in focus through the whole zoom                  locked in 48 of 48 frames, worst blur 0.0006 mm
+[info] FOCUSTEST PASS zoom out returns to the wide end and the subject stays in focus    100.0 mm, blur 0.0000 mm
+[info] FOCUSTEST PASS three wheel notches glide to the new focal length                  one frame on 163.5 mm, after 0.8 s 189.0 mm, goal 189.0 mm
+[info] FOCUSTEST PASS a zoom key on the 600 mm prime is answered with a hint             The 600mm f/4 does not zoom. Press L to change lens.
+[info] FOCUSTEST summary: 19 passed, 0 failed

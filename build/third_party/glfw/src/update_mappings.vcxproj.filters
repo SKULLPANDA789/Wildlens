@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\build\CMakeFiles\cada0f40cce5fdf1abd05bbeb41d587c\update_mappings.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\third_party\glfw\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\third_party\glfw\src\mappings.h.in">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\third_party\glfw\CMake\GenerateMappings.cmake" />
+    <None Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\build\third_party\glfw\src\CMakeFiles\update_mappings" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{F7E1B46D-CE6F-3CC4-9E13-9240BCFDC9C7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{766AE36A-AC62-33AE-B917-FC3F4209B5FA}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

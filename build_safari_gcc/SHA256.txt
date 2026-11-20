@@ -1,0 +1,4 @@
+3e138016f5df77b17713d852e4c9990af118db8bd1d8b7276e8f8b672f781419 *wildlens.exe
+8fe2c23f730c596e01867d55ef93ded5be5a8b44837c7f4dad88ad5527e429be *wl_tests.exe
+e0c002c4164be8f5cb5cda942e91479845d6f345ce9349b407d5380b47c13c1c *wl_cook.exe
+79f36aa21ca5ad257c248374f202c694d1a22a65537635272872eb70d3279fc5 *wildlens_before_final_fix_1220.exe   (rollback: the build the earlier 13:11 regression ran, before the compile fix and later edits)

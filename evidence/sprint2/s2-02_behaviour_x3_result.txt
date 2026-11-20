@@ -1,0 +1,4 @@
+﻿run 1: exit 0,  15.7 s wall, 1485 state lines, SHA-256 D51CD9F4A91BAC24
+run 2: exit 0,  13.9 s wall, 1485 state lines, SHA-256 D51CD9F4A91BAC24
+run 3: exit 0,  14.1 s wall, 1485 state lines, SHA-256 D51CD9F4A91BAC24
+IDENTICAL: all 3 state logs match byte for byte.

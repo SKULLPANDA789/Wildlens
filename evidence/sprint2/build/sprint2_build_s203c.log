@@ -1,0 +1,10 @@
+﻿-- Including Win32 support
+-- Configuring done (0.3s)
+-- Generating done (0.2s)
+-- Build files have been written to: D:/wl_build/sprint2
+[1/23] Generating CXX dyndep file third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/CXX.dd
+[2/5] Building CXX object CMakeFiles/wl_logic.dir/src/world/pathfind.cpp.obj
+[3/5] Linking CXX static library libwl_logic.a
+[4/5] Linking CXX executable wl_tests.exe
+[5/5] Linking CXX executable wildlens.exe
+Built into D:\wl_build\sprint2. Run from the project root, e.g.:  D:\wl_build\sprint2\wildlens.exe

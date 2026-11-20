@@ -1,0 +1,68 @@
+[info] Data root: .
+[info] OpenGL: 4.5.0 - Build 30.0.101.3111 | Intel(R) UHD Graphics | Intel
+[info] Asset manifest: 15 entries
+[info] Scattered 60447 instances across 18 groups; 0 outside the 2000 x 2000 m reserve
+[info] RedDeerStag: head=5 neck=4 yawOff=-0.00 ground=0.008 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.82 groundSpeed=0.92
+[info]    clip Trot     dur=0.68 groundSpeed=2.29
+[info]    clip Run      dur=0.42 groundSpeed=6.79
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.53
+[info] RedDeerHind: head=5 neck=4 yawOff=-0.00 ground=0.002 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.77 groundSpeed=0.86
+[info]    clip Trot     dur=0.63 groundSpeed=2.11
+[info]    clip Run      dur=0.38 groundSpeed=4.21
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.09
+[info] RedDeerCalf: head=5 neck=4 yawOff=-0.00 ground=0.001 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.72 groundSpeed=0.64
+[info]    clip Trot     dur=0.57 groundSpeed=1.63
+[info]    clip Run      dur=0.35 groundSpeed=2.48
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.12
+[info] Fox: head=4 neck=3 yawOff=-0.00 ground=0.001 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.62 groundSpeed=0.56
+[info]    clip Trot     dur=0.37 groundSpeed=2.79
+[info]    clip Run      dur=0.23 groundSpeed=5.24
+[info]    clip Eat      dur=3.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.19
+[info] MountainHare: head=4 neck=3 yawOff=-0.00 ground=0.001 feet=2 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.62 groundSpeed=0.40
+[info]    clip Run      dur=0.20 groundSpeed=0.00
+[info]    clip Eat      dur=3.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.26
+[info] Heron: head=10 neck=9 yawOff=0.00 ground=-0.002 feet=2 speeds:
+[info]    clip Idle     dur=5.02 groundSpeed=0.00
+[info]    clip Walk     dur=1.42 groundSpeed=0.19
+[info]    clip Strike   dur=2.52 groundSpeed=0.00
+[info]    clip Fly      dur=0.82 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.52
+[info] Mallard: head=9 neck=8 yawOff=0.00 ground=0.001 feet=2 speeds:
+[info]    clip Float    dur=2.02 groundSpeed=0.06
+[info]    clip Swim     dur=0.62 groundSpeed=0.49
+[info]    clip Dabble   dur=3.02 groundSpeed=0.07
+[info]    clip Fly      dur=0.27 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.18
+[info] Ptarmigan: head=8 neck=7 yawOff=-0.00 ground=0.000 feet=2 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.52 groundSpeed=0.21
+[info]    clip Run      dur=0.27 groundSpeed=0.72
+[info]    clip Peck     dur=2.02 groundSpeed=0.00
+[info]    clip Fly      dur=1.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.18
+[info] Spawned 26 animals
+[info] Startup: 7.83 s, VRAM estimate 852 MB
+[info] Quality 0: render scale 0.50 (960x528 internal in a 1920x1055 window), 2 shadow cascades
+[info] Resolution 1920x1055 (internal 960x528), quality Low, 2 shadow cascades, Golden evening, walking path toward the loch, 343 frames
+frame ms mean 61.44 (16.3 fps) p50 58.29 p95 82.70 p99 91.15
+cpu ms p50 14.37 p95 26.02
+gpu ms (timer query) p50 39.48 p95 56.21
+last-frame passes ms: shadow 18.41 reflection 0.00 prepass 7.99 ssao 0.00 opaque 25.61 water 0.39 post 4.89
+last-frame: draws 150 instances 8143 trees 7504 grass patches 150 triangles 3.41M animals 22
+texture MB 617, VRAM estimate MB 770
+

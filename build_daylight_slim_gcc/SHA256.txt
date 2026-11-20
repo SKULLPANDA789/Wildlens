@@ -1,0 +1,6 @@
+# GCC 16.2 (w64devkit 2.11.0) Release build of the fixed-daylight, slimmed project, 2026-11-15. NOT an MSVC build.
+# Built by: powershell -File tools\build_mingw.ps1 -BuildDir D:\wl_build\slim   (clean configure, 102 steps)
+# Unit tests: 1981 checks, 0 failures. Run from the project root:  build_daylight_slim_gcc\wildlens.exe  (add --extra-low, --quality 0|1|2, --photo-res 0|1|2, --res W H)
+087E3FEF9276AC913B55763C2F98DF2D277FEE0A84DB26F8D5EBFE27FBFF0340  wildlens.exe  5.8 MB
+C77F4CD4CF35FE4DABA4C7EF866D506B7BC87586079196C0F72F9B98AEFD760B  wl_cook.exe  3.6 MB
+2C3A9696D7B3B1E1D39FA9976AB1717B6DF730DEE21A15462931F9435988FCD2  wl_tests.exe  2.7 MB

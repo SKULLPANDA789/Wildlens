@@ -1,0 +1,23 @@
+﻿-- Including Win32 support
+-- Configuring done (0.3s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/wl_build/sprint2
+[1/32] Generating CXX dyndep file third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/CXX.dd
+[2/14] Building CXX object CMakeFiles/wildlens.dir/src/render/post.cpp.obj
+[3/14] Building CXX object CMakeFiles/wildlens.dir/src/render/vegetation.cpp.obj
+[4/14] Building CXX object CMakeFiles/wildlens.dir/src/render/terrain_render.cpp.obj
+[5/14] Building CXX object CMakeFiles/wildlens.dir/src/wildlife/wildlife.cpp.obj
+[6/14] Building CXX object CMakeFiles/wildlens.dir/src/assets/assets.cpp.obj
+[7/14] Building CXX object CMakeFiles/wildlens.dir/src/photo/camera_rig.cpp.obj
+[8/14] Building CXX object CMakeFiles/wildlens.dir/src/render/renderer.cpp.obj
+[9/14] Building CXX object CMakeFiles/wildlens.dir/src/render/sky.cpp.obj
+[10/14] Building CXX object CMakeFiles/wildlens.dir/src/photo/capture.cpp.obj
+[11/14] Building CXX object CMakeFiles/wildlens.dir/src/game/hud.cpp.obj
+[12/14] Building CXX object CMakeFiles/wildlens.dir/src/main.cpp.obj
+D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/src/main.cpp:23:9: warning: 'WIN32_LEAN_AND_MEAN' redefined
+   23 | #define WIN32_LEAN_AND_MEAN
+      |         ^~~~~~~~~~~~~~~~~~~
+<command-line>: note: this is the location of the previous definition
+[13/14] Building CXX object CMakeFiles/wildlens.dir/src/game/game.cpp.obj
+[14/14] Linking CXX executable wildlens.exe
+Built into D:\wl_build\sprint2. Run from the project root, e.g.:  D:\wl_build\sprint2\wildlens.exe

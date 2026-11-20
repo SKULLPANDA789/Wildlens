@@ -1,0 +1,99 @@
+[info] Data root: .
+[info] OpenGL: 4.5.0 - Build 30.0.101.3111 | Intel(R) UHD Graphics | Intel
+[info] Asset manifest: 15 entries
+[info] Scattered 504381 instances across 18 groups
+[info] RedDeerStag: head=5 neck=4 yawOff=-0.00 ground=0.008 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.82 groundSpeed=0.92
+[info]    clip Trot     dur=0.68 groundSpeed=2.29
+[info]    clip Run      dur=0.42 groundSpeed=6.79
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.53
+[info] RedDeerHind: head=5 neck=4 yawOff=-0.00 ground=0.002 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.77 groundSpeed=0.86
+[info]    clip Trot     dur=0.63 groundSpeed=2.11
+[info]    clip Run      dur=0.38 groundSpeed=4.21
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.09
+[info] RedDeerCalf: head=5 neck=4 yawOff=-0.00 ground=0.001 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.72 groundSpeed=0.64
+[info]    clip Trot     dur=0.57 groundSpeed=1.63
+[info]    clip Run      dur=0.35 groundSpeed=2.48
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.12
+[info] Fox: head=4 neck=3 yawOff=-0.00 ground=0.001 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.62 groundSpeed=0.56
+[info]    clip Trot     dur=0.37 groundSpeed=2.79
+[info]    clip Run      dur=0.23 groundSpeed=5.24
+[info]    clip Eat      dur=3.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.19
+[info] MountainHare: head=4 neck=3 yawOff=-0.00 ground=0.001 feet=2 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.62 groundSpeed=0.40
+[info]    clip Run      dur=0.20 groundSpeed=0.00
+[info]    clip Eat      dur=3.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.26
+[info] Heron: head=10 neck=9 yawOff=0.00 ground=-0.002 feet=2 speeds:
+[info]    clip Idle     dur=5.02 groundSpeed=0.00
+[info]    clip Walk     dur=1.42 groundSpeed=0.19
+[info]    clip Strike   dur=2.52 groundSpeed=0.00
+[info]    clip Fly      dur=0.82 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.52
+[info] Mallard: head=9 neck=8 yawOff=0.00 ground=0.001 feet=2 speeds:
+[info]    clip Float    dur=2.02 groundSpeed=0.06
+[info]    clip Swim     dur=0.62 groundSpeed=0.49
+[info]    clip Dabble   dur=3.02 groundSpeed=0.07
+[info]    clip Fly      dur=0.27 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.18
+[info] Ptarmigan: head=8 neck=7 yawOff=-0.00 ground=0.000 feet=2 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.52 groundSpeed=0.21
+[info]    clip Run      dur=0.27 groundSpeed=0.72
+[info]    clip Peck     dur=2.02 groundSpeed=0.00
+[info]    clip Fly      dur=1.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.18
+[info] Spawned 26 animals
+[info] Startup: 15.94 s, VRAM estimate 851 MB
+[info] DIAG[qa_stag_pose] simT=0.40 cam=(-1564.0,100.3,194.6) yaw=33.9 pitch=-3.8 animalsDrawn=24 submitted=24 terrainPrepassSamples=1281997 (control)
+[info]    id= 1 RedDeerHind  grazing    dist=  38.0m lod=0 idx=0 radius=1.24 ndc=(-3.00,-0.84) clipW=11.36 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info]    CPU-REPLAY id=2: gpuPaletteMaxDiff=0.000000 | 3000 vertices read back from the GPU vertex/index buffers: inView=3000 behindCamera=0 nonFinite=0 clipW range [4.10..4.24]
+[info]    DATA id=2 jointOffset=23 joints=25 paletteSize=550 nonFinite=0 maxAbs=1.78 worldNonFinite=0 model.t=(-1562.2,99.0,198.7) joint0.t=(-0.00,-0.17,-0.20) joint0.diag=(1.00,0.98,0.98)
+[info]    id= 2 RedDeerStag  grazing    dist=   4.5m lod=0 idx=201552 radius=1.91 ndc=( 0.18, 0.04) clipW=4.43 inFrustum=1 samples: prepass=763628 colour=172061 | noCull=256451 noDepth=7569916 raw=15140402 vertexOnly=15140402
+[info]    id= 3 RedDeerHind  grazing    dist=  57.7m lod=1 idx=0 radius=1.22 ndc=(-1.41,-0.27) clipW=32.23 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info]    id= 4 RedDeerHind  grazing    dist=  33.7m lod=0 idx=0 radius=1.18 ndc=(-23.70,-8.37) clipW=1.33 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info]    id= 5 RedDeerHind  grazing    dist=  28.8m lod=0 idx=172800 radius=1.24 ndc=(-0.24, 0.18) clipW=27.79 inFrustum=1 samples: prepass=5579 colour=893 | noCull=1385 noDepth=26220 raw=52441 vertexOnly=52441
+[info]    id= 6 RedDeerCalf  grazing    dist=  45.6m lod=1 idx=0 radius=0.88 ndc=(-1.96,-0.45) clipW=19.78 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info]    id= 7 RedDeerCalf  grazing    dist=  42.1m lod=1 idx=0 radius=0.90 ndc=(-6.97,-2.33) clipW=5.61 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info] DIAG[qa_stag_bind] simT=0.50 cam=(-1564.0,100.3,194.6) yaw=33.9 pitch=-3.8 animalsDrawn=24 submitted=24 terrainPrepassSamples=1281078 (control)
+[info]    id= 1 RedDeerHind  grazing    dist=  38.0m lod=0 idx=0 radius=1.24 ndc=(-3.00,-0.84) clipW=11.36 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info]    CPU-REPLAY id=2: gpuPaletteMaxDiff=0.000000 | 3000 vertices read back from the GPU vertex/index buffers: inView=3000 behindCamera=0 nonFinite=0 clipW range [4.08..4.21]
+[info]    DATA id=2 jointOffset=23 joints=25 paletteSize=550 nonFinite=0 maxAbs=1.00 worldNonFinite=0 model.t=(-1562.2,99.0,198.7) joint0.t=(0.00,0.00,0.00) joint0.diag=(1.00,1.00,1.00)
+[info]    id= 2 RedDeerStag  grazing    dist=   4.5m lod=0 idx=201552 radius=1.91 ndc=( 0.18, 0.04) clipW=4.43 inFrustum=1 samples: prepass=70160 colour=64059 | noCull=64504 noDepth=76627 raw=153269 vertexOnly=153269
+[info]    id= 3 RedDeerHind  grazing    dist=  57.7m lod=1 idx=0 radius=1.22 ndc=(-1.41,-0.27) clipW=32.23 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info]    id= 4 RedDeerHind  grazing    dist=  33.7m lod=0 idx=0 radius=1.18 ndc=(-23.69,-8.38) clipW=1.33 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info]    id= 5 RedDeerHind  grazing    dist=  28.8m lod=0 idx=172800 radius=1.24 ndc=(-0.24, 0.18) clipW=27.79 inFrustum=1 samples: prepass=563 colour=478 | noCull=496 noDepth=574 raw=1148 vertexOnly=1148
+[info]    id= 6 RedDeerCalf  grazing    dist=  45.6m lod=1 idx=0 radius=0.88 ndc=(-1.96,-0.45) clipW=19.78 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info]    id= 7 RedDeerCalf  grazing    dist=  42.1m lod=1 idx=0 radius=0.90 ndc=(-6.97,-2.33) clipW=5.61 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info] DIAG[qa_stag_bind_other_side] simT=0.60 cam=(-1560.5,101.3,202.9) yaw=-167.2 pitch=-18.2 animalsDrawn=24 submitted=24 terrainPrepassSamples=2238831 (control)
+[info]    id= 1 RedDeerHind  grazing    dist=  38.3m lod=0 idx=0 radius=1.24 ndc=( 2.57,-0.43) clipW=13.21 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info]    CPU-REPLAY id=2: gpuPaletteMaxDiff=0.000000 | 3000 vertices read back from the GPU vertex/index buffers: inView=3000 behindCamera=0 nonFinite=0 clipW range [4.55..4.68]
+[info]    DATA id=2 jointOffset=23 joints=25 paletteSize=550 nonFinite=0 maxAbs=1.00 worldNonFinite=0 model.t=(-1562.2,99.0,198.7) joint0.t=(0.00,0.00,0.00) joint0.diag=(1.00,1.00,1.00)
+[info]    id= 2 RedDeerStag  grazing    dist=   4.7m lod=0 idx=201552 radius=1.91 ndc=(-0.17, 0.10) clipW=4.57 inFrustum=1 samples: prepass=53941 colour=51290 | noCull=52215 noDepth=62835 raw=125661 vertexOnly=125661
+[info]    id= 3 RedDeerHind  grazing    dist=  55.0m lod=1 idx=0 radius=1.22 ndc=(-99.00,-99.00) clipW=-0.95 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info]    id= 4 RedDeerHind  grazing    dist=  36.4m lod=0 idx=0 radius=1.18 ndc=( 1.32,-0.07) clipW=21.28 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info]    id= 5 RedDeerHind  grazing    dist=  20.9m lod=0 idx=0 radius=1.24 ndc=(-99.00,-99.00) clipW=-13.98 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info]    id= 6 RedDeerCalf  grazing    dist=  44.4m lod=1 idx=0 radius=0.88 ndc=( 5.51,-1.23) clipW=7.49 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info]    id= 7 RedDeerCalf  grazing    dist=  43.8m lod=1 idx=0 radius=0.90 ndc=( 1.77,-0.21) clipW=20.73 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info] DIAG[qa_stag_bind_behind] simT=0.70 cam=(-1567.3,102.1,200.9) yaw=113.8 pitch=-28.0 animalsDrawn=24 submitted=24 terrainPrepassSamples=2111681 (control)
+[info]    id= 1 RedDeerHind  grazing    dist=  43.5m lod=1 idx=10800 radius=1.24 ndc=( 0.00, 0.54) clipW=41.52 inFrustum=1 samples: prepass=320 colour=282 | noCull=316 noDepth=365 raw=730 vertexOnly=730
+[info]    CPU-REPLAY id=2: gpuPaletteMaxDiff=0.000000 | 3000 vertices read back from the GPU vertex/index buffers: inView=3000 behindCamera=0 nonFinite=0 clipW range [5.19..5.31]
+[info]    DATA id=2 jointOffset=23 joints=25 paletteSize=550 nonFinite=0 maxAbs=1.00 worldNonFinite=0 model.t=(-1562.2,99.0,198.7) joint0.t=(0.00,0.00,0.00) joint0.diag=(1.00,1.00,1.00)
+[info]    id= 2 RedDeerStag  grazing    dist=   5.9m lod=0 idx=201552 radius=1.91 ndc=( 0.01, 0.24) clipW=5.80 inFrustum=1 samples: prepass=18656 colour=18216 | noCull=18527 noDepth=24775 raw=49553 vertexOnly=49553
+[info]    id= 3 RedDeerHind  grazing    dist=  61.6m lod=1 idx=10800 radius=1.22 ndc=( 0.32, 0.61) clipW=55.43 inFrustum=1 samples: prepass=173 colour=98 | noCull=170 noDepth=213 raw=426 vertexOnly=426
+[info]    id= 4 RedDeerHind  grazing    dist=  40.3m lod=1 idx=10800 radius=1.18 ndc=(-0.24, 0.49) clipW=37.71 inFrustum=1 samples: prepass=265 colour=231 | noCull=241 noDepth=279 raw=558 vertexOnly=558
+[info]    id= 5 RedDeerHind  grazing    dist=  27.8m lod=0 idx=0 radius=1.24 ndc=( 1.33, 0.83) clipW=15.58 inFrustum=0 samples: prepass=0 colour=0 | noCull=0 noDepth=0 raw=0 vertexOnly=0
+[info]    id= 6 RedDeerCalf  grazing    dist=  50.3m lod=1 idx=9600 radius=0.88 ndc=( 0.15, 0.58) clipW=47.20 inFrustum=1 samples: prepass=139 colour=111 | noCull=136 noDepth=148 raw=296 vertexOnly=296
+[info]    id= 7 RedDeerCalf  grazing    dist=  48.3m lod=1 idx=9600 radius=0.90 ndc=(-0.14, 0.51) clipW=45.95 inFrustum=1 samples: prepass=118 colour=89 | noCull=111 noDepth=139 raw=278 vertexOnly=278

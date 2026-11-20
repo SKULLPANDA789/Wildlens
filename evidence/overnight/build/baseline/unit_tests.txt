@@ -1,0 +1,17 @@
+BEHAVIOUR RedDeerHind  walk   alert@ 79.3m withdraw@ 74.3m flee@ 73.3m flight= 67.9m peakSpeed= 8.0 m/s recovered after  18.1 s  modes=WDFRWC
+BEHAVIOUR RedDeerHind  crouch alert@ 48.0m withdraw@ 46.5m flee@ -1.0m flight=  0.0m peakSpeed= 0.0 m/s recovered after   0.0 s  modes=WDWCWDWCWDWC
+BEHAVIOUR RedDeerHind  sprint alert@108.7m withdraw@ 97.5m flee@ 85.2m flight= 67.9m peakSpeed= 8.0 m/s recovered after  14.0 s  modes=WDFRC
+BEHAVIOUR RedDeerStag  walk   alert@ 72.6m withdraw@ 67.9m flee@ 66.9m flight= 67.9m peakSpeed= 8.0 m/s recovered after  18.1 s  modes=WDFRWC
+BEHAVIOUR RedDeerStag  crouch alert@ 43.9m withdraw@ 42.4m flee@ -1.0m flight=  0.0m peakSpeed= 0.0 m/s recovered after   0.0 s  modes=WDWCWDWCWDWC
+BEHAVIOUR RedDeerStag  sprint alert@ 99.1m withdraw@ 88.0m flee@ 76.6m flight= 67.9m peakSpeed= 8.0 m/s recovered after  14.0 s  modes=WDFRC
+BEHAVIOUR RedDeerCalf  walk   alert@ 53.0m withdraw@ 48.9m flee@ 48.0m flight= 67.9m peakSpeed= 8.0 m/s recovered after  14.0 s  modes=WDFRC
+BEHAVIOUR RedDeerCalf  crouch alert@ 32.8m withdraw@ 31.3m flee@ 35.7m flight= 67.9m peakSpeed= 8.0 m/s recovered after  14.0 s  modes=WDFRC
+BEHAVIOUR RedDeerCalf  sprint alert@ 71.1m withdraw@ 60.0m flee@ 51.7m flight= 67.9m peakSpeed= 8.0 m/s recovered after  14.0 s  modes=WDFRC
+BEHAVIOUR MountainHare walk   alert@ 17.4m withdraw@ -1.0m flee@ 12.9m flight= 60.3m peakSpeed= 9.0 m/s recovered after  17.9 s  modes=WFRC
+BEHAVIOUR MountainHare crouch alert@ 11.4m withdraw@ -1.0m flee@ 10.0m flight= 60.3m peakSpeed= 9.0 m/s recovered after  17.9 s  modes=WFRC
+BEHAVIOUR MountainHare sprint alert@ 21.4m withdraw@ -1.0m flee@ 12.7m flight= 60.3m peakSpeed= 9.0 m/s recovered after  17.9 s  modes=WFRC
+BEHAVIOUR Fox          walk   alert@ 37.4m withdraw@ 31.8m flee@ 33.8m flight= 70.4m peakSpeed= 8.0 m/s recovered after  11.0 s  modes=WDFRC
+BEHAVIOUR Fox          crouch alert@ 22.5m withdraw@ 20.4m flee@ 22.0m flight= 70.4m peakSpeed= 8.0 m/s recovered after  11.0 s  modes=WDFRC
+BEHAVIOUR Fox          sprint alert@ 49.4m withdraw@ 33.9m flee@ 31.7m flight= 70.4m peakSpeed= 8.0 m/s recovered after  11.0 s  modes=WDFRC
+1853 checks, 0 failures
+

@@ -1,0 +1,7 @@
+﻿-- Including Win32 support
+-- Configuring done (0.1s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/wl_build/sprint3
+[1/2] Building CXX object CMakeFiles/wildlens.dir/src/wildlife/wildlife.cpp.obj
+[2/2] Linking CXX executable wildlens.exe
+Built into D:\wl_build\sprint3. Run from the project root, e.g.:  D:\wl_build\sprint3\wildlens.exe

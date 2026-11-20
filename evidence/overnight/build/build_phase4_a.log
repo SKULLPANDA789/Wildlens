@@ -1,0 +1,44 @@
+﻿-- Including Win32 support
+-- Configuring done (0.3s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/wl_build/sprint3
+[1/31] Generating CXX dyndep file third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/CXX.dd
+[2/13] Building CXX object CMakeFiles/wl_logic.dir/src/wildlife/behaviour.cpp.obj
+[3/13] Linking CXX static library libwl_logic.a
+[4/13] Building CXX object CMakeFiles/wildlens.dir/src/photo/camera_rig.cpp.obj
+[5/13] Building CXX object CMakeFiles/wl_tests.dir/tests/tests.cpp.obj
+[6/13] Building CXX object CMakeFiles/wildlens.dir/src/wildlife/wildlife.cpp.obj
+[7/13] Building CXX object CMakeFiles/wildlens.dir/src/game/hud.cpp.obj
+[8/13] Building CXX object CMakeFiles/wildlens.dir/src/game/nav_ui.cpp.obj
+[9/13] Linking CXX executable wl_tests.exe
+[10/13] Building CXX object CMakeFiles/wildlens.dir/src/main.cpp.obj
+FAILED: [code=1] CMakeFiles/wildlens.dir/src/main.cpp.obj 
+D:\wl_toolchain\w64devkit\bin\g++.exe -DGLFW_INCLUDE_NONE -DGLM_ENABLE_EXPERIMENTAL -DGLM_FORCE_DEPTH_ZERO_TO_ONE -DNOMINMAX -DWIN32_LEAN_AND_MEAN -DWL_ROOT=\"D:/WILDLENS_OPTIMAL_CLAUDE_SPEC\" -D_CRT_SECURE_NO_WARNINGS -ID:/WILDLENS_OPTIMAL_CLAUDE_SPEC/src -ID:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/glm -ID:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/stb -ID:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/cgltf -ID:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/miniaudio -ID:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/glad/include -ID:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/glfw/include -ID:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/imgui -ID:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/imgui/backends -O3 -DNDEBUG -std=c++20 -MD -MT CMakeFiles/wildlens.dir/src/main.cpp.obj -MF CMakeFiles\wildlens.dir\src\main.cpp.obj.d -o CMakeFiles/wildlens.dir/src/main.cpp.obj -c D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/src/main.cpp
+D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/src/main.cpp:28:9: warning: 'WIN32_LEAN_AND_MEAN' redefined
+   28 | #define WIN32_LEAN_AND_MEAN
+      |         ^~~~~~~~~~~~~~~~~~~
+<command-line>: note: this is the location of the previous definition
+In file included from D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/src/main.cpp:20:
+D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/src/main.cpp: In lambda function:
+D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/src/main.cpp:586:125: error: 'struct wl::photo::CameraSettings' has no member named 'focusM'
+  586 |         logInfo("PHOTOTEST compare: same instant, focus %.2f m: %dx%d (%d tile, %.1fs) vs %dx%d (%d tiles, %.1fs)", g.rig.s.focusM, small.width, small.height, small.tiles, small.captureMs / 1000.f, big.width, big.height, big.tiles, big.captureMs / 1000.f);
+      |                                                                                                                             ^~~~~~
+D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/src/core/log.hpp:10:72: note: in definition of macro 'logInfo'
+   10 | #define logInfo(...)  do { char _b[4096]; std::snprintf(_b, sizeof _b, __VA_ARGS__); ::wl::logWrite("info", _b); } while (0)
+      |                                                                        ^~~~~~~~~~~
+[11/13] Building CXX object CMakeFiles/wildlens.dir/src/photo/capture.cpp.obj
+[12/13] Building CXX object CMakeFiles/wildlens.dir/src/game/game.cpp.obj
+ninja: build stopped: subcommand failed.
+powershell : build failed
+At line:5 char:1
++ powershell -NoProfile -File tools\build_mingw.ps1 -BuildDir D:\wl_bui ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (build failed:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+At D:\WILDLENS_OPTIMAL_CLAUDE_SPEC\tools\build_mingw.ps1:30 char:28
++ if ($LASTEXITCODE -ne 0) { throw "build failed" }
++                            ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (build failed:String) [], RuntimeException
+    + FullyQualifiedErrorId : build failed
+ 

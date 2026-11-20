@@ -1,0 +1,114 @@
+[info] Data root: .
+[info] OpenGL: 4.5.0 - Build 30.0.101.3111 | Intel(R) UHD Graphics | Intel
+[info] Asset manifest: 15 entries
+[info] Scattered 60447 instances across 18 groups; 0 outside the 2000 x 2000 m reserve
+[info] RedDeerStag: head=5 neck=4 yawOff=-0.00 ground=0.008 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.82 groundSpeed=0.92
+[info]    clip Trot     dur=0.68 groundSpeed=2.29
+[info]    clip Run      dur=0.42 groundSpeed=6.79
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.53
+[info] RedDeerHind: head=5 neck=4 yawOff=-0.00 ground=0.002 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.77 groundSpeed=0.86
+[info]    clip Trot     dur=0.63 groundSpeed=2.11
+[info]    clip Run      dur=0.38 groundSpeed=4.21
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.09
+[info] RedDeerCalf: head=5 neck=4 yawOff=-0.00 ground=0.001 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.72 groundSpeed=0.64
+[info]    clip Trot     dur=0.57 groundSpeed=1.63
+[info]    clip Run      dur=0.35 groundSpeed=2.48
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.12
+[info] Fox: head=4 neck=3 yawOff=-0.00 ground=0.001 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.62 groundSpeed=0.56
+[info]    clip Trot     dur=0.37 groundSpeed=2.79
+[info]    clip Run      dur=0.23 groundSpeed=5.24
+[info]    clip Eat      dur=3.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.19
+[info] MountainHare: head=4 neck=3 yawOff=-0.00 ground=0.001 feet=2 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.62 groundSpeed=0.40
+[info]    clip Run      dur=0.20 groundSpeed=0.00
+[info]    clip Eat      dur=3.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.26
+[info] Heron: head=10 neck=9 yawOff=0.00 ground=-0.002 feet=2 speeds:
+[info]    clip Idle     dur=5.02 groundSpeed=0.00
+[info]    clip Walk     dur=1.42 groundSpeed=0.19
+[info]    clip Strike   dur=2.52 groundSpeed=0.00
+[info]    clip Fly      dur=0.82 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.52
+[info] Mallard: head=9 neck=8 yawOff=0.00 ground=0.001 feet=2 speeds:
+[info]    clip Float    dur=2.02 groundSpeed=0.06
+[info]    clip Swim     dur=0.62 groundSpeed=0.49
+[info]    clip Dabble   dur=3.02 groundSpeed=0.07
+[info]    clip Fly      dur=0.27 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.18
+[info] Ptarmigan: head=8 neck=7 yawOff=-0.00 ground=0.000 feet=2 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.52 groundSpeed=0.21
+[info]    clip Run      dur=0.27 groundSpeed=0.72
+[info]    clip Peck     dur=2.02 groundSpeed=0.00
+[info]    clip Fly      dur=1.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.18
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Spawned 26 animals
+[info] Audio: playback device started (44100 Hz, 2 channels)
+[info] Startup: 9.42 s, VRAM estimate 633 MB
+[info] BEHAVIOUR approach  d=139.4m level=0.00 awareness=0 state=trotting speed=0.0
+[info] BEHAVIOUR approach  d=129.8m level=0.00 awareness=0 state=trotting speed=3.0
+[info] BEHAVIOUR approach  d=121.6m level=0.00 awareness=0 state=trotting speed=3.0
+[info] BEHAVIOUR approach  d=113.3m level=0.00 awareness=0 state=trotting speed=3.0
+[info] BEHAVIOUR approach  d=104.9m level=0.00 awareness=0 state=trotting speed=3.0
+[info] BEHAVIOUR approach  d= 90.8m level=0.00 awareness=0 state=walking speed=1.3
+[info] BEHAVIOUR approach  d= 75.7m level=0.03 awareness=0 state=grazing speed=0.0
+[info] BEHAVIOUR approach  d= 61.6m level=0.25 awareness=0 state=grazing speed=0.0
+[info] BEHAVIOUR approach  d= 47.6m level=0.64 awareness=1 state=alert, head up speed=0.0
+[info] BEHAVIOUR approach  d= 31.4m level=1.00 awareness=2 state=running away speed=3.2
+[info] BEHAVIOUR approach  d= 26.2m level=1.00 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR approach  d= 28.2m level=1.00 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR approach  d= 30.2m level=1.00 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR approach  d= 31.9m level=1.00 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR approach  d= 34.0m level=1.00 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR approach  d= 35.9m level=1.00 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR approach  d= 37.7m level=1.00 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR approach  d= 39.7m level=1.00 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR approach  d= 41.3m level=1.00 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR approach  d= 43.3m level=1.00 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR approach  d= 45.3m level=1.00 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR approach  d= 47.3m level=1.00 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR approach  d= 49.3m level=1.00 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR approach  d= 51.4m level=1.00 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR approach  d= 53.4m level=1.00 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR approach  d= 55.1m level=1.00 awareness=2 state=running away speed=8.0
+[info] Quality 2: render scale 1.00 (1280x720 internal in a 1280x720 window), 4 shadow cascades
+[info] BEHAVIOUR retreat   d= 81.3m level=0.99 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR retreat   d=110.4m level=0.89 awareness=2 state=running away speed=8.0
+[info] BEHAVIOUR retreat   d=124.2m level=0.79 awareness=2 state=running away speed=5.1
+[info] BEHAVIOUR retreat   d=133.8m level=0.69 awareness=2 state=running away speed=1.2
+[info] BEHAVIOUR retreat   d=149.8m level=0.59 awareness=2 state=running away speed=1.7
+[info] BEHAVIOUR retreat   d=163.0m level=0.49 awareness=1 state=alert, head up speed=0.9
+[info] BEHAVIOUR retreat   d=177.0m level=0.39 awareness=1 state=alert, head up speed=0.0
+[info] BEHAVIOUR retreat   d=191.1m level=0.29 awareness=1 state=alert, head up speed=0.0
+[info] BEHAVIOUR retreat   d=205.3m level=0.19 awareness=1 state=alert, head up speed=0.0
+[info] BEHAVIOUR retreat   d=219.3m level=0.09 awareness=0 state=walking speed=0.1
+[info] BEHAVIOUR retreat   d=232.9m level=0.00 awareness=0 state=walking speed=1.3
+[info] BEHAVIOUR retreat   d=246.4m level=0.00 awareness=0 state=walking speed=1.3
+[info] BEHAVIOUR retreat   d=260.1m level=0.00 awareness=0 state=walking speed=1.3
+[info] BEHAVIOUR retreat   d=273.9m level=0.00 awareness=0 state=grazing speed=0.0
+[info] BEHAVIOUR retreat   d=288.0m level=0.00 awareness=0 state=grazing speed=0.0
+[info] BEHAVIOUR retreat   d=302.1m level=0.00 awareness=0 state=grazing speed=0.0
+[info] BEHAVIOUR retreat   d=316.3m level=0.00 awareness=0 state=standing speed=0.0
+[info] BEHAVIOUR retreat   d=330.4m level=0.00 awareness=0 state=standing speed=0.0
+[info] BEHAVIOUR retreat   d=344.7m level=0.00 awareness=0 state=standing speed=0.0
+[info] BEHAVIOUR retreat   d=358.9m level=0.00 awareness=0 state=standing speed=0.0
+[info] BEHAVIOUR retreat   d=373.2m level=0.00 awareness=0 state=standing speed=0.0
+[info] BEHAVIOUR retreat   d=387.3m level=0.00 awareness=0 state=standing speed=0.0
+[info] BEHAVIOUR retreat   d=401.5m level=0.00 awareness=0 state=grazing speed=0.0
+[info] BEHAVIOUR retreat   d=415.5m level=0.00 awareness=0 state=grazing speed=0.0
+[info] BEHAVIOUR retreat   d=429.4m level=0.00 awareness=0 state=grazing speed=0.0
+[info] BEHAVIOUR retreat   d=443.4m level=0.00 awareness=0 state=grazing speed=0.0

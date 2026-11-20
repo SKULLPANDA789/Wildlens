@@ -1,0 +1,353 @@
+[info] Data root: .
+[info] OpenGL: 4.5.0 - Build 30.0.101.3111 | Intel(R) UHD Graphics | Intel
+[info] Asset manifest: 37 entries
+[info] Scattered 60447 instances across 18 groups; 0 outside the 2000 x 2000 m reserve
+[info] RedDeerStag: head=5 neck=4 yawOff=-0.00 ground=0.008 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.82 groundSpeed=0.92
+[info]    clip Trot     dur=0.68 groundSpeed=2.29
+[info]    clip Run      dur=0.42 groundSpeed=6.79
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.53
+[info] RedDeerHind: head=5 neck=4 yawOff=-0.00 ground=0.002 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.77 groundSpeed=0.86
+[info]    clip Trot     dur=0.63 groundSpeed=2.11
+[info]    clip Run      dur=0.38 groundSpeed=4.21
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.09
+[info] RedDeerCalf: head=5 neck=4 yawOff=-0.00 ground=0.001 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.72 groundSpeed=0.64
+[info]    clip Trot     dur=0.57 groundSpeed=1.63
+[info]    clip Run      dur=0.35 groundSpeed=2.48
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.12
+[info] Fox: head=4 neck=3 yawOff=-0.00 ground=0.001 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.62 groundSpeed=0.56
+[info]    clip Trot     dur=0.37 groundSpeed=2.79
+[info]    clip Run      dur=0.23 groundSpeed=5.24
+[info]    clip Eat      dur=3.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.19
+[info] MountainHare: head=4 neck=3 yawOff=-0.00 ground=0.001 feet=2 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.62 groundSpeed=0.40
+[info]    clip Run      dur=0.20 groundSpeed=0.00
+[info]    clip Eat      dur=3.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.26
+[info] Heron: head=10 neck=9 yawOff=0.00 ground=-0.002 feet=2 speeds:
+[info]    clip Idle     dur=5.02 groundSpeed=0.00
+[info]    clip Walk     dur=1.42 groundSpeed=0.19
+[info]    clip Strike   dur=2.52 groundSpeed=0.00
+[info]    clip Fly      dur=0.82 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.52
+[info] Mallard: head=9 neck=8 yawOff=0.00 ground=0.001 feet=2 speeds:
+[info]    clip Float    dur=2.02 groundSpeed=0.06
+[info]    clip Swim     dur=0.62 groundSpeed=0.49
+[info]    clip Dabble   dur=3.02 groundSpeed=0.07
+[info]    clip Fly      dur=0.27 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.18
+[info] Ptarmigan: head=8 neck=7 yawOff=-0.00 ground=0.000 feet=2 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.52 groundSpeed=0.21
+[info]    clip Run      dur=0.27 groundSpeed=0.72
+[info]    clip Peck     dur=2.02 groundSpeed=0.00
+[info]    clip Fly      dur=1.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.18
+[info] Elephant: head=4 neck=3 yawOff=-0.00 ground=-0.000 feet=4 speeds:
+[info]    clip Idle     dur=6.00 groundSpeed=0.01
+[info]    clip Walk     dur=1.60 groundSpeed=1.07
+[info]    clip Trot     dur=1.07 groundSpeed=1.97
+[info]    clip Run      dur=0.77 groundSpeed=3.34
+[info]    clip Eat      dur=6.00 groundSpeed=0.00
+[info] Lion: head=4 neck=3 yawOff=-0.00 ground=-0.000 feet=4 speeds:
+[info]    clip Idle     dur=5.00 groundSpeed=0.00
+[info]    clip Walk     dur=0.97 groundSpeed=0.84
+[info]    clip Trot     dur=0.57 groundSpeed=2.15
+[info]    clip Run      dur=0.43 groundSpeed=7.35
+[info]    clip Eat      dur=4.00 groundSpeed=0.00
+[info] Zebra: head=5 neck=4 yawOff=-0.00 ground=-0.000 feet=4 speeds:
+[info]    clip Idle     dur=4.00 groundSpeed=0.00
+[info]    clip Walk     dur=0.83 groundSpeed=1.24
+[info]    clip Trot     dur=0.53 groundSpeed=2.81
+[info]    clip Run      dur=0.43 groundSpeed=8.13
+[info]    clip Eat      dur=3.60 groundSpeed=0.00
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-896, 837), ground 1.7 m, wood 0.00, scale 1.00
+[info] Safari elephant id 28 at (-889, 834), ground 1.4 m, wood 0.00, scale 0.84
+[info] Safari elephant id 29 at (-898, 832), ground 2.7 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-379, 27), ground 26.2 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-367, 15), ground 24.2 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1573, 577), ground 61.5 m, wood 0.00, scale 1.03
+[info] Safari zebra    id 33 at (-1555, 578), ground 61.8 m, wood 0.04, scale 1.00
+[info] Safari zebra    id 34 at (-1569, 586), ground 59.5 m, wood 0.00, scale 1.01
+[info] Safari zebra    id 35 at (-1577, 582), ground 62.0 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1560, 577), ground 61.0 m, wood 0.01, scale 0.98
+[info] Safari zebra    id 37 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
+[info] Spawned 37 animals
+[info] Audio: 33 wildlife clips loaded (8.8 MB as float), 0 unreadable
+[info] Audio: silent offline mixer (no playback device requested)
+[info] Audio: 33 wildlife clips loaded (no playback device: scripted run)
+[info] Startup: 5.54 s, VRAM estimate 654 MB
+[info] AUDIOTEST PASS the mixer is running with the recordings loaded (scripted run: no playback device) 33 clips
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-896, 837), ground 1.7 m, wood 0.00, scale 1.00
+[info] Safari elephant id 28 at (-889, 834), ground 1.4 m, wood 0.00, scale 0.84
+[info] Safari elephant id 29 at (-898, 832), ground 2.7 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-379, 27), ground 26.2 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-367, 15), ground 24.2 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1573, 577), ground 61.5 m, wood 0.00, scale 1.03
+[info] Safari zebra    id 33 at (-1555, 578), ground 61.8 m, wood 0.04, scale 1.00
+[info] Safari zebra    id 34 at (-1569, 586), ground 59.5 m, wood 0.00, scale 1.01
+[info] Safari zebra    id 35 at (-1577, 582), ground 62.0 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1560, 577), ground 61.0 m, wood 0.01, scale 0.98
+[info] Safari zebra    id 37 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
+[info] Spawned 37 animals
+[info] AUDIOTEST RedDeerStag far phase: nearest animal of the species 375 m (audible range 330 m)
+[info] AUDIOTEST PASS RedDeerStag: silent while the photographer is beyond its audible range (90 s) 0 calls
+[info] Call: RedDeerStag (animal 2) call 'stag_roar_1' at 81 m, pitch -0.8 st, +0.7 dB, occlusion 0.00
+[info] AUDIOTEST PASS RedDeerStag: calls when the photographer is within its range   1 call(s) in the first 150 s, clip stag_roar_1, from 81 m
+[info] AUDIOTEST PASS RedDeerStag: the call is heard (mix peak above 0.02 while it plays) peak 0.151
+[info] AUDIOTEST PASS RedDeerStag: the call came from within its audible range       81 m < 330 m
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-896, 837), ground 1.7 m, wood 0.00, scale 1.00
+[info] Safari elephant id 28 at (-889, 834), ground 1.4 m, wood 0.00, scale 0.84
+[info] Safari elephant id 29 at (-898, 832), ground 2.7 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-379, 27), ground 26.2 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-367, 15), ground 24.2 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1573, 577), ground 61.5 m, wood 0.00, scale 1.03
+[info] Safari zebra    id 33 at (-1555, 578), ground 61.8 m, wood 0.04, scale 1.00
+[info] Safari zebra    id 34 at (-1569, 586), ground 59.5 m, wood 0.00, scale 1.01
+[info] Safari zebra    id 35 at (-1577, 582), ground 62.0 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1560, 577), ground 61.0 m, wood 0.01, scale 0.98
+[info] Safari zebra    id 37 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
+[info] Spawned 37 animals
+[info] AUDIOTEST Fox far phase: nearest animal of the species 215 m (audible range 170 m)
+[info] AUDIOTEST PASS Fox: silent while the photographer is beyond its audible range (90 s) 0 calls
+[info] Call: Fox (animal 9) call 'fox_bark_3' at 50 m, pitch +0.6 st, +0.5 dB, occlusion 0.12
+[info] AUDIOTEST PASS Fox: calls when the photographer is within its range           1 call(s) in the first 150 s, clip fox_bark_3, from 50 m
+[info] AUDIOTEST PASS Fox: the call is heard (mix peak above 0.02 while it plays)    peak 0.127
+[info] AUDIOTEST PASS Fox: the call came from within its audible range               50 m < 170 m
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-896, 837), ground 1.7 m, wood 0.00, scale 1.00
+[info] Safari elephant id 28 at (-889, 834), ground 1.4 m, wood 0.00, scale 0.84
+[info] Safari elephant id 29 at (-898, 832), ground 2.7 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-379, 27), ground 26.2 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-367, 15), ground 24.2 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1573, 577), ground 61.5 m, wood 0.00, scale 1.03
+[info] Safari zebra    id 33 at (-1555, 578), ground 61.8 m, wood 0.04, scale 1.00
+[info] Safari zebra    id 34 at (-1569, 586), ground 59.5 m, wood 0.00, scale 1.01
+[info] Safari zebra    id 35 at (-1577, 582), ground 62.0 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1560, 577), ground 61.0 m, wood 0.01, scale 0.98
+[info] Safari zebra    id 37 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
+[info] Spawned 37 animals
+[info] AUDIOTEST Heron far phase: nearest animal of the species 265 m (audible range 220 m)
+[info] AUDIOTEST PASS Heron: silent while the photographer is beyond its audible range (90 s) 0 calls
+[info] Call: Heron (animal 15) call 'heron_call_2' at 62 m, pitch +0.7 st, +0.9 dB, occlusion 0.00
+[info] AUDIOTEST PASS Heron: calls when the photographer is within its range         1 call(s) in the first 150 s, clip heron_call_2, from 62 m
+[info] AUDIOTEST PASS Heron: the call is heard (mix peak above 0.02 while it plays)  peak 0.143
+[info] AUDIOTEST PASS Heron: the call came from within its audible range             62 m < 220 m
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-896, 837), ground 1.7 m, wood 0.00, scale 1.00
+[info] Safari elephant id 28 at (-889, 834), ground 1.4 m, wood 0.00, scale 0.84
+[info] Safari elephant id 29 at (-898, 832), ground 2.7 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-379, 27), ground 26.2 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-367, 15), ground 24.2 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1573, 577), ground 61.5 m, wood 0.00, scale 1.03
+[info] Safari zebra    id 33 at (-1555, 578), ground 61.8 m, wood 0.04, scale 1.00
+[info] Safari zebra    id 34 at (-1569, 586), ground 59.5 m, wood 0.00, scale 1.01
+[info] Safari zebra    id 35 at (-1577, 582), ground 62.0 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1560, 577), ground 61.0 m, wood 0.01, scale 0.98
+[info] Safari zebra    id 37 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
+[info] Spawned 37 animals
+[info] AUDIOTEST Mallard far phase: nearest animal of the species 235 m (audible range 190 m)
+[info] AUDIOTEST PASS Mallard: silent while the photographer is beyond its audible range (90 s) 0 calls
+[info] Call: Mallard (animal 17) call 'mallard_quacks_3' at 68 m, pitch -1.0 st, -2.5 dB, occlusion 0.00
+[info] Call: Mallard (animal 20) call 'mallard_quacks_1' at 76 m, pitch -1.1 st, -0.6 dB, occlusion 0.00
+[info] Call: Mallard (animal 21) call 'mallard_quacks_3' at 64 m, pitch -1.1 st, -3.2 dB, occlusion 0.00
+[info] Call: Mallard (animal 22) call 'mallard_quacks_1' at 66 m, pitch -0.4 st, -0.8 dB, occlusion 0.00
+[info] Call: Mallard (animal 19) call 'mallard_quacks_3' at 65 m, pitch +0.0 st, -2.9 dB, occlusion 0.00
+[info] Call: Mallard (animal 18) call 'mallard_quacks_1' at 59 m, pitch +0.6 st, -2.1 dB, occlusion 0.00
+[info] AUDIOTEST PASS Mallard: calls when the photographer is within its range       6 call(s) in the first 150 s, clip mallard_quacks_1, from 59 m
+[info] AUDIOTEST PASS Mallard: the call is heard (mix peak above 0.02 while it plays) peak 0.152
+[info] AUDIOTEST PASS Mallard: the call came from within its audible range           59 m < 190 m
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-896, 837), ground 1.7 m, wood 0.00, scale 1.00
+[info] Safari elephant id 28 at (-889, 834), ground 1.4 m, wood 0.00, scale 0.84
+[info] Safari elephant id 29 at (-898, 832), ground 2.7 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-379, 27), ground 26.2 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-367, 15), ground 24.2 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1573, 577), ground 61.5 m, wood 0.00, scale 1.03
+[info] Safari zebra    id 33 at (-1555, 578), ground 61.8 m, wood 0.04, scale 1.00
+[info] Safari zebra    id 34 at (-1569, 586), ground 59.5 m, wood 0.00, scale 1.01
+[info] Safari zebra    id 35 at (-1577, 582), ground 62.0 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1560, 577), ground 61.0 m, wood 0.01, scale 0.98
+[info] Safari zebra    id 37 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
+[info] Spawned 37 animals
+[info] AUDIOTEST Ptarmigan far phase: nearest animal of the species 175 m (audible range 130 m)
+[info] AUDIOTEST PASS Ptarmigan: silent while the photographer is beyond its audible range (90 s) 0 calls
+[info] Call: Ptarmigan (animal 25) call 'ptarmigan_call_1' at 51 m, pitch +0.5 st, -0.8 dB, occlusion 0.00
+[info] Call: Ptarmigan (animal 24) call 'ptarmigan_call_1' at 39 m, pitch -0.1 st, -0.9 dB, occlusion 0.00
+[info] Call: Ptarmigan (animal 23) call 'ptarmigan_call_1' at 48 m, pitch +0.1 st, -0.3 dB, occlusion 0.00
+[info] Call: Ptarmigan (animal 26) call 'ptarmigan_call_1' at 51 m, pitch -0.5 st, -0.4 dB, occlusion 0.00
+[info] AUDIOTEST PASS Ptarmigan: calls when the photographer is within its range     4 call(s) in the first 150 s, clip ptarmigan_call_1, from 51 m
+[info] AUDIOTEST PASS Ptarmigan: the call is heard (mix peak above 0.02 while it plays) peak 0.142
+[info] AUDIOTEST PASS Ptarmigan: the call came from within its audible range         51 m < 130 m
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-896, 837), ground 1.7 m, wood 0.00, scale 1.00
+[info] Safari elephant id 28 at (-889, 834), ground 1.4 m, wood 0.00, scale 0.84
+[info] Safari elephant id 29 at (-898, 832), ground 2.7 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-379, 27), ground 26.2 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-367, 15), ground 24.2 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1573, 577), ground 61.5 m, wood 0.00, scale 1.03
+[info] Safari zebra    id 33 at (-1555, 578), ground 61.8 m, wood 0.04, scale 1.00
+[info] Safari zebra    id 34 at (-1569, 586), ground 59.5 m, wood 0.00, scale 1.01
+[info] Safari zebra    id 35 at (-1577, 582), ground 62.0 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1560, 577), ground 61.0 m, wood 0.01, scale 0.98
+[info] Safari zebra    id 37 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
+[info] Spawned 37 animals
+[info] AUDIOTEST Elephant far phase: nearest animal of the species 425 m (audible range 380 m)
+[info] Call: Fox (animal 9) call 'fox_bark_3' at 44 m, pitch -0.2 st, -2.2 dB, occlusion 0.03
+[info] Call: Fox (animal 9) call 'fox_bark_3' at 60 m, pitch -0.7 st, +0.2 dB, occlusion 0.00
+[info] Call: Fox (animal 9) call 'fox_bark_3' at 44 m, pitch +0.5 st, -0.7 dB, occlusion 0.02
+[info] AUDIOTEST PASS Elephant: silent while the photographer is beyond its audible range (90 s) 0 calls
+[info] Call: Elephant (animal 28) call 'elephant_call_5' at 100 m, pitch +0.4 st, +0.9 dB, occlusion 0.20
+[info] Call: Elephant (animal 27) call 'elephant_rumble_1' at 95 m, pitch -0.2 st, +1.2 dB, occlusion 0.20
+[info] Call: Elephant (animal 29) call 'elephant_rumble_1' at 97 m, pitch -0.5 st, +2.5 dB, occlusion 0.32
+[info] AUDIOTEST PASS Elephant: calls when the photographer is within its range      3 call(s) in the first 150 s, clip elephant_rumble_1, from 97 m
+[info] AUDIOTEST PASS Elephant: the call is heard (mix peak above 0.02 while it plays) peak 0.122
+[info] AUDIOTEST PASS Elephant: the call came from within its audible range          97 m < 380 m
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-896, 837), ground 1.7 m, wood 0.00, scale 1.00
+[info] Safari elephant id 28 at (-889, 834), ground 1.4 m, wood 0.00, scale 0.84
+[info] Safari elephant id 29 at (-898, 832), ground 2.7 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-379, 27), ground 26.2 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-367, 15), ground 24.2 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1573, 577), ground 61.5 m, wood 0.00, scale 1.03
+[info] Safari zebra    id 33 at (-1555, 578), ground 61.8 m, wood 0.04, scale 1.00
+[info] Safari zebra    id 34 at (-1569, 586), ground 59.5 m, wood 0.00, scale 1.01
+[info] Safari zebra    id 35 at (-1577, 582), ground 62.0 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1560, 577), ground 61.0 m, wood 0.01, scale 0.98
+[info] Safari zebra    id 37 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
+[info] Spawned 37 animals
+[info] AUDIOTEST Lion far phase: nearest animal of the species 505 m (audible range 460 m)
+[info] AUDIOTEST PASS Lion: silent while the photographer is beyond its audible range (90 s) 0 calls
+[info] Call: Lion (animal 30) call 'lion_roar_1' at 117 m, pitch +0.9 st, +3.1 dB, occlusion 0.00
+[info] Call: Lion (animal 31) call 'lion_roar_1' at 133 m, pitch +0.8 st, +3.4 dB, occlusion 0.15
+[info] AUDIOTEST PASS Lion: calls when the photographer is within its range          2 call(s) in the first 150 s, clip lion_roar_1, from 133 m
+[info] AUDIOTEST PASS Lion: the call is heard (mix peak above 0.02 while it plays)   peak 0.116
+[info] AUDIOTEST PASS Lion: the call came from within its audible range              133 m < 460 m
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-896, 837), ground 1.7 m, wood 0.00, scale 1.00
+[info] Safari elephant id 28 at (-889, 834), ground 1.4 m, wood 0.00, scale 0.84
+[info] Safari elephant id 29 at (-898, 832), ground 2.7 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-379, 27), ground 26.2 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-367, 15), ground 24.2 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1573, 577), ground 61.5 m, wood 0.00, scale 1.03
+[info] Safari zebra    id 33 at (-1555, 578), ground 61.8 m, wood 0.04, scale 1.00
+[info] Safari zebra    id 34 at (-1569, 586), ground 59.5 m, wood 0.00, scale 1.01
+[info] Safari zebra    id 35 at (-1577, 582), ground 62.0 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1560, 577), ground 61.0 m, wood 0.01, scale 0.98
+[info] Safari zebra    id 37 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
+[info] Spawned 37 animals
+[info] AUDIOTEST Zebra far phase: nearest animal of the species 305 m (audible range 260 m)
+[info] AUDIOTEST PASS Zebra: silent while the photographer is beyond its audible range (90 s) 0 calls
+[info] Call: Zebra (animal 36) call 'zebra_bark_1' at 97 m, pitch -0.4 st, +0.1 dB, occlusion 0.00
+[info] Call: Zebra (animal 32) call 'zebra_bark_1' at 120 m, pitch -1.0 st, -0.1 dB, occlusion 0.00
+[info] AUDIOTEST PASS Zebra: calls when the photographer is within its range         2 call(s) in the first 150 s, clip zebra_bark_1, from 120 m
+[info] AUDIOTEST PASS Zebra: the call is heard (mix peak above 0.02 while it plays)  peak 0.109
+[info] AUDIOTEST PASS Zebra: the call came from within its audible range             120 m < 260 m
+[info] AUDIOTEST PASS hind, calf and hare never call (no recording)                  
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-896, 837), ground 1.7 m, wood 0.00, scale 1.00
+[info] Safari elephant id 28 at (-889, 834), ground 1.4 m, wood 0.00, scale 0.84
+[info] Safari elephant id 29 at (-898, 832), ground 2.7 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-379, 27), ground 26.2 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-367, 15), ground 24.2 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1573, 577), ground 61.5 m, wood 0.00, scale 1.03
+[info] Safari zebra    id 33 at (-1555, 578), ground 61.8 m, wood 0.04, scale 1.00
+[info] Safari zebra    id 34 at (-1569, 586), ground 59.5 m, wood 0.00, scale 1.01
+[info] Safari zebra    id 35 at (-1577, 582), ground 62.0 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1560, 577), ground 61.0 m, wood 0.01, scale 0.98
+[info] Safari zebra    id 37 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
+[info] Spawned 37 animals
+[info] Call: Elephant (animal 29) call 'elephant_call_5' at 44 m, pitch +0.7 st, +0.3 dB, occlusion 0.00
+[info] Call: Elephant (animal 28) call 'elephant_rumble_1' at 47 m, pitch +0.3 st, +2.3 dB, occlusion 0.00
+[info] Call: Elephant (animal 27) call 'elephant_call_5' at 47 m, pitch +0.0 st, +2.0 dB, occlusion 0.00
+[info] AUDIOTEST Elephant call at 47 m: mix peak 0.200 (clip elephant_call_5)
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-896, 837), ground 1.7 m, wood 0.00, scale 1.00
+[info] Safari elephant id 28 at (-889, 834), ground 1.4 m, wood 0.00, scale 0.84
+[info] Safari elephant id 29 at (-898, 832), ground 2.7 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-379, 27), ground 26.2 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-367, 15), ground 24.2 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1573, 577), ground 61.5 m, wood 0.00, scale 1.03
+[info] Safari zebra    id 33 at (-1555, 578), ground 61.8 m, wood 0.04, scale 1.00
+[info] Safari zebra    id 34 at (-1569, 586), ground 59.5 m, wood 0.00, scale 1.01
+[info] Safari zebra    id 35 at (-1577, 582), ground 62.0 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1560, 577), ground 61.0 m, wood 0.01, scale 0.98
+[info] Safari zebra    id 37 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
+[info] Spawned 37 animals
+[info] Call: Elephant (animal 28) call 'elephant_call_5' at 162 m, pitch -0.3 st, +0.4 dB, occlusion 0.09
+[info] AUDIOTEST Elephant call at 162 m: mix peak 0.109 (clip elephant_call_5)
+[info] AUDIOTEST PASS Elephant: a call from far away is quieter than one close up    close 0.200, far 0.109
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-896, 837), ground 1.7 m, wood 0.00, scale 1.00
+[info] Safari elephant id 28 at (-889, 834), ground 1.4 m, wood 0.00, scale 0.84
+[info] Safari elephant id 29 at (-898, 832), ground 2.7 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-379, 27), ground 26.2 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-367, 15), ground 24.2 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1573, 577), ground 61.5 m, wood 0.00, scale 1.03
+[info] Safari zebra    id 33 at (-1555, 578), ground 61.8 m, wood 0.04, scale 1.00
+[info] Safari zebra    id 34 at (-1569, 586), ground 59.5 m, wood 0.00, scale 1.01
+[info] Safari zebra    id 35 at (-1577, 582), ground 62.0 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1560, 577), ground 61.0 m, wood 0.01, scale 0.98
+[info] Safari zebra    id 37 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
+[info] Spawned 37 animals
+[info] Call: Lion (animal 30) call 'lion_roar_2' at 54 m, pitch +0.8 st, +0.8 dB, occlusion 0.00
+[info] Call: Lion (animal 31) call 'lion_roar_2' at 68 m, pitch -0.7 st, +1.4 dB, occlusion 0.00
+[info] AUDIOTEST Lion call at 68 m: mix peak 0.151 (clip lion_roar_2)
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-896, 837), ground 1.7 m, wood 0.00, scale 1.00
+[info] Safari elephant id 28 at (-889, 834), ground 1.4 m, wood 0.00, scale 0.84
+[info] Safari elephant id 29 at (-898, 832), ground 2.7 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-379, 27), ground 26.2 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-367, 15), ground 24.2 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1573, 577), ground 61.5 m, wood 0.00, scale 1.03
+[info] Safari zebra    id 33 at (-1555, 578), ground 61.8 m, wood 0.04, scale 1.00
+[info] Safari zebra    id 34 at (-1569, 586), ground 59.5 m, wood 0.00, scale 1.01
+[info] Safari zebra    id 35 at (-1577, 582), ground 62.0 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1560, 577), ground 61.0 m, wood 0.01, scale 0.98
+[info] Safari zebra    id 37 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
+[info] Spawned 37 animals
+[info] Call: Lion (animal 31) call 'lion_roar_1' at 208 m, pitch -0.2 st, +1.7 dB, occlusion 0.81
+[info] AUDIOTEST Lion call at 208 m: mix peak 0.117 (clip lion_roar_1)
+[info] AUDIOTEST PASS Lion: a call from far away is quieter than one close up        close 0.151, far 0.117
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-896, 837), ground 1.7 m, wood 0.00, scale 1.00
+[info] Safari elephant id 28 at (-889, 834), ground 1.4 m, wood 0.00, scale 0.84
+[info] Safari elephant id 29 at (-898, 832), ground 2.7 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-379, 27), ground 26.2 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-367, 15), ground 24.2 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1573, 577), ground 61.5 m, wood 0.00, scale 1.03
+[info] Safari zebra    id 33 at (-1555, 578), ground 61.8 m, wood 0.04, scale 1.00
+[info] Safari zebra    id 34 at (-1569, 586), ground 59.5 m, wood 0.00, scale 1.01
+[info] Safari zebra    id 35 at (-1577, 582), ground 62.0 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1560, 577), ground 61.0 m, wood 0.01, scale 0.98
+[info] Safari zebra    id 37 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
+[info] Spawned 37 animals
+[info] Call: Elephant (animal 28) call 'elephant_rumble_1' at 41 m, pitch -0.9 st, +1.9 dB, occlusion 0.00
+[info] Sound muted
+[info] AUDIOTEST PASS K mutes (Action::ToggleMute): the game reports muted           
+[info] AUDIOTEST PASS the mix itself is still running under the mute                 mix before the mute stage peaked at 0.1351
+[info] Call: Elephant (animal 29) call 'elephant_rumble_2' at 33 m, pitch +0.6 st, +0.2 dB, occlusion 0.00 (muted)
+[info] Call: Elephant (animal 27) call 'elephant_rumble_2' at 35 m, pitch +0.4 st, +1.2 dB, occlusion 0.00 (muted)
+[info] AUDIOTEST PASS muted: nothing at all leaves the mixer (3 s of sprinting footsteps, wind and a nearby elephant) output peak 0.000000, mix before mute 0.3452
+[info] AUDIOTEST PASS muted: the wildlife went on calling underneath (the world is not paused by the mute) 
+[info] Quality 2: render scale 1.00 (1280x720 internal in a 1280x720 window), 4 shadow cascades
+[info] AUDIOTEST PASS the mute is still on in the pause screen                       
+[info] Sound unmuted
+[info] AUDIOTEST PASS K again unmutes: sound comes back                              output peak 0.2509
+[info] AUDIOTEST summary: 42 passed, 0 failed
+[info] AUDIOTEST VERDICT: PASS

@@ -1,0 +1,9 @@
+"Round","Preset","Build","Internal","Fps","FrameMeanMs","FrameP50","FrameP95","CpuP50","GpuP50","Shadow","Opaque"
+"1","extralow","daylight build (before safari)","960x528","38.7","25.82","23.6","36.19","9.49","19.78","2.49","9.74"
+"1","extralow","safari build (final)","no result",,,,,,,,
+"1","low","daylight build (before safari)","no result",,,,,,,,
+"1","low","safari build (final)","no result",,,,,,,,
+"2","extralow","daylight build (before safari)","no result",,,,,,,,
+"2","extralow","safari build (final)","no result",,,,,,,,
+"2","low","daylight build (before safari)","no result",,,,,,,,
+"2","low","safari build (final)","no result",,,,,,,,

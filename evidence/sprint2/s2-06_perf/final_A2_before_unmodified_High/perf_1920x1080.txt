@@ -1,0 +1,7 @@
+Resolution 1920x1080, quality High, Golden evening, walking path toward the loch, 57 frames
+frame ms mean 98.84 (10.1 fps) p50 100.00 p95 100.00 p99 100.00
+cpu ms p50 156.14 p95 386.81
+gpu ms (timer query) p50 246.83 p95 328.39
+last-frame passes ms: shadow 151.30 reflection 11.40 prepass 44.54 ssao 8.91 opaque 110.69 water 2.22 post 13.20
+last-frame: draws 354 instances 84347 trees 39971 grass patches 316 triangles 21.80M animals 22
+texture MB 698, VRAM estimate MB 851

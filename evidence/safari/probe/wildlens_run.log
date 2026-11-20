@@ -1,0 +1,114 @@
+[info] Data root: .
+[info] OpenGL: 4.5.0 - Build 30.0.101.3111 | Intel(R) UHD Graphics | Intel
+[info] Asset manifest: 37 entries
+[info] Scattered 60447 instances across 18 groups; 0 outside the 2000 x 2000 m reserve
+[info] RedDeerStag: head=5 neck=4 yawOff=-0.00 ground=0.008 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.82 groundSpeed=0.92
+[info]    clip Trot     dur=0.68 groundSpeed=2.29
+[info]    clip Run      dur=0.42 groundSpeed=6.79
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.53
+[info] RedDeerHind: head=5 neck=4 yawOff=-0.00 ground=0.002 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.77 groundSpeed=0.86
+[info]    clip Trot     dur=0.63 groundSpeed=2.11
+[info]    clip Run      dur=0.38 groundSpeed=4.21
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.09
+[info] RedDeerCalf: head=5 neck=4 yawOff=-0.00 ground=0.001 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.72 groundSpeed=0.64
+[info]    clip Trot     dur=0.57 groundSpeed=1.63
+[info]    clip Run      dur=0.35 groundSpeed=2.48
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.12
+[info] Fox: head=4 neck=3 yawOff=-0.00 ground=0.001 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.62 groundSpeed=0.56
+[info]    clip Trot     dur=0.37 groundSpeed=2.79
+[info]    clip Run      dur=0.23 groundSpeed=5.24
+[info]    clip Eat      dur=3.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.19
+[info] MountainHare: head=4 neck=3 yawOff=-0.00 ground=0.001 feet=2 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.62 groundSpeed=0.40
+[info]    clip Run      dur=0.20 groundSpeed=0.00
+[info]    clip Eat      dur=3.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.26
+[info] Heron: head=10 neck=9 yawOff=0.00 ground=-0.002 feet=2 speeds:
+[info]    clip Idle     dur=5.02 groundSpeed=0.00
+[info]    clip Walk     dur=1.42 groundSpeed=0.19
+[info]    clip Strike   dur=2.52 groundSpeed=0.00
+[info]    clip Fly      dur=0.82 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.52
+[info] Mallard: head=9 neck=8 yawOff=0.00 ground=0.001 feet=2 speeds:
+[info]    clip Float    dur=2.02 groundSpeed=0.06
+[info]    clip Swim     dur=0.62 groundSpeed=0.49
+[info]    clip Dabble   dur=3.02 groundSpeed=0.07
+[info]    clip Fly      dur=0.27 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.18
+[info] Ptarmigan: head=8 neck=7 yawOff=-0.00 ground=0.000 feet=2 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.52 groundSpeed=0.21
+[info]    clip Run      dur=0.27 groundSpeed=0.72
+[info]    clip Peck     dur=2.02 groundSpeed=0.00
+[info]    clip Fly      dur=1.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.18
+[info] Elephant: head=4 neck=3 yawOff=-0.00 ground=-0.000 feet=4 speeds:
+[info]    clip Idle     dur=6.00 groundSpeed=0.01
+[info]    clip Walk     dur=1.60 groundSpeed=1.07
+[info]    clip Trot     dur=1.07 groundSpeed=1.97
+[info]    clip Run      dur=0.77 groundSpeed=3.34
+[info]    clip Eat      dur=6.00 groundSpeed=0.00
+[info] Lion: head=4 neck=3 yawOff=-0.00 ground=-0.000 feet=4 speeds:
+[info]    clip Idle     dur=5.00 groundSpeed=0.00
+[info]    clip Walk     dur=0.97 groundSpeed=0.84
+[info]    clip Trot     dur=0.57 groundSpeed=2.15
+[info]    clip Run      dur=0.43 groundSpeed=7.35
+[info]    clip Eat      dur=4.00 groundSpeed=0.00
+[info] Zebra: head=5 neck=4 yawOff=-0.00 ground=-0.000 feet=4 speeds:
+[info]    clip Idle     dur=4.00 groundSpeed=0.00
+[info]    clip Walk     dur=0.83 groundSpeed=1.24
+[info]    clip Trot     dur=0.53 groundSpeed=2.81
+[info]    clip Run      dur=0.43 groundSpeed=8.13
+[info]    clip Eat      dur=3.60 groundSpeed=0.00
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-883, 643), ground 16.5 m, wood 0.02, scale 1.00
+[info] Safari elephant id 28 at (-865, 649), ground 14.2 m, wood 1.00, scale 0.84
+[info] Safari elephant id 29 at (-880, 642), ground 15.9 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-384, -296), ground 74.6 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-368, -301), ground 76.0 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1609, 910), ground 14.9 m, wood 0.10, scale 1.03
+[info] Safari zebra    id 33 at (-1608, 915), ground 15.2 m, wood 0.00, scale 1.00
+[info] Safari zebra    id 34 at (-1606, 905), ground 14.8 m, wood 0.13, scale 1.01
+[info] Safari zebra    id 35 at (-1599, 910), ground 15.6 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1613, 933), ground 16.9 m, wood 1.00, scale 0.98
+[info] Safari zebra    id 37 at (-1606, 915), ground 15.3 m, wood 0.15, scale 0.64
+[info] Spawned 37 animals
+[info] Audio: 33 wildlife clips loaded (8.8 MB as float), 0 unreadable
+[info] Audio: silent offline mixer (no playback device requested)
+[info] Audio: 33 wildlife clips loaded (no playback device: scripted run)
+[info] Startup: 5.54 s, VRAM estimate 654 MB
+[info] PROBE z= 560 x=-1100..-640 step 20 | TTTTTTTTTTTTTTTTTTTTTTTT
+[info] PROBE z= 580 x=-1100..-640 step 20 | TTTTTTTT:TTTTTTTTTTTTTTT
+[info] PROBE z= 600 x=-1100..-640 step 20 | TTTTTTTTTTTTTTTTTTTTTTTT
+[info] PROBE z= 620 x=-1100..-640 step 20 | TTTTTTTTTTTTTTTTTTTTTT::
+[info] PROBE z= 640 x=-1100..-640 step 20 | TTTTTTTTTTT:TTTTTTTT:::T
+[info] PROBE z= 660 x=-1100..-640 step 20 | TTTTT:TTTTTTTTTTT::..TTT
+[info] PROBE z= 680 x=-1100..-640 step 20 | :TTTTTTTTTTTTTTT..,~~~~~
+[info] PROBE z= 700 x=-1100..-640 step 20 | ::TTTTTTTTTTTTTTT,~~~~~~
+[info] PROBE z= 720 x=-1100..-640 step 20 | :::TTTTTTTTTTTTTTT~~~~~~
+[info] PROBE z= 740 x=-1100..-640 step 20 | :::TTTTT::TTTTT:.,~~~~~~
+[info] PROBE z= 760 x=-1100..-640 step 20 | ::::TTT::::::.TTT~~~~~~~
+[info] PROBE z= 780 x=-1100..-640 step 20 | ::::TTT:TT::T~~~~~~~~~~~
+[info] PROBE z= 800 x=-1100..-640 step 20 | :::TTTTTTT:.~~~~~~~~~~~~
+[info] PROBE z= 820 x=-1100..-640 step 20 | :::T::TT:::,~~~~~~~~~~~~
+[info] PROBE z= 840 x=-1100..-640 step 20 | ::TTT:TTTT.,~~~~~~~~~~~~
+[info] PROBE z= 860 x=-1100..-640 step 20 | :TTTTTTTTTTT,,~~~~~~~~~~
+[info] PROBE z= 880 x=-1100..-640 step 20 | TTTTTTTTTTTTT,,~~~~~~~~~
+[info] PROBE z= 900 x=-1100..-640 step 20 | TTTTTTTTTTTT.,,~~~~~~~~~
+[info] PROBE z= 920 x=-1100..-640 step 20 | ::TTTTTTTTT:,,~~~~~~~~~~
+[info] PROBE z= 940 x=-1100..-640 step 20 | ::TTTTTTTTT.,~~~~~~~~~~~
+[info] PROBE z= 960 x=-1100..-640 step 20 | :TTTTTTTTT:T~~~~~~~~~~~~
+[info] PROBE legend: ~ water  T trees  ^ steep  , shore (<1.2 m)  . low (<3 m)  : higher ground

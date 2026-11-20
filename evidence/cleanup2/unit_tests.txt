@@ -1,0 +1,38 @@
+﻿BEHAVIOUR RedDeerHind  walk   alert@ 50.5m withdraw@ 46.1m flee@ 44.5m flight= 67.9m peakSpeed= 8.0 m/s recovered after  14.0 s  modes=WDFRC
+BEHAVIOUR RedDeerHind  crouch alert@ 26.2m withdraw@ 24.1m flee@ 25.4m flight= 67.9m peakSpeed= 8.0 m/s recovered after  14.0 s  modes=WDFRC
+BEHAVIOUR RedDeerHind  sprint alert@ 66.6m withdraw@ 55.4m flee@ 47.7m flight= 67.9m peakSpeed= 8.0 m/s recovered after  14.0 s  modes=WDFRC
+BEHAVIOUR RedDeerStag  walk   alert@ 46.6m withdraw@ 42.2m flee@ 40.7m flight= 67.9m peakSpeed= 8.0 m/s recovered after  14.0 s  modes=WDFRC
+BEHAVIOUR RedDeerStag  crouch alert@ 24.2m withdraw@ 22.1m flee@ 23.2m flight= 67.9m peakSpeed= 8.0 m/s recovered after  14.0 s  modes=WDFRC
+BEHAVIOUR RedDeerStag  sprint alert@ 61.0m withdraw@ 49.9m flee@ 42.9m flight= 67.9m peakSpeed= 8.0 m/s recovered after  14.0 s  modes=WDFRC
+BEHAVIOUR RedDeerCalf  walk   alert@ 34.9m withdraw@ 30.5m flee@ 29.3m flight= 67.9m peakSpeed= 8.0 m/s recovered after  14.0 s  modes=WDFRC
+BEHAVIOUR RedDeerCalf  crouch alert@ 18.8m withdraw@ 16.6m flee@ 17.1m flight= 67.9m peakSpeed= 8.0 m/s recovered after  14.0 s  modes=WDFRC
+BEHAVIOUR RedDeerCalf  sprint alert@ 45.0m withdraw@ 33.9m flee@ 29.0m flight= 67.9m peakSpeed= 8.0 m/s recovered after  14.0 s  modes=WDFRC
+BEHAVIOUR MountainHare walk   alert@ 12.3m withdraw@ -1.0m flee@  8.3m flight= 60.3m peakSpeed= 9.0 m/s recovered after  17.9 s  modes=WFRC
+BEHAVIOUR MountainHare crouch alert@  7.5m withdraw@ -1.0m flee@  6.2m flight= 60.3m peakSpeed= 9.0 m/s recovered after  17.9 s  modes=WFRC
+BEHAVIOUR MountainHare sprint alert@ 14.4m withdraw@ -1.0m flee@  7.6m flight= 60.3m peakSpeed= 9.0 m/s recovered after  17.9 s  modes=WFRC
+BEHAVIOUR Fox          walk   alert@ 25.9m withdraw@ 19.7m flee@ 20.0m flight= 70.4m peakSpeed= 8.0 m/s recovered after  11.0 s  modes=WDFRC
+BEHAVIOUR Fox          crouch alert@ 14.1m withdraw@ -1.0m flee@ 11.5m flight= 68.6m peakSpeed= 8.0 m/s recovered after  11.0 s  modes=WFRC
+BEHAVIOUR Fox          sprint alert@ 32.8m withdraw@ -1.0m flee@ 17.4m flight= 68.6m peakSpeed= 8.0 m/s recovered after  11.0 s  modes=WFRC
+BEHAVIOUR Heron        walk   alert@ 26.1m withdraw@ 20.8m flee@ 18.8m flight=110.3m peakSpeed= 9.0 m/s recovered after  18.9 s  modes=WDFRC
+BEHAVIOUR Heron        crouch alert@ 15.2m withdraw@ -1.0m flee@ 12.7m flight=110.1m peakSpeed= 9.0 m/s recovered after  19.0 s  modes=WFRC
+BEHAVIOUR Heron        sprint alert@ 33.0m withdraw@ 19.6m flee@ 18.6m flight=110.3m peakSpeed= 9.0 m/s recovered after  18.9 s  modes=WDFRC
+BEHAVIOUR Mallard      walk   alert@ 23.6m withdraw@ 19.2m flee@ 17.3m flight=120.2m peakSpeed= 9.0 m/s recovered after  21.0 s  modes=WDFRC
+BEHAVIOUR Mallard      crouch alert@ 13.8m withdraw@ 11.6m flee@ 11.6m flight=120.3m peakSpeed= 9.0 m/s recovered after  21.0 s  modes=WDFRC
+BEHAVIOUR Mallard      sprint alert@ 29.6m withdraw@ 18.5m flee@ 16.6m flight=120.2m peakSpeed= 9.0 m/s recovered after  21.0 s  modes=WDFRC
+BEHAVIOUR Ptarmigan    walk   alert@  7.6m withdraw@  5.8m flee@  4.9m flight= 70.2m peakSpeed= 9.0 m/s recovered after  17.5 s  modes=WDFRC
+BEHAVIOUR Ptarmigan    crouch alert@  5.0m withdraw@  4.2m flee@  3.9m flight= 70.2m peakSpeed= 9.0 m/s recovered after  17.5 s  modes=WDFRC
+BEHAVIOUR Ptarmigan    sprint alert@  8.2m withdraw@  3.8m flee@  3.4m flight= 70.2m peakSpeed= 9.0 m/s recovered after  17.5 s  modes=WDFRC
+FLOCK coupled: 6/6 flushed, first at 29.5 s, spread 0.03 s;  uncoupled: 3/6 flushed, first at 29.5 s, spread -1.00 s
+DETECTION RedDeerStag  walk: alert  46.6 m (was  74.0,  37 % closer)  flee  40.7 m (was  66.9,  39 % closer)  crouch alert  24.2 m  run alert  61.0 m
+DETECTION RedDeerHind  walk: alert  50.5 m (was  80.7,  37 % closer)  flee  44.5 m (was  73.4,  39 % closer)  crouch alert  26.2 m  run alert  66.6 m
+DETECTION RedDeerCalf  walk: alert  34.9 m (was  53.8,  35 % closer)  flee  29.3 m (was  47.7,  39 % closer)  crouch alert  18.8 m  run alert  45.0 m
+DETECTION Fox          walk: alert  25.9 m (was  38.0,  32 % closer)  flee  20.0 m (was  33.1,  40 % closer)  crouch alert  14.1 m  run alert  32.8 m
+DETECTION MountainHare walk: alert  12.3 m (was  17.6,  30 % closer)  flee   8.3 m (was  12.8,  35 % closer)  crouch alert   7.5 m  run alert  14.4 m
+DETECTION Heron        walk: alert  26.1 m (was  40.7,  36 % closer)  flee  18.8 m (was  31.8,  41 % closer)  crouch alert  15.2 m  run alert  33.0 m
+DETECTION Mallard      walk: alert  23.6 m (was  34.3,  31 % closer)  flee  17.3 m (was  27.0,  36 % closer)  crouch alert  13.8 m  run alert  29.6 m
+DETECTION Ptarmigan    walk: alert   7.6 m (was  10.6,  29 % closer)  flee   4.9 m (was   7.2,  33 % closer)  crouch alert   5.0 m  run alert   8.2 m
+DETECTION Elephant     walk: alert  25.3 m  withdraw  18.2 m  flee  17.8 m  modes=WDFRC
+DETECTION Zebra        walk: alert  40.1 m  withdraw  35.6 m  flee  34.4 m  modes=WDFRC
+MIXER stag_roar_1 level at 12 m 0.1045, 80 m 0.0154, 200 m 0.0059, 400 m (beyond its 330 m range) 0.000000
+MIXER stag_roar_1 plays for 1.80 s at 0 st and 0.90 s at +12 st
+7748 checks, 0 failures

@@ -1,0 +1,149 @@
+﻿-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: D:/wl_toolchain/w64devkit/bin/gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: D:/wl_toolchain/w64devkit/bin/g++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Including Win32 support
+-- Looking for dinput.h
+-- Looking for dinput.h - found
+-- Looking for xinput.h
+-- Looking for xinput.h - found
+-- Configuring done (13.5s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/wl_build/sprint3
+[1/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/allocator.cpp for CXX dependencies
+[2/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/quantization.cpp for CXX dependencies
+[3/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/indexgenerator.cpp for CXX dependencies
+[4/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/indexcodec.cpp for CXX dependencies
+[5/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/indexanalyzer.cpp for CXX dependencies
+[6/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/rasterizer.cpp for CXX dependencies
+[7/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/spatialorder.cpp for CXX dependencies
+[8/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/stripifier.cpp for CXX dependencies
+[9/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/vcacheoptimizer.cpp for CXX dependencies
+[10/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/vertexcodec.cpp for CXX dependencies
+[11/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/vfetchoptimizer.cpp for CXX dependencies
+[12/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/overdrawoptimizer.cpp for CXX dependencies
+[13/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/partition.cpp for CXX dependencies
+[14/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/simplifier.cpp for CXX dependencies
+[15/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/clusterizer.cpp for CXX dependencies
+[16/101] Scanning D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/third_party/meshoptimizer/src/vertexfilter.cpp for CXX dependencies
+[17/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/vulkan.c.obj
+[18/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/platform.c.obj
+[19/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/context.c.obj
+[20/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/init.c.obj
+[21/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/egl_context.c.obj
+[22/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/monitor.c.obj
+[23/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/window.c.obj
+[24/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/input.c.obj
+[25/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/null_init.c.obj
+[26/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/null_joystick.c.obj
+[27/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/null_monitor.c.obj
+[28/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/win32_module.c.obj
+[29/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/osmesa_context.c.obj
+[30/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/win32_time.c.obj
+[31/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/null_window.c.obj
+[32/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/win32_thread.c.obj
+[33/101] Generating CXX dyndep file third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/CXX.dd
+[34/101] Building C object CMakeFiles/glad.dir/third_party/glad/src/gl.c.obj
+[35/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/win32_monitor.c.obj
+[36/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/win32_init.c.obj
+[37/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/win32_joystick.c.obj
+[38/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/wgl_context.c.obj
+[39/101] Building C object third_party/glfw/src/CMakeFiles/glfw.dir/win32_window.c.obj
+[40/101] Building CXX object CMakeFiles/imgui.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.obj
+[41/101] Building CXX object CMakeFiles/wl_logic.dir/src/photo/optics.cpp.obj
+[42/101] Building CXX object CMakeFiles/imgui.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.obj
+[43/101] Building CXX object CMakeFiles/wl_logic.dir/src/photo/evaluate.cpp.obj
+[44/101] Building CXX object CMakeFiles/wl_logic.dir/src/wildlife/perception.cpp.obj
+[45/101] Building CXX object CMakeFiles/wl_logic.dir/src/wildlife/behaviour.cpp.obj
+[46/101] Building CXX object CMakeFiles/wl_logic.dir/src/world/reserve.cpp.obj
+[47/101] Building CXX object CMakeFiles/wl_logic.dir/src/world/rng_scatter.cpp.obj
+[48/101] Building CXX object CMakeFiles/wl_logic.dir/src/world/mapview.cpp.obj
+[49/101] Building CXX object CMakeFiles/wl_logic.dir/src/world/pathfind.cpp.obj
+[50/101] Building CXX object CMakeFiles/imgui.dir/third_party/imgui/imgui_tables.cpp.obj
+[51/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/allocator.cpp.obj
+[52/101] Linking C static library third_party\glfw\src\libglfw3.a
+[53/101] Building CXX object CMakeFiles/wl_logic.dir/src/photo/png_meta.cpp.obj
+[54/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/indexanalyzer.cpp.obj
+[55/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/indexcodec.cpp.obj
+[56/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/indexgenerator.cpp.obj
+[57/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/overdrawoptimizer.cpp.obj
+[58/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/quantization.cpp.obj
+[59/101] Building CXX object CMakeFiles/wl_logic.dir/src/assets/manifest.cpp.obj
+[60/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/rasterizer.cpp.obj
+[61/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/spatialorder.cpp.obj
+[62/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/clusterizer.cpp.obj
+[63/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/stripifier.cpp.obj
+[64/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/partition.cpp.obj
+[65/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/vfetchoptimizer.cpp.obj
+[66/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/vcacheoptimizer.cpp.obj
+[67/101] Linking C static library libglad.a
+[68/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/vertexfilter.cpp.obj
+[69/101] Linking CXX static library libwl_logic.a
+[70/101] Building CXX object CMakeFiles/imgui.dir/third_party/imgui/imgui_draw.cpp.obj
+[71/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/simplifier.cpp.obj
+[72/101] Building CXX object third_party/meshoptimizer/CMakeFiles/meshoptimizer.dir/src/vertexcodec.cpp.obj
+[73/101] Building CXX object CMakeFiles/imgui.dir/third_party/imgui/imgui_widgets.cpp.obj
+[74/101] Building CXX object CMakeFiles/wildlens.dir/src/core/platform.cpp.obj
+[75/101] Building CXX object CMakeFiles/wl_tests.dir/tests/tests.cpp.obj
+[76/101] Building CXX object CMakeFiles/wildlens.dir/src/core/gl.cpp.obj
+[77/101] Building CXX object CMakeFiles/wildlens.dir/src/assets/assets.cpp.obj
+[78/101] Building CXX object CMakeFiles/wildlens.dir/src/world/world.cpp.obj
+[79/101] Building CXX object CMakeFiles/wildlens.dir/src/world/terrain_gen.cpp.obj
+[80/101] Building CXX object CMakeFiles/imgui.dir/third_party/imgui/imgui.cpp.obj
+[81/101] Linking CXX static library libimgui.a
+[82/101] Building CXX object CMakeFiles/wildlens.dir/src/render/renderer.cpp.obj
+[83/101] Building CXX object CMakeFiles/wildlens.dir/src/render/sky.cpp.obj
+[84/101] Building CXX object CMakeFiles/wildlens.dir/src/render/post.cpp.obj
+[85/101] Building CXX object CMakeFiles/wildlens.dir/src/render/vegetation.cpp.obj
+[86/101] Building CXX object CMakeFiles/wildlens.dir/src/render/terrain_render.cpp.obj
+[87/101] Building CXX object CMakeFiles/wildlens.dir/src/photo/camera_rig.cpp.obj
+[88/101] Building CXX object CMakeFiles/wildlens.dir/src/wildlife/animation.cpp.obj
+[89/101] Building CXX object CMakeFiles/wildlens.dir/src/main.cpp.obj
+D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/src/main.cpp:27:9: warning: 'WIN32_LEAN_AND_MEAN' redefined
+   27 | #define WIN32_LEAN_AND_MEAN
+      |         ^~~~~~~~~~~~~~~~~~~
+<command-line>: note: this is the location of the previous definition
+[90/101] Building CXX object CMakeFiles/wildlens.dir/src/wildlife/wildlife.cpp.obj
+[91/101] Linking CXX static library third_party\meshoptimizer\libmeshoptimizer.a
+[92/101] Linking CXX executable wl_tests.exe
+[93/101] Building CXX object CMakeFiles/wildlens.dir/src/game/nav_ui.cpp.obj
+[94/101] Building CXX object CMakeFiles/wildlens.dir/src/game/hud.cpp.obj
+[95/101] Building CXX object CMakeFiles/wildlens.dir/src/photo/capture.cpp.obj
+[96/101] Building CXX object CMakeFiles/wildlens.dir/src/game/game.cpp.obj
+[97/101] Building CXX object CMakeFiles/wildlens.dir/src/photo/stb_write_decl.cpp.obj
+[98/101] Building CXX object CMakeFiles/wildlens.dir/src/audio/audio.cpp.obj
+[99/101] Linking CXX executable wildlens.exe
+FAILED: [code=1] wildlens.exe 
+C:\WINDOWS\system32\cmd.exe /C "cd . && D:\wl_toolchain\w64devkit\bin\g++.exe -O3 -DNDEBUG -static CMakeFiles/wildlens.dir/src/main.cpp.obj CMakeFiles/wildlens.dir/src/core/gl.cpp.obj CMakeFiles/wildlens.dir/src/core/platform.cpp.obj CMakeFiles/wildlens.dir/src/assets/assets.cpp.obj CMakeFiles/wildlens.dir/src/world/terrain_gen.cpp.obj CMakeFiles/wildlens.dir/src/world/world.cpp.obj CMakeFiles/wildlens.dir/src/render/renderer.cpp.obj CMakeFiles/wildlens.dir/src/render/sky.cpp.obj CMakeFiles/wildlens.dir/src/render/terrain_render.cpp.obj CMakeFiles/wildlens.dir/src/render/vegetation.cpp.obj CMakeFiles/wildlens.dir/src/render/post.cpp.obj CMakeFiles/wildlens.dir/src/photo/stb_write_decl.cpp.obj CMakeFiles/wildlens.dir/src/wildlife/animation.cpp.obj CMakeFiles/wildlens.dir/src/wildlife/wildlife.cpp.obj CMakeFiles/wildlens.dir/src/photo/camera_rig.cpp.obj CMakeFiles/wildlens.dir/src/photo/capture.cpp.obj CMakeFiles/wildlens.dir/src/game/game.cpp.obj CMakeFiles/wildlens.dir/src/game/hud.cpp.obj CMakeFiles/wildlens.dir/src/game/nav_ui.cpp.obj CMakeFiles/wildlens.dir/src/audio/audio.cpp.obj -o wildlens.exe -Wl,--out-implib,libwildlens.dll.a -Wl,--major-image-version,0,--minor-image-version,0  libwl_logic.a  libglad.a  third_party/glfw/src/libglfw3.a  libimgui.a  third_party/glfw/src/libglfw3.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -lwinmm -ldbghelp && cd ."
+D:/wl_toolchain/w64devkit/bin/ld.exe: CMakeFiles/wildlens.dir/src/photo/capture.cpp.obj:capture.cpp:(.text+0x195): undefined reference to `stbi_write_png_to_mem(unsigned char const*, int, int, int, int, int*)'
+collect2.exe: error: ld returned 1 exit status
+[100/101] Building CXX object CMakeFiles/wl_cook.dir/tools/cook/cook_main.cpp.obj
+D:/WILDLENS_OPTIMAL_CLAUDE_SPEC/tools/cook/cook_main.cpp:6:9: warning: '_CRT_SECURE_NO_WARNINGS' redefined
+    6 | #define _CRT_SECURE_NO_WARNINGS
+      |         ^~~~~~~~~~~~~~~~~~~~~~~
+<command-line>: note: this is the location of the previous definition
+ninja: build stopped: subcommand failed.
+powershell : build failed
+At line:2 char:6
++ $b = powershell -NoProfile -ExecutionPolicy Bypass -File tools\build_ ...
++      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (build failed:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+At D:\WILDLENS_OPTIMAL_CLAUDE_SPEC\tools\build_mingw.ps1:30 char:28
++ if ($LASTEXITCODE -ne 0) { throw "build failed" }
++                            ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (build failed:String) [], RuntimeException
+    + FullyQualifiedErrorId : build failed
+ 

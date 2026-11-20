@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "meshoptimizer.dir\\Release\\clusterizer.obj",
+            "outputs": [
+                "meshoptimizer.dir\\Release\\"
+            ],
+            "requires": []
+        }
+    ]
+}

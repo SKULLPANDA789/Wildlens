@@ -1,0 +1,18 @@
+SPECIES Elephant starts 150 m away over walkable ground
+SPECIES Elephant     walk   alert@  28.7m withdraw@  -1.0m flee@  22.0m flight= 45.0m peakSpeed= 5.2 m/s recovered=  13.5s animationFootSpeedRatio=[1.00..1.00] modes=WFR
+SPECIES Elephant starts 150 m away over walkable ground
+SPECIES Elephant     crouch alert@  15.3m withdraw@  11.9m flee@  11.7m flight= 45.2m peakSpeed= 5.2 m/s recovered=  18.5s animationFootSpeedRatio=[1.00..1.00] modes=WDFRW
+SPECIES Elephant starts 150 m away over walkable ground
+SPECIES Elephant     sprint alert@  42.9m withdraw@  -1.0m flee@  23.2m flight= 45.2m peakSpeed= 5.2 m/s recovered=  18.9s animationFootSpeedRatio=[1.00..1.00] modes=WFRW
+SPECIES Lion starts 150 m away over walkable ground
+SPECIES Lion         walk   alert@  28.1m withdraw@  19.3m flee@  17.8m flight= 70.0m peakSpeed=10.0 m/s recovered=   9.1s animationFootSpeedRatio=[1.00..1.00] modes=WDFR
+SPECIES Lion starts 150 m away over walkable ground
+SPECIES Lion         crouch alert@  14.9m withdraw@  11.9m flee@  11.9m flight= 70.3m peakSpeed=10.0 m/s recovered=   9.1s animationFootSpeedRatio=[1.00..1.00] modes=WDFR
+SPECIES Lion starts 150 m away over walkable ground
+SPECIES Lion         sprint alert@  36.1m withdraw@  -1.0m flee@  17.2m flight= 70.3m peakSpeed=10.0 m/s recovered=  14.4s animationFootSpeedRatio=[1.00..1.00] modes=WFRW
+SPECIES Zebra starts 150 m away over walkable ground
+SPECIES Zebra        walk   alert@  54.1m withdraw@  47.7m flee@  42.4m flight=110.3m peakSpeed=11.0 m/s recovered=  13.2s animationFootSpeedRatio=[1.00..1.00] modes=WDFR
+SPECIES Zebra starts 150 m away over walkable ground
+SPECIES Zebra        crouch alert@  26.9m withdraw@  24.6m flee@  16.4m flight=110.2m peakSpeed=11.0 m/s recovered=  13.5s animationFootSpeedRatio=[1.00..1.00] modes=WDWDWDWDWDWDWDWDWDWDWDWDWDWDWDWDWDWDWDWDWDWDWCWFR
+SPECIES Zebra starts 150 m away over walkable ground
+SPECIES Zebra        sprint alert@  56.1m withdraw@  39.6m flee@  36.4m flight=110.2m peakSpeed=11.0 m/s recovered=  13.4s animationFootSpeedRatio=[1.00..1.00] modes=WDFR

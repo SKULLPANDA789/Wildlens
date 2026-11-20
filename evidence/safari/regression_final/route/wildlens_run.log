@@ -1,0 +1,114 @@
+[info] Data root: .
+[info] OpenGL: 4.5.0 - Build 30.0.101.3111 | Intel(R) UHD Graphics | Intel
+[info] Asset manifest: 37 entries
+[info] Scattered 60447 instances across 18 groups; 0 outside the 2000 x 2000 m reserve
+[info] RedDeerStag: head=5 neck=4 yawOff=-0.00 ground=0.008 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.82 groundSpeed=0.92
+[info]    clip Trot     dur=0.68 groundSpeed=2.29
+[info]    clip Run      dur=0.42 groundSpeed=6.79
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.53
+[info] RedDeerHind: head=5 neck=4 yawOff=-0.00 ground=0.002 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.77 groundSpeed=0.86
+[info]    clip Trot     dur=0.63 groundSpeed=2.11
+[info]    clip Run      dur=0.38 groundSpeed=4.21
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.09
+[info] RedDeerCalf: head=5 neck=4 yawOff=-0.00 ground=0.001 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.72 groundSpeed=0.64
+[info]    clip Trot     dur=0.57 groundSpeed=1.63
+[info]    clip Run      dur=0.35 groundSpeed=2.48
+[info]    clip Eat      dur=3.52 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.12
+[info] Fox: head=4 neck=3 yawOff=-0.00 ground=0.001 feet=4 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.62 groundSpeed=0.56
+[info]    clip Trot     dur=0.37 groundSpeed=2.79
+[info]    clip Run      dur=0.23 groundSpeed=5.24
+[info]    clip Eat      dur=3.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.19
+[info] MountainHare: head=4 neck=3 yawOff=-0.00 ground=0.001 feet=2 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.62 groundSpeed=0.40
+[info]    clip Run      dur=0.20 groundSpeed=0.00
+[info]    clip Eat      dur=3.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.26
+[info] Heron: head=10 neck=9 yawOff=0.00 ground=-0.002 feet=2 speeds:
+[info]    clip Idle     dur=5.02 groundSpeed=0.00
+[info]    clip Walk     dur=1.42 groundSpeed=0.19
+[info]    clip Strike   dur=2.52 groundSpeed=0.00
+[info]    clip Fly      dur=0.82 groundSpeed=0.00
+[info]    clip Death    dur=1.22 groundSpeed=0.52
+[info] Mallard: head=9 neck=8 yawOff=0.00 ground=0.001 feet=2 speeds:
+[info]    clip Float    dur=2.02 groundSpeed=0.06
+[info]    clip Swim     dur=0.62 groundSpeed=0.49
+[info]    clip Dabble   dur=3.02 groundSpeed=0.07
+[info]    clip Fly      dur=0.27 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.18
+[info] Ptarmigan: head=8 neck=7 yawOff=-0.00 ground=0.000 feet=2 speeds:
+[info]    clip Idle     dur=4.02 groundSpeed=0.00
+[info]    clip Walk     dur=0.52 groundSpeed=0.21
+[info]    clip Run      dur=0.27 groundSpeed=0.72
+[info]    clip Peck     dur=2.02 groundSpeed=0.00
+[info]    clip Fly      dur=1.02 groundSpeed=0.00
+[info]    clip Death    dur=1.02 groundSpeed=0.18
+[info] Elephant: head=4 neck=3 yawOff=-0.00 ground=-0.000 feet=4 speeds:
+[info]    clip Idle     dur=6.00 groundSpeed=0.01
+[info]    clip Walk     dur=1.60 groundSpeed=1.07
+[info]    clip Trot     dur=1.07 groundSpeed=1.97
+[info]    clip Run      dur=0.77 groundSpeed=3.34
+[info]    clip Eat      dur=6.00 groundSpeed=0.00
+[info] Lion: head=4 neck=3 yawOff=-0.00 ground=-0.000 feet=4 speeds:
+[info]    clip Idle     dur=5.00 groundSpeed=0.00
+[info]    clip Walk     dur=0.97 groundSpeed=0.84
+[info]    clip Trot     dur=0.57 groundSpeed=2.15
+[info]    clip Run      dur=0.43 groundSpeed=7.35
+[info]    clip Eat      dur=4.00 groundSpeed=0.00
+[info] Zebra: head=5 neck=4 yawOff=-0.00 ground=-0.000 feet=4 speeds:
+[info]    clip Idle     dur=4.00 groundSpeed=0.00
+[info]    clip Walk     dur=0.83 groundSpeed=1.24
+[info]    clip Trot     dur=0.53 groundSpeed=2.81
+[info]    clip Run      dur=0.43 groundSpeed=8.13
+[info]    clip Eat      dur=3.60 groundSpeed=0.00
+[info] Mallard raft: original at (-370,800) ground -16.00, stacked=1, relocated=1
+[info] Safari elephant id 27 at (-896, 837), ground 1.7 m, wood 0.00, scale 1.00
+[info] Safari elephant id 28 at (-889, 834), ground 1.4 m, wood 0.00, scale 0.84
+[info] Safari elephant id 29 at (-898, 832), ground 2.7 m, wood 0.00, scale 0.50
+[info] Safari lion     id 30 at (-379, 27), ground 26.2 m, wood 0.00, scale 0.99
+[info] Safari lion     id 31 at (-367, 15), ground 24.2 m, wood 0.00, scale 0.93
+[info] Safari zebra    id 32 at (-1573, 577), ground 61.5 m, wood 0.00, scale 1.03
+[info] Safari zebra    id 33 at (-1555, 578), ground 61.8 m, wood 0.04, scale 1.00
+[info] Safari zebra    id 34 at (-1569, 586), ground 59.5 m, wood 0.00, scale 1.01
+[info] Safari zebra    id 35 at (-1577, 582), ground 62.0 m, wood 0.00, scale 1.04
+[info] Safari zebra    id 36 at (-1560, 577), ground 61.0 m, wood 0.01, scale 0.98
+[info] Safari zebra    id 37 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
+[info] Spawned 37 animals
+[info] Audio: 33 wildlife clips loaded (8.8 MB as float), 0 unreadable
+[info] Audio: silent offline mixer (no playback device requested)
+[info] Audio: 33 wildlife clips loaded (no playback device: scripted run)
+[info] Startup: 6.36 s, VRAM estimate 654 MB
+[info] Call: RedDeerStag (animal 2) call 'stag_roar_1' at 147 m, pitch -0.8 st, +0.7 dB, occlusion 0.40
+[info] Call: RedDeerStag (animal 2) call 'stag_roar_5' at 106 m, pitch +0.4 st, +1.2 dB, occlusion 0.53
+[info] Call: RedDeerStag (animal 2) call 'stag_roar_1' at 40 m, pitch +0.7 st, -0.8 dB, occlusion 0.00
+[info] ROUTE leg 1 RedDeerStag   reached=1 simTime= 285.8s (4.8 min) walked=  712m plannedPath=  722m straightLine=  702m
+[info] ROUTE leg 2 RedDeerHind   reached=1 simTime=   7.9s (0.1 min) walked=   20m plannedPath=   42m straightLine=   42m
+[info] ROUTE leg 3 RedDeerCalf   reached=1 simTime=   1.8s (0.0 min) walked=    4m plannedPath=   28m straightLine=   28m
+[info] Call: RedDeerStag (animal 2) call 'stag_roar_5' at 31 m, pitch -0.8 st, -1.4 dB, occlusion 0.00
+[info] Call: RedDeerStag (animal 2) call 'stag_roar_2' at 111 m, pitch +0.6 st, +0.9 dB, occlusion 0.48
+[info] Call: Fox (animal 9) call 'fox_bark_3' at 90 m, pitch +0.6 st, +0.5 dB, occlusion 0.00
+[info] Call: Fox (animal 9) call 'fox_bark_3' at 18 m, pitch -0.1 st, -1.3 dB, occlusion 0.00
+[info] Call: Heron (animal 15) call 'heron_call_2' at 103 m, pitch +0.7 st, +0.9 dB, occlusion 0.00
+[info] ROUTE leg 4 Heron         reached=1 simTime= 427.6s (7.1 min) walked= 1068m plannedPath= 1099m straightLine= 1057m
+[info] Call: Heron (animal 15) call 'heron_call_2' at 107 m, pitch -1.0 st, +0.5 dB, occlusion 0.00
+[info] Call: Fox (animal 9) call 'fox_bark_3' at 86 m, pitch -0.7 st, +0.2 dB, occlusion 0.00
+[info] Call: Fox (animal 9) call 'fox_bark_3' at 52 m, pitch +0.5 st, -0.7 dB, occlusion 0.00
+[info] Call: Fox (animal 9) call 'fox_bark_3' at 52 m, pitch -0.9 st, +0.1 dB, occlusion 0.00
+[info] ROUTE leg 5 Fox           reached=1 simTime= 130.8s (2.2 min) walked=  325m plannedPath=  263m straightLine=  258m
+[info] ROUTE leg 6 MountainHare  reached=1 simTime= 157.1s (2.6 min) walked=  392m plannedPath=  415m straightLine=  408m
+[info] BOUNDARY edge=north start=(-1200,-800) end=(-1200.1,-900.0) distanceToEdge=0.00m insideReserve=1
+[info] BOUNDARY edge=west  start=(-1800,300) end=(-1900.0,299.4) distanceToEdge=0.00m insideReserve=1
+[info] BOUNDARY edge=south start=(-1700,1000) end=(-1700.6,1100.0) distanceToEdge=0.00m insideReserve=1
+[info] BOUNDARY edge=east  start=(-60,-800) end=(100.0,-798.9) distanceToEdge=0.00m insideReserve=1

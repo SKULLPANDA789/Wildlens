@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\core\gl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\core\platform.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\assets\assets.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\world\terrain_gen.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\world\world.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\render\renderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\render\sky.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\render\terrain_render.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\render\vegetation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\render\post.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\photo\stb_write_decl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\wildlife\animation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\wildlife\wildlife.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\photo\camera_rig.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\photo\capture.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\game\game.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\game\hud.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\src\audio\audio.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\BHUVAN BAPAT\Downloads\WILDLENS_OPTIMAL_CLAUDE_SPEC\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{2110E13F-7B19-3C1D-81A3-6FACC3B9D730}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

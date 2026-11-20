@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/BHUVAN BAPAT/Downloads/WILDLENS_OPTIMAL_CLAUDE_SPEC/build_tools/cmake_install.cmake",
+		"C:/Users/BHUVAN BAPAT/Downloads/WILDLENS_OPTIMAL_CLAUDE_SPEC/build_tools/third_party/glfw/cmake_install.cmake",
+		"C:/Users/BHUVAN BAPAT/Downloads/WILDLENS_OPTIMAL_CLAUDE_SPEC/build_tools/third_party/glfw/src/cmake_install.cmake",
+		"C:/Users/BHUVAN BAPAT/Downloads/WILDLENS_OPTIMAL_CLAUDE_SPEC/build_tools/third_party/meshoptimizer/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

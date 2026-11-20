@@ -1,0 +1,10 @@
+^C:\USERS\BHUVAN BAPAT\DOWNLOADS\WILDLENS_OPTIMAL_CLAUDE_SPEC\BUILD\CMAKEFILES\5644AD79706E1C3D655D0F5C5A9A07B7\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/BHUVAN BAPAT/Downloads/WILDLENS_OPTIMAL_CLAUDE_SPEC" "-BC:/Users/BHUVAN BAPAT/Downloads/WILDLENS_OPTIMAL_CLAUDE_SPEC/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/BHUVAN BAPAT/Downloads/WILDLENS_OPTIMAL_CLAUDE_SPEC/build/WILDLENS.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

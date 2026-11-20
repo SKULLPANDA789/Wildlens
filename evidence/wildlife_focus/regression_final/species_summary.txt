@@ -1,0 +1,9 @@
+SPECIES RedDeerHind  walk   alert@  57.1m withdraw@  50.8m flee@  46.4m flight= 67.9m peakSpeed= 8.0 m/s recovered=  16.6s animationFootSpeedRatio=[1.00..1.00] modes=WDFRW
+SPECIES RedDeerHind  crouch alert@  36.5m withdraw@  34.3m flee@  23.9m flight= 65.2m peakSpeed= 8.0 m/s recovered=  16.6s animationFootSpeedRatio=[1.00..1.00] modes=WDWDWDWDWDWDWCWDFRW
+SPECIES RedDeerHind  sprint alert@  73.5m withdraw@  57.0m flee@  49.5m flight= 67.9m peakSpeed= 8.0 m/s recovered=  16.6s animationFootSpeedRatio=[1.00..1.00] modes=WDFRW
+SPECIES MountainHare walk   alert@  13.5m withdraw@  -1.0m flee@   8.4m flight= 60.1m peakSpeed= 9.0 m/s recovered=  17.1s animationFootSpeedRatio=[1.00..1.00] modes=WFR
+SPECIES MountainHare crouch alert@   8.5m withdraw@  -1.0m flee@   7.0m flight= 60.2m peakSpeed= 9.0 m/s recovered=  17.1s animationFootSpeedRatio=[1.00..1.00] modes=WFR
+SPECIES MountainHare sprint alert@  12.1m withdraw@  -1.0m flee@   5.6m flight= 60.0m peakSpeed= 9.0 m/s recovered=  17.1s animationFootSpeedRatio=[1.00..1.00] modes=WFR
+SPECIES Fox          walk   alert@  27.8m withdraw@  19.0m flee@  18.1m flight= 54.1m peakSpeed= 6.2 m/s recovered=   9.5s animationFootSpeedRatio=[1.00..1.00] modes=WDFR
+SPECIES Fox          crouch alert@  13.0m withdraw@  -1.0m flee@  11.2m flight= 51.7m peakSpeed= 6.2 m/s recovered=  12.6s animationFootSpeedRatio=[1.00..1.00] modes=WFRW
+SPECIES Fox          sprint alert@  31.2m withdraw@  -1.0m flee@  13.4m flight= 53.1m peakSpeed= 6.2 m/s recovered=  12.6s animationFootSpeedRatio=[1.00..1.00] modes=WFRW

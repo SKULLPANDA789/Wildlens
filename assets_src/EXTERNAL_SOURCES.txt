@@ -1,0 +1,5 @@
+# Folder that mirrors assets_src\ and holds the large source scans that were moved out of the project folder.
+# wl_cook reads glTF buffers (*.bin) that are missing from assets_src\ from here. WL_ASSET_ARCHIVE overrides this line.
+# Verify:  powershell -File tools\archive_source.ps1 -Verify      Bring the files back into the project:  ... -Restore
+# Contents are listed, with SHA-256, in assets_src\ARCHIVE_MANIFEST.csv.
+D:\wl_archive\WILDLENS_assets_src
