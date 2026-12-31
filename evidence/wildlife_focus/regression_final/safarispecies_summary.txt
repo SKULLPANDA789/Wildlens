@@ -1,6 +1,0 @@
-SPECIES Elephant     walk   alert@  28.7m withdraw@  -1.0m flee@  22.0m flight= 45.0m peakSpeed= 5.2 m/s recovered=  13.5s animationFootSpeedRatio=[1.00..1.00] modes=WFR
-SPECIES Elephant     crouch alert@  15.3m withdraw@  11.9m flee@  11.7m flight= 45.2m peakSpeed= 5.2 m/s recovered=  18.5s animationFootSpeedRatio=[1.00..1.00] modes=WDFRW
-SPECIES Elephant     sprint alert@  42.9m withdraw@  -1.0m flee@  23.2m flight= 45.2m peakSpeed= 5.2 m/s recovered=  18.9s animationFootSpeedRatio=[1.00..1.00] modes=WFRW
-SPECIES Zebra        walk   alert@  51.8m withdraw@  45.4m flee@  39.0m flight=110.2m peakSpeed=11.0 m/s recovered=  13.2s animationFootSpeedRatio=[1.00..1.00] modes=WDFR
-SPECIES Zebra        crouch alert@  25.0m withdraw@  22.8m flee@  26.0m flight=110.1m peakSpeed=11.0 m/s recovered=  13.3s animationFootSpeedRatio=[1.00..1.00] modes=WDFR
-SPECIES Zebra        sprint alert@  45.1m withdraw@  28.6m flee@  28.2m flight=110.1m peakSpeed=11.0 m/s recovered=  13.5s animationFootSpeedRatio=[1.00..1.00] modes=WDFR

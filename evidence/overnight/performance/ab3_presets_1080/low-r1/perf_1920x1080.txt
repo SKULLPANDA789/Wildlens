@@ -1,8 +1,0 @@
-Resolution 1920x1055 (internal 1280x703), quality Low, 2 shadow cascades, Golden evening, walking path toward the loch, 328 frames
-frame ms mean 45.69 (21.9 fps) p50 44.55 p95 57.41 p99 66.53
-cpu ms p50 18.16 p95 27.07
-gpu ms (timer query) p50 39.87 p95 51.34
-last-frame passes ms: shadow 15.57 reflection 0.00 prepass 8.15 ssao 0.00 opaque 19.83 water 0.58 post 5.36
-median passes ms: shadow 6.39 reflection 0.00 prepass 6.79 ssao 0.00 opaque 19.47 water 0.64 post 5.73
-last-frame: draws 149 instances 8140 trees 7501 grass patches 152 triangles 3.15M animals 22
-texture MB 479, VRAM estimate MB 632

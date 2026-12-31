@@ -1,9 +1,0 @@
-SPECIES Elephant     walk   alert@  -1.0m withdraw@  -1.0m flee@  -1.0m flight=  0.0m peakSpeed= 0.0 m/s recovered=   0.0s animationFootSpeedRatio=[0.00..0.00] modes=
-SPECIES Elephant     crouch alert@  -1.0m withdraw@  -1.0m flee@  -1.0m flight=  0.0m peakSpeed= 0.0 m/s recovered=   0.0s animationFootSpeedRatio=[0.00..0.00] modes=
-SPECIES Elephant     sprint alert@  -1.0m withdraw@  -1.0m flee@  -1.0m flight=  0.0m peakSpeed= 0.0 m/s recovered=   0.0s animationFootSpeedRatio=[0.00..0.00] modes=
-SPECIES Lion         walk   alert@  16.6m withdraw@  -1.0m flee@   9.1m flight= 70.1m peakSpeed=10.0 m/s recovered=   9.3s animationFootSpeedRatio=[1.00..1.00] modes=WFR
-SPECIES Lion         crouch alert@  12.7m withdraw@   9.7m flee@  10.1m flight= 70.3m peakSpeed=10.0 m/s recovered=   9.1s animationFootSpeedRatio=[1.00..1.00] modes=WDFR
-SPECIES Lion         sprint alert@  20.3m withdraw@  -1.0m flee@   6.2m flight= 70.1m peakSpeed=10.0 m/s recovered=  14.3s animationFootSpeedRatio=[1.00..1.00] modes=WFRW
-SPECIES Zebra        walk   alert@  26.4m withdraw@  20.0m flee@  18.1m flight=110.1m peakSpeed=11.0 m/s recovered=  13.4s animationFootSpeedRatio=[1.00..1.00] modes=WDFR
-SPECIES Zebra        crouch alert@  17.5m withdraw@  15.4m flee@  14.8m flight= 86.4m peakSpeed=11.0 m/s recovered=  14.5s animationFootSpeedRatio=[1.00..1.00] modes=WDFR
-SPECIES Zebra        sprint alert@  29.4m withdraw@  -1.0m flee@  15.3m flight=110.3m peakSpeed=11.0 m/s recovered=  13.7s animationFootSpeedRatio=[1.00..1.00] modes=WFR

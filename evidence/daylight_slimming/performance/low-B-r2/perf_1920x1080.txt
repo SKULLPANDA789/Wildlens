@@ -1,8 +1,0 @@
-Resolution 1920x1055 (internal 1280x703), quality Low, 2 shadow cascades, Clear weather in the fixed daylight, walking path toward the loch, 350 frames
-frame ms mean 48.51 (20.6 fps) p50 47.43 p95 60.66 p99 65.28
-cpu ms p50 16.13 p95 29.91
-gpu ms (timer query) p50 41.06 p95 50.99
-last-frame passes ms: shadow 9.72 reflection 0.00 prepass 10.74 ssao 0.00 opaque 23.88 water 0.76 post 7.71
-median passes ms: shadow 3.12 reflection 0.00 prepass 8.48 ssao 0.00 opaque 21.20 water 0.96 post 6.63
-last-frame: draws 149 instances 7899 trees 7503 grass patches 152 triangles 3.11M animals 22
-texture MB 479, VRAM estimate MB 632

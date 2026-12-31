@@ -1,3 +1,0 @@
-OK   archive copy verified: trees\pine_tree_01\pine_tree_01.bin (948849556 bytes, sha256 9955AC7E2F8FE28D...)
-ARCHIVE OK
-

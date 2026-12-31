@@ -1,6 +1,0 @@
-Re-evaluation of two checks of the full regression in this folder, after the pattern in tools\run_safari_regression.ps1 was corrected (2026-11-17T15:34:58).
-The original summary.txt / summary.csv are left as the run produced them (one FAIL: 18 runs counted instead of 9, because each run also logs a 'SPECIES <name> starts N m away' line).
-No scenario was re-run: the checks are evaluated on the saved logs of that run (the two state logs are byte-identical, so a re-run would give the same lines).
-
-Elephant, lion, zebra approach test x2 identical (walk, crouch, sprint): PASS   9 result lines, state-log hash 20AF37C640E8F84B in both runs
-Each safari species notices the photographer before contact in every gait (alert distance > 0): PASS   9 of 9

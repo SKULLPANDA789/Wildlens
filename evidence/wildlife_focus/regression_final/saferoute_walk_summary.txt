@@ -1,2 +1,0 @@
-ROUTE leg 1 Elephant      reached=1 simTime=  91.9s (1.5 min) walked=  230m plannedPath=  263m straightLine=  262m
-ROUTE leg 2 Zebra         reached=1 simTime= 272.8s (4.5 min) walked=  681m plannedPath=  723m straightLine=  689m
