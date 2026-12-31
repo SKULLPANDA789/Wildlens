@@ -2,7 +2,7 @@
 #include <algorithm>
 #include <cmath>
 
-#include "world/world.hpp"
+#include "environment/world.hpp"
 
 namespace wl::world {
 

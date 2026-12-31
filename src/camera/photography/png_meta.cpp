@@ -1,4 +1,4 @@
-#include "photo/png_meta.hpp"
+#include "camera/photography/png_meta.hpp"
 
 #include <cstring>
 

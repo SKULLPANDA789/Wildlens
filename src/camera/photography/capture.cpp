@@ -1,4 +1,4 @@
-#include "photo/capture.hpp"
+#include "camera/photography/capture.hpp"
 
 #include <stb_image_write.h>
 
@@ -12,7 +12,7 @@
 #include <glm/gtc/matrix_transform.hpp>
 
 #include "core/log.hpp"
-#include "photo/png_meta.hpp"
+#include "camera/photography/png_meta.hpp"
 
 // stb_image_write keeps this out of its public header; stb declares its functions extern "C" under C++ (see stb_write_decl.cpp).
 extern "C" unsigned char* stbi_write_png_to_mem(const unsigned char* pixels, int stride_bytes, int x, int y, int n, int* out_len);

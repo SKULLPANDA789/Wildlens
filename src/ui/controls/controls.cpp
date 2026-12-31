@@ -1,4 +1,4 @@
-#include "game/controls.hpp"
+#include "ui/controls/controls.hpp"
 
 namespace wl::game {
 

@@ -7,7 +7,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 set_property(GLOBAL PROPERTY USE_FOLDERS ON)
 set(TP ${CMAKE_SOURCE_DIR}/third_party)
 
-# ---- third-party (vendored, pinned; see third_party/ and assets/manifest.json) ----
+# ---- third-party (vendored, pinned; see third_party/ and assets/manifest.csv) ----
 set(GLFW_BUILD_DOCS OFF CACHE BOOL "" FORCE)
 set(GLFW_BUILD_TESTS OFF CACHE BOOL "" FORCE)
 set(GLFW_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
@@ -40,25 +40,25 @@ if(WL_TOOLS_ONLY)
   return()
 endif()
 
-# ---- pure logic library: optics, exposure, scoring, behaviour (no GL; unit-tested) ----
+# ---- pure logic library: optics, exposure, scoring, behaviour, navigation, controls (no GL; unit-tested) ----
 add_library(wl_logic STATIC
-  src/photo/optics.cpp
-  src/photo/camera_rig.cpp
-  src/photo/evaluate.cpp
-  src/wildlife/perception.cpp
-  src/wildlife/behaviour.cpp
-  src/world/rng_scatter.cpp
-  src/world/environment.cpp
-  src/world/reserve.cpp
-  src/world/pathfind.cpp
-  src/world/mapview.cpp
-  src/photo/png_meta.cpp
-  src/assets/manifest.cpp
+  src/core/bindings.cpp
+  src/engine/assets/manifest.cpp
+  src/engine/rng_scatter.cpp
+  src/player/navigation/mapview.cpp
+  src/player/navigation/pathfind.cpp
+  src/player/navigation/nearby.cpp
+  src/camera/optics/optics.cpp
+  src/camera/rig/camera_rig.cpp
+  src/camera/photography/evaluate.cpp
+  src/camera/photography/png_meta.cpp
+  src/wildlife/shared/perception.cpp
+  src/wildlife/shared/behaviour.cpp
+  src/environment/reserve.cpp
+  src/environment/weather/environment.cpp
   src/audio/spatial.cpp
   src/audio/calls.cpp
-  src/core/bindings.cpp
-  src/game/controls.cpp
-  src/game/nearby.cpp)
+  src/ui/controls/controls.cpp)
 target_link_libraries(wl_logic PUBLIC wl_common)
 
 # The mixer (miniaudio's device layer plus the DSP): a library of its own so the tests can run the real mixer without a sound card.
@@ -73,24 +73,24 @@ add_test(NAME logic COMMAND wl_tests WORKING_DIRECTORY ${CMAKE_SOURCE_DIR})
 # ---- the game ----
 add_executable(wildlens
   src/main.cpp
-  src/core/gl.cpp
   src/core/platform.cpp
-  src/assets/assets.cpp
-  src/world/terrain_gen.cpp
-  src/world/world.cpp
-  src/render/renderer.cpp
-  src/render/sky.cpp
-  src/render/terrain_render.cpp
-  src/render/vegetation.cpp
-  src/render/post.cpp
-  src/photo/stb_write_decl.cpp
-  src/wildlife/animation.cpp
-  src/wildlife/wildlife.cpp
-  src/photo/capture.cpp
-  src/game/game.cpp
-  src/game/hud.cpp
-  src/game/nav_ui.cpp
-  src/game/controls_ui.cpp)
+  src/engine/assets/assets.cpp
+  src/engine/game.cpp
+  src/wildlife/shared/animation.cpp
+  src/wildlife/shared/wildlife.cpp
+  src/environment/world.cpp
+  src/environment/terrain/terrain_gen.cpp
+  src/environment/terrain/terrain_render.cpp
+  src/environment/vegetation/vegetation.cpp
+  src/environment/sky/sky.cpp
+  src/rendering/gl.cpp
+  src/rendering/renderer/renderer.cpp
+  src/rendering/post_processing/post.cpp
+  src/camera/photography/capture.cpp
+  src/camera/photography/stb_write_decl.cpp
+  src/ui/hud/hud.cpp
+  src/ui/navigation/nav_ui.cpp
+  src/ui/controls/controls_ui.cpp)
 target_link_libraries(wildlens PRIVATE wl_logic wl_audio glad glfw imgui)
 if(MSVC)
   # Keep symbols in optimised builds so the crash handler can print a readable stack.

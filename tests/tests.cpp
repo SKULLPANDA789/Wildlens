@@ -9,28 +9,28 @@
 #include <set>
 #include <string>
 
-#include "assets/format.hpp"
-#include "assets/manifest.hpp"
+#include "engine/assets/format.hpp"
+#include "engine/assets/manifest.hpp"
 #include "audio/audio.hpp"
 #include "audio/calls.hpp"
 #include "audio/spatial.hpp"
 #include "core/bindings.hpp"
-#include "game/controls.hpp"
-#include "game/nearby.hpp"
-#include "game/gaits.hpp"
-#include "photo/camera_rig.hpp"
-#include "photo/evaluate.hpp"
-#include "photo/optics.hpp"
+#include "ui/controls/controls.hpp"
+#include "player/navigation/nearby.hpp"
+#include "player/movement/gaits.hpp"
+#include "camera/rig/camera_rig.hpp"
+#include "camera/photography/evaluate.hpp"
+#include "camera/optics/optics.hpp"
 #include <algorithm>
 
-#include "photo/png_meta.hpp"
-#include "wildlife/behaviour.hpp"
-#include "wildlife/perception.hpp"
-#include "world/mapview.hpp"
-#include "world/pathfind.hpp"
-#include "world/reserve.hpp"
-#include "world/rng_scatter.hpp"
-#include "world/world.hpp"
+#include "camera/photography/png_meta.hpp"
+#include "wildlife/shared/behaviour.hpp"
+#include "wildlife/shared/perception.hpp"
+#include "player/navigation/mapview.hpp"
+#include "player/navigation/pathfind.hpp"
+#include "environment/reserve.hpp"
+#include "engine/rng_scatter.hpp"
+#include "environment/world.hpp"
 
 // The mixer under test logs through wl::logWrite, which the game defines next to the window code (core/platform.cpp, needs GL).
 // The tests link the real mixer without a window, so they get a quiet stand-in: logging is not what is being checked.

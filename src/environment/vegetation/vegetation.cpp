@@ -7,7 +7,7 @@
 #include <map>
 
 #include "core/log.hpp"
-#include "render/renderer.hpp"
+#include "rendering/renderer/renderer.hpp"
 
 namespace wl::render {
 

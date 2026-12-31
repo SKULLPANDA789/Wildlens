@@ -1,4 +1,4 @@
-#include "world/pathfind.hpp"
+#include "player/navigation/pathfind.hpp"
 
 #include <algorithm>
 #include <cmath>

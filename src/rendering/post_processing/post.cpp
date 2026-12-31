@@ -1,5 +1,5 @@
 // TAA → optional live DoF → bloom → composite. Also: reflected-light metering via mip-averaged log luminance.
-#include "render/renderer.hpp"
+#include "rendering/renderer/renderer.hpp"
 
 namespace wl::render {
 

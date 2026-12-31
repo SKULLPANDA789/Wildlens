@@ -1,4 +1,4 @@
-#include "photo/evaluate.hpp"
+#include "camera/photography/evaluate.hpp"
 
 #include <algorithm>
 #include <cmath>

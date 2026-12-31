@@ -1,4 +1,4 @@
-#include "photo/camera_rig.hpp"
+#include "camera/rig/camera_rig.hpp"
 
 #include <algorithm>
 #include <cmath>

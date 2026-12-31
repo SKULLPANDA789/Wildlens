@@ -3,7 +3,7 @@
 #include <string>
 
 #include "core/platform.hpp"
-#include "photo/optics.hpp"
+#include "camera/optics/optics.hpp"
 
 namespace wl::photo {
 

@@ -1,4 +1,4 @@
-#include "core/gl.hpp"
+#include "rendering/gl.hpp"
 
 #include <fstream>
 #include <sstream>

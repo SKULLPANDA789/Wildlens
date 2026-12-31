@@ -6,7 +6,7 @@
 #include <string>
 #include <vector>
 
-#include "assets/assets.hpp"
+#include "engine/assets/assets.hpp"
 
 namespace wl::wildlife {
 

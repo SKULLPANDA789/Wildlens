@@ -1,4 +1,4 @@
-#include "wildlife/animation.hpp"
+#include "wildlife/shared/animation.hpp"
 
 #include <algorithm>
 #include <cctype>

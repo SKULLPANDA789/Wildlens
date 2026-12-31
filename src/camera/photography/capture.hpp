@@ -17,11 +17,11 @@
 #include <utility>
 #include <vector>
 
-#include "photo/camera_rig.hpp"
-#include "photo/evaluate.hpp"
-#include "photo/png_meta.hpp"
-#include "render/renderer.hpp"
-#include "wildlife/wildlife.hpp"
+#include "camera/rig/camera_rig.hpp"
+#include "camera/photography/evaluate.hpp"
+#include "camera/photography/png_meta.hpp"
+#include "rendering/renderer/renderer.hpp"
+#include "wildlife/shared/wildlife.hpp"
 
 namespace wl::photo {
 

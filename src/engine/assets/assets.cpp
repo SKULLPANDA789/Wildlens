@@ -1,4 +1,4 @@
-#include "assets/assets.hpp"
+#include "engine/assets/assets.hpp"
 
 #include <cstdio>
 

@@ -5,7 +5,7 @@
 #include <stb_image.h>
 
 #include "core/log.hpp"
-#include "render/renderer.hpp"
+#include "rendering/renderer/renderer.hpp"
 
 namespace wl::render {
 

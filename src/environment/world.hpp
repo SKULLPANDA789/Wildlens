@@ -5,8 +5,8 @@
 #include <string>
 #include <vector>
 
-#include "world/reserve.hpp"
-#include "world/terrain_gen.hpp"
+#include "environment/reserve.hpp"
+#include "environment/terrain/terrain_gen.hpp"
 
 namespace wl::world {
 

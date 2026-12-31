@@ -10,7 +10,7 @@
 #include <string>
 #include <vector>
 
-#include "world/rng_scatter.hpp"
+#include "engine/rng_scatter.hpp"
 
 namespace wl::audio {
 

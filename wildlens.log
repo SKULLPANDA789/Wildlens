@@ -1,10 +1,10 @@
-[info] Data root: D:/WILDLENS_OPTIMAL_CLAUDE_SPEC
+[info] Data root: D:\WILDLENS_OPTIMAL_CLAUDE_SPEC
 [info] OpenGL: 4.5.0 - Build 30.0.101.3111 | Intel(R) UHD Graphics | Intel
 [info] Startup stage done in 0.00 s; next: terrain
 [info] Asset manifest: 32 entries
 [info] Scattered 60447 instances across 18 groups; 0 outside the 2000 x 2000 m reserve
-[info] Startup stage done in 1.46 s; next: renderer, trees and textures
-[info] Startup stage done in 6.90 s; next: wildlife
+[info] Startup stage done in 2.63 s; next: renderer, trees and textures
+[info] Startup stage done in 11.29 s; next: wildlife
 [info] RedDeerStag: head=5 neck=4 yawOff=-0.00 ground=0.008 feet=4 speeds:
 [info]    clip Idle     dur=4.02 groundSpeed=0.00
 [info]    clip Walk     dur=0.82 groundSpeed=0.92
@@ -80,13 +80,12 @@
 [info] Safari zebra    id 34 at (-1560, 577), ground 61.0 m, wood 0.01, scale 1.01
 [info] Safari zebra    id 35 at (-1563, 583), ground 60.1 m, wood 0.00, scale 0.64
 [info] Spawned 35 animals
-[info] Startup stage done in 2.10 s; next: camera and sound
+[info] Startup stage done in 1.86 s; next: camera and sound
 [info] Audio: 28 wildlife clips loaded (7.1 MB as float), 0 unreadable
 [info] Audio: playback device started (44100 Hz, 2 channels)
 [info] Audio: 28 wildlife clips loaded
-[info] Startup stage done in 2.14 s; next: map
-[info] Startup stage done in 0.75 s; next: ready
-[info] Startup: 13.35 s, VRAM estimate 722 MB
+[info] Startup stage done in 1.18 s; next: map
+[info] Startup stage done in 1.37 s; next: ready
+[info] Startup: 18.33 s, VRAM estimate 722 MB
 [info] Integrated Intel GPU (Intel(R) UHD Graphics): starting on the Extra Low preset (Quality in the menu changes it)
 [info] Quality 0 (Extra Low): render scale 0.50 (960x496 internal in a 1920x991 window), 2 shadow cascades
-[info] Quality 2: render scale 1.00 (1920x991 internal in a 1920x991 window), 4 shadow cascades

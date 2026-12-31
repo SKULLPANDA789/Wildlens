@@ -1,4 +1,4 @@
-#include "world/terrain_gen.hpp"
+#include "environment/terrain/terrain_gen.hpp"
 
 #include <algorithm>
 #include <atomic>
@@ -11,7 +11,7 @@
 
 #include "core/log.hpp"
 #include <stb_image.h>
-#include "world/rng_scatter.hpp"
+#include "engine/rng_scatter.hpp"
 
 namespace wl::world {
 namespace {

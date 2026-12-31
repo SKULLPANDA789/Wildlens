@@ -1,4 +1,4 @@
-#include "render/renderer.hpp"
+#include "rendering/renderer/renderer.hpp"
 
 #include <algorithm>
 #include <cstdlib>
@@ -6,7 +6,7 @@
 #include <glm/gtc/matrix_transform.hpp>
 
 #include "core/log.hpp"
-#include "world/rng_scatter.hpp"
+#include "engine/rng_scatter.hpp"
 
 namespace wl::render {
 

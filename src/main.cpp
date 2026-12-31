@@ -23,10 +23,10 @@
 
 #include "core/log.hpp"
 #include "core/platform.hpp"
-#include "game/gaits.hpp"
-#include "game/game.hpp"
-#include "world/mapview.hpp"
-#include "world/pathfind.hpp"
+#include "player/movement/gaits.hpp"
+#include "engine/game.hpp"
+#include "player/navigation/mapview.hpp"
+#include "player/navigation/pathfind.hpp"
 
 using namespace wl;
 
@@ -1112,8 +1112,8 @@ static std::vector<Step> navVerifyScript(const std::string& outDir, GLFWwindow* 
     return s;
 }
 
-#include "scenarios_safari.inl"   // safari sprint: --auto safari | audiotest | controlsui | movetest | navtest
-#include "scenarios_focus.inl"    // manual one-shot focus (F) and photograph sharpness: --auto focustest
+#include "engine/scenarios/scenarios_safari.inl"   // safari sprint: --auto safari | audiotest | controlsui | movetest | navtest
+#include "engine/scenarios/scenarios_focus.inl"    // manual one-shot focus (F) and photograph sharpness: --auto focustest
 
 int main(int argc, char** argv) {
     int w = 1920, h = 1080;

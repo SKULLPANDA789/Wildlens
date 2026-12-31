@@ -1,4 +1,4 @@
-#include "game/game.hpp"
+#include "engine/game.hpp"
 
 #include <imgui.h>
 #include <imgui_impl_glfw.h>
@@ -14,7 +14,7 @@
 #include <glm/gtc/matrix_transform.hpp>
 
 #include "core/log.hpp"
-#include "game/gaits.hpp"
+#include "player/movement/gaits.hpp"
 
 namespace wl::game {
 

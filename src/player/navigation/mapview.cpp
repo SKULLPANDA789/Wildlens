@@ -1,4 +1,4 @@
-#include "world/mapview.hpp"
+#include "player/navigation/mapview.hpp"
 
 #include <cmath>
 #include <cstdio>

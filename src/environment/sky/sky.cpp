@@ -6,8 +6,8 @@
 #include <thread>
 #include <vector>
 
-#include "render/renderer.hpp"
-#include "world/rng_scatter.hpp"
+#include "rendering/renderer/renderer.hpp"
+#include "engine/rng_scatter.hpp"
 
 namespace wl::render {
 

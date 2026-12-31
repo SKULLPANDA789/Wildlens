@@ -1,11 +1,11 @@
-#include "world/world.hpp"
+#include "environment/world.hpp"
 
 #include <algorithm>
 #include <cmath>
 #include <glm/gtc/quaternion.hpp>
 
 #include "core/log.hpp"
-#include "world/rng_scatter.hpp"
+#include "engine/rng_scatter.hpp"
 
 namespace wl::world {
 

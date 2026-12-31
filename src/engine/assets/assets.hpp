@@ -5,8 +5,8 @@
 #include <string>
 #include <vector>
 
-#include "assets/format.hpp"
-#include "core/gl.hpp"
+#include "engine/assets/format.hpp"
+#include "rendering/gl.hpp"
 
 namespace wl::assets {
 

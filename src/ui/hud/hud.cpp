@@ -8,8 +8,8 @@
 #include <filesystem>
 #include <string>
 
-#include "game/controls.hpp"
-#include "game/game.hpp"
+#include "ui/controls/controls.hpp"
+#include "engine/game.hpp"
 
 namespace wl::game {
 

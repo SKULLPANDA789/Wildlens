@@ -4,13 +4,13 @@
 #include <string>
 #include <vector>
 
-#include "assets/assets.hpp"
-#include "render/renderer.hpp"
-#include "wildlife/animation.hpp"
-#include "wildlife/behaviour.hpp"
-#include "wildlife/perception.hpp"
-#include "world/rng_scatter.hpp"
-#include "world/world.hpp"
+#include "engine/assets/assets.hpp"
+#include "rendering/renderer/renderer.hpp"
+#include "wildlife/shared/animation.hpp"
+#include "wildlife/shared/behaviour.hpp"
+#include "wildlife/shared/perception.hpp"
+#include "engine/rng_scatter.hpp"
+#include "environment/world.hpp"
 
 namespace wl::wildlife {
 

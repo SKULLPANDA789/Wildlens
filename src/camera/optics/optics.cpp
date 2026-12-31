@@ -1,4 +1,4 @@
-#include "photo/optics.hpp"
+#include "camera/optics/optics.hpp"
 
 #include <algorithm>
 #include <cmath>

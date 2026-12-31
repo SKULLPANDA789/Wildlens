@@ -1,11 +1,11 @@
-#include "game/nearby.hpp"
+#include "player/navigation/nearby.hpp"
 
 #include <algorithm>
 #include <cmath>
 #include <cstdio>
 #include <map>
 
-#include "world/mapview.hpp"
+#include "player/navigation/mapview.hpp"
 
 namespace wl::game {
 

@@ -32,7 +32,7 @@
 #include <tuple>
 #include <unordered_map>
 
-#include "assets/format.hpp"
+#include "engine/assets/format.hpp"
 
 namespace fs = std::filesystem;
 using namespace wl;
