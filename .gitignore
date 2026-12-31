@@ -1,0 +1,9 @@
+build*/
+evidence/
+backup*/
+*.log
+*.pdb
+*.exp
+*.ilk
+photos/
+cache/

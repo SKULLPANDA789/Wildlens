@@ -201,9 +201,14 @@ if ($IncludePhotoTest) {
 
 # 13. Relocated source scan
 if ($CheckArchive) {
-    $ar = & powershell -NoProfile -ExecutionPolicy Bypass -File "$PSScriptRoot\archive_source.ps1" -Verify 2>&1 | Out-String
-    $ar | Set-Content "$Out/archive_verify.txt"
-    Record "Relocated pine source scan: archive copy SHA-256 equals the recorded value" ($ar -match 'ARCHIVE OK') (($ar -split "`n" | Select-Object -Last 3) -join ' ')
+    $archiveScript = Join-Path $PSScriptRoot "archive_source.ps1"
+    if (Test-Path $archiveScript) {
+        $ar = & powershell -NoProfile -ExecutionPolicy Bypass -File $archiveScript -Verify 2>&1 | Out-String
+        $ar | Set-Content "$Out/archive_verify.txt"
+        Record "Relocated pine source scan: archive copy SHA-256 equals the recorded value" ($ar -match 'ARCHIVE OK') (($ar -split "`n" | Select-Object -Last 3) -join ' ')
+    } else {
+        Record "Relocated pine source scan: archive_source.ps1 not present" $false "skipped (archive_source.ps1 removed during cleanup)"
+    }
 }
 
 # Restore the owner's log and prove it is the original

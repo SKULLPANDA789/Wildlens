@@ -44,7 +44,12 @@ $i = [array]::IndexOf($stbLines, ($stbLines | Where-Object { $_ -match 'This sof
 Copy-Item (Join-Path $root "assets\models\CREDITS.md") "$lic\ANIMAL_MODELS_CREDITS.md"
 Copy-Item (Join-Path $root "assets\audio\CREDITS.md") "$lic\AUDIO_CREDITS.md"
 
-Copy-Item (Join-Path $PSScriptRoot "release_README.txt") (Join-Path $stage "README.txt")
+$releaseReadme = Join-Path $PSScriptRoot "release_README.txt"
+if (Test-Path $releaseReadme) {
+    Copy-Item $releaseReadme (Join-Path $stage "README.txt")
+} elseif (Test-Path (Join-Path $root "README.md")) {
+    Copy-Item (Join-Path $root "README.md") (Join-Path $stage "README.txt")
+}
 
 # Integrity list of every file, then the ZIP (the folder WILDLENS\ is the top entry).
 $files = Get-ChildItem -Recurse -File $stage | Sort-Object FullName
