@@ -7,7 +7,7 @@ Explore a 2 km × 2 km Scottish Highland reserve, locate 10 wildlife species (re
 ## Documentation
 
 - [Project Overview](docs/PROJECT_OVERVIEW.md) — purpose, technology stack, major systems, and preservation notes
-- [Architecture](docs/ARCHITECTURE.md) — source tree layout, subsystem boundaries, wildlife design, and CMake targets
+- [Architecture](docs/ARCHITECTURE.md) — source tree layout (`animals/`, `camera/`, `vegetation/`, `world/`, etc.), dependencies, and CMake targets
 - [Build and Run](docs/BUILD_AND_RUN.md) — toolchain setup, build commands, tests, CLI flags, and launching
 - [Controls](docs/CONTROLS.md) — complete key and mouse bindings verified from source
 - [CLAUDE.md](CLAUDE.md) — historical engineering log, specifications, and evidence index

@@ -1,4 +1,4 @@
-#include "engine/assets/manifest.hpp"
+#include "assets/manifest.hpp"
 
 #include <fstream>
 #include <sstream>

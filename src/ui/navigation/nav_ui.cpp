@@ -8,7 +8,7 @@
 #include <cstdio>
 #include <string>
 
-#include "engine/game.hpp"
+#include "game/game.hpp"
 
 namespace wl::game {
 

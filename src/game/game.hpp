@@ -7,17 +7,17 @@
 #include <string>
 #include <vector>
 
-#include "engine/assets/assets.hpp"
-#include "engine/assets/manifest.hpp"
+#include "assets/assets.hpp"
+#include "assets/manifest.hpp"
 #include "audio/audio.hpp"
 #include "core/platform.hpp"
 #include "player/navigation/nearby.hpp"
 #include "camera/rig/camera_rig.hpp"
 #include "camera/photography/capture.hpp"
 #include "rendering/renderer/renderer.hpp"
-#include "wildlife/shared/wildlife.hpp"
+#include "animals/shared/wildlife.hpp"
 #include "player/navigation/mapview.hpp"
-#include "environment/world.hpp"
+#include "world/world.hpp"
 
 struct ImDrawList;   // Dear ImGui, global namespace
 

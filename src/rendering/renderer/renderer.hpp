@@ -9,9 +9,9 @@
 #include <string>
 #include <vector>
 
-#include "engine/assets/assets.hpp"
+#include "assets/assets.hpp"
 #include "rendering/gl.hpp"
-#include "environment/world.hpp"
+#include "world/world.hpp"
 
 namespace wl::render {
 

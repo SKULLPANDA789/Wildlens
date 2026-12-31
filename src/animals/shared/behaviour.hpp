@@ -13,7 +13,7 @@
 #include <string>
 #include <vector>
 
-#include "wildlife/shared/perception.hpp"
+#include "animals/shared/perception.hpp"
 
 namespace wl::wildlife {
 

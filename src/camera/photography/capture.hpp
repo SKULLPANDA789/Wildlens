@@ -21,7 +21,7 @@
 #include "camera/photography/evaluate.hpp"
 #include "camera/photography/png_meta.hpp"
 #include "rendering/renderer/renderer.hpp"
-#include "wildlife/shared/wildlife.hpp"
+#include "animals/shared/wildlife.hpp"
 
 namespace wl::photo {
 

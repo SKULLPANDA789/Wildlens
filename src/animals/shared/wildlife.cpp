@@ -1,4 +1,4 @@
-#include "wildlife/shared/wildlife.hpp"
+#include "animals/shared/wildlife.hpp"
 
 #include <algorithm>
 #include <cmath>

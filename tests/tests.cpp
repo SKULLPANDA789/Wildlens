@@ -9,8 +9,8 @@
 #include <set>
 #include <string>
 
-#include "engine/assets/format.hpp"
-#include "engine/assets/manifest.hpp"
+#include "assets/format.hpp"
+#include "assets/manifest.hpp"
 #include "audio/audio.hpp"
 #include "audio/calls.hpp"
 #include "audio/spatial.hpp"
@@ -24,13 +24,13 @@
 #include <algorithm>
 
 #include "camera/photography/png_meta.hpp"
-#include "wildlife/shared/behaviour.hpp"
-#include "wildlife/shared/perception.hpp"
+#include "animals/shared/behaviour.hpp"
+#include "animals/shared/perception.hpp"
 #include "player/navigation/mapview.hpp"
 #include "player/navigation/pathfind.hpp"
-#include "environment/reserve.hpp"
-#include "engine/rng_scatter.hpp"
-#include "environment/world.hpp"
+#include "world/reserve.hpp"
+#include "game/rng_scatter.hpp"
+#include "world/world.hpp"
 
 // The mixer under test logs through wl::logWrite, which the game defines next to the window code (core/platform.cpp, needs GL).
 // The tests link the real mixer without a window, so they get a quiet stand-in: logging is not what is being checked.

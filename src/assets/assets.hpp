@@ -5,7 +5,7 @@
 #include <string>
 #include <vector>
 
-#include "engine/assets/format.hpp"
+#include "assets/format.hpp"
 #include "rendering/gl.hpp"
 
 namespace wl::assets {

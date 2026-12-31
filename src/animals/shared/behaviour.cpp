@@ -1,12 +1,12 @@
-#include "wildlife/shared/behaviour.hpp"
+#include "animals/shared/behaviour.hpp"
 
 #include <algorithm>
 
-#include "wildlife/birds/birds.hpp"
-#include "wildlife/deer/red_deer.hpp"
-#include "wildlife/elephant/elephant.hpp"
-#include "wildlife/other_species/fox_and_hare.hpp"
-#include "wildlife/zebra/zebra.hpp"
+#include "animals/birds/birds.hpp"
+#include "animals/deer/red_deer.hpp"
+#include "animals/elephant/elephant.hpp"
+#include "animals/other_species/fox_and_hare.hpp"
+#include "animals/zebra/zebra.hpp"
 
 namespace wl::wildlife {
 

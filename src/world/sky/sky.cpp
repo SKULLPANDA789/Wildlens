@@ -7,7 +7,7 @@
 #include <vector>
 
 #include "rendering/renderer/renderer.hpp"
-#include "engine/rng_scatter.hpp"
+#include "game/rng_scatter.hpp"
 
 namespace wl::render {
 

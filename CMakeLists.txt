@@ -43,8 +43,8 @@ endif()
 # ---- pure logic library: optics, exposure, scoring, behaviour, navigation, controls (no GL; unit-tested) ----
 add_library(wl_logic STATIC
   src/core/bindings.cpp
-  src/engine/assets/manifest.cpp
-  src/engine/rng_scatter.cpp
+  src/assets/manifest.cpp
+  src/game/rng_scatter.cpp
   src/player/navigation/mapview.cpp
   src/player/navigation/pathfind.cpp
   src/player/navigation/nearby.cpp
@@ -52,10 +52,10 @@ add_library(wl_logic STATIC
   src/camera/rig/camera_rig.cpp
   src/camera/photography/evaluate.cpp
   src/camera/photography/png_meta.cpp
-  src/wildlife/shared/perception.cpp
-  src/wildlife/shared/behaviour.cpp
-  src/environment/reserve.cpp
-  src/environment/weather/environment.cpp
+  src/animals/shared/perception.cpp
+  src/animals/shared/behaviour.cpp
+  src/world/reserve.cpp
+  src/world/weather/environment.cpp
   src/audio/spatial.cpp
   src/audio/calls.cpp
   src/ui/controls/controls.cpp)
@@ -74,15 +74,15 @@ add_test(NAME logic COMMAND wl_tests WORKING_DIRECTORY ${CMAKE_SOURCE_DIR})
 add_executable(wildlens
   src/main.cpp
   src/core/platform.cpp
-  src/engine/assets/assets.cpp
-  src/engine/game.cpp
-  src/wildlife/shared/animation.cpp
-  src/wildlife/shared/wildlife.cpp
-  src/environment/world.cpp
-  src/environment/terrain/terrain_gen.cpp
-  src/environment/terrain/terrain_render.cpp
-  src/environment/vegetation/vegetation.cpp
-  src/environment/sky/sky.cpp
+  src/assets/assets.cpp
+  src/game/game.cpp
+  src/animals/shared/animation.cpp
+  src/animals/shared/wildlife.cpp
+  src/world/world.cpp
+  src/world/terrain/terrain_gen.cpp
+  src/world/terrain/terrain_render.cpp
+  src/world/sky/sky.cpp
+  src/vegetation/vegetation.cpp
   src/rendering/gl.cpp
   src/rendering/renderer/renderer.cpp
   src/rendering/post_processing/post.cpp

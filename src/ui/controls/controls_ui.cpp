@@ -15,7 +15,7 @@
 #include <string>
 
 #include "ui/controls/controls.hpp"
-#include "engine/game.hpp"
+#include "game/game.hpp"
 
 namespace wl::game {
 

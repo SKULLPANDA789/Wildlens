@@ -3,7 +3,7 @@
 #pragma once
 #include <string>
 
-#include "wildlife/shared/behaviour.hpp"
+#include "animals/shared/behaviour.hpp"
 
 namespace wl::wildlife::species_def {
 
